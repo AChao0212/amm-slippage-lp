@@ -1,0 +1,1040 @@
+{
+  "depeg_usdc_price_usd": 0.95,
+  "rows": [
+    {
+      "pool": "uniswap_v2",
+      "fee": 0,
+      "fee_index": 0,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.8000399920015,
+        "reference_price": 1.0,
+        "avg_price": 0.9998000399920015,
+        "slippage": 0.00019996000799848979,
+        "fee_free_avg_price": 0.9998000399920015,
+        "price_impact": 0.00019996000799848979,
+        "spot_before": 1.0,
+        "spot_after": 0.999600119968008,
+        "slippage_vs_pool_spot": 0.00019996000799848979
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 833333.3333333333,
+        "reference_price": 1.0,
+        "avg_price": 0.8333333333333333,
+        "slippage": 0.16666666666666674,
+        "fee_free_avg_price": 0.8333333333333333,
+        "price_impact": 0.16666666666666674,
+        "spot_before": 1.0,
+        "spot_after": 0.6944444444444445,
+        "slippage_vs_pool_spot": 0.16666666666666674
+      },
+      "depeg": {
+        "pool": "uniswap_v2",
+        "fee": 0,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 129891.76042577019,
+          "dy": 126602.82759551775,
+          "profit": 3205.655191036072,
+          "fee_paid": 0.0
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 0.0,
+        "terminal_marginal_net_rate": 0.9499999999999998,
+        "fresh_marginal_net_rate": 0.95,
+        "final_balances": [
+          5129891.760425771,
+          4873397.172404482
+        ],
+        "final_usdc_value_share": 0.5,
+        "final_spot_usdt_per_usdc": 0.95,
+        "v_lp_usd": 9746794.344808964,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -3205.6551910359412,
+        "lp_minus_hodl_fraction": -0.00032878514779855806
+      },
+      "small_slippage": 0.00019996000799848979,
+      "large_slippage": 0.16666666666666674,
+      "lp_minus_hodl_fraction": -0.00032878514779855806
+    },
+    {
+      "pool": "uniswap_v2",
+      "fee": 0.0001,
+      "fee_index": 1,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.7000799780059,
+        "reference_price": 1.0,
+        "avg_price": 0.9997000799780059,
+        "slippage": 0.0002999200219940823,
+        "fee_free_avg_price": 0.9998000399920015,
+        "price_impact": 0.00019996000799848979,
+        "spot_before": 1.0,
+        "spot_after": 0.9996001399560132,
+        "slippage_vs_pool_spot": 0.0002999200219940823
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 833263.8877314621,
+        "reference_price": 1.0,
+        "avg_price": 0.8332638877314621,
+        "slippage": 0.1667361122685379,
+        "fee_free_avg_price": 0.8333333333333333,
+        "price_impact": 0.16666666666666674,
+        "spot_before": 1.0,
+        "spot_after": 0.6944560187114229,
+        "slippage_vs_pool_spot": 0.1667361122685379
+      },
+      "depeg": {
+        "pool": "uniswap_v2",
+        "fee": 0.0001,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 129648.22424748882,
+          "dy": 126359.13946013557,
+          "profit": 3193.326425021194,
+          "fee_paid": 12.964822424748883
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 12.316581303511438,
+        "terminal_marginal_net_rate": 0.9500000000000002,
+        "fresh_marginal_net_rate": 0.9499975989423124,
+        "final_balances": [
+          5129648.224247489,
+          4873640.860539865
+        ],
+        "final_usdc_value_share": 0.49997563060802064,
+        "final_spot_usdt_per_usdc": 0.9500926082031327,
+        "v_lp_usd": 9746806.67357498,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -3193.3264250196517,
+        "lp_minus_hodl_fraction": -0.00032752065897637453
+      },
+      "small_slippage": 0.0002999200219940823,
+      "large_slippage": 0.1667361122685379,
+      "lp_minus_hodl_fraction": -0.00032752065897637453
+    },
+    {
+      "pool": "uniswap_v2",
+      "fee": 0.0004,
+      "fee_index": 2,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.4001999120336,
+        "reference_price": 1.0,
+        "avg_price": 0.9994001999120335,
+        "slippage": 0.0005998000879664511,
+        "fee_free_avg_price": 0.9998000399920015,
+        "price_impact": 0.00019996000799848979,
+        "spot_before": 1.0,
+        "spot_after": 0.9996001999200335,
+        "slippage_vs_pool_spot": 0.0005998000879664511
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 833055.5370358024,
+        "reference_price": 1.0,
+        "avg_price": 0.8330555370358024,
+        "slippage": 0.16694446296419763,
+        "fee_free_avg_price": 0.8333333333333333,
+        "price_impact": 0.16666666666666674,
+        "spot_before": 1.0,
+        "spot_after": 0.6944907438273663,
+        "slippage_vs_pool_spot": 0.16694446296419763
+      },
+      "depeg": {
+        "pool": "uniswap_v2",
+        "fee": 0.0004,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 128917.24635386695,
+          "dy": 125627.85565970476,
+          "profit": 3156.47162353115,
+          "fee_paid": 51.566898541546784
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 48.988553614469446,
+        "terminal_marginal_net_rate": 0.9500000000000001,
+        "fresh_marginal_net_rate": 0.9499904485583875,
+        "final_balances": [
+          5128917.2463538665,
+          4874372.144340295
+        ],
+        "final_usdc_value_share": 0.49990249354580346,
+        "final_spot_usdt_per_usdc": 0.9503705967971063,
+        "v_lp_usd": 9746843.528376468,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -3156.471623532474,
+        "lp_minus_hodl_fraction": -0.000323740679336664
+      },
+      "small_slippage": 0.0005998000879664511,
+      "large_slippage": 0.16694446296419763,
+      "lp_minus_hodl_fraction": -0.000323740679336664
+    },
+    {
+      "pool": "uniswap_v2",
+      "fee": 0.003,
+      "fee_index": 3,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 996.8012378331761,
+        "reference_price": 1.0,
+        "avg_price": 0.9968012378331761,
+        "slippage": 0.0031987621668239097,
+        "fee_free_avg_price": 0.9998000399920015,
+        "price_impact": 0.00019996000799848979,
+        "spot_before": 1.0,
+        "spot_after": 0.9996007196085117,
+        "slippage_vs_pool_spot": 0.0031987621668239097
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 831248.9578122395,
+        "reference_price": 1.0,
+        "avg_price": 0.8312489578122395,
+        "slippage": 0.1687510421877605,
+        "fee_free_avg_price": 0.8333333333333333,
+        "price_impact": 0.16666666666666674,
+        "spot_before": 1.0,
+        "spot_after": 0.6947918403646267,
+        "slippage_vs_pool_spot": 0.1687510421877605
+      },
+      "depeg": {
+        "pool": "uniswap_v2",
+        "fee": 0.003,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 122558.81944227057,
+          "dy": 119276.24289393566,
+          "profit": 2845.364423778621,
+          "fee_paid": 367.6764583268117
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 349.2926354104711,
+        "terminal_marginal_net_rate": 0.9499999999999998,
+        "fresh_marginal_net_rate": 0.9499318128599938,
+        "final_balances": [
+          5122558.81944227,
+          4880723.757106064
+        ],
+        "final_usdc_value_share": 0.49926681789864397,
+        "final_spot_usdt_per_usdc": 0.9527901834102245,
+        "v_lp_usd": 9747154.63557622,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -2845.3644237797707,
+        "lp_minus_hodl_fraction": -0.000291832248592797
+      },
+      "small_slippage": 0.0031987621668239097,
+      "large_slippage": 0.1687510421877605,
+      "lp_minus_hodl_fraction": -0.000291832248592797
+    },
+    {
+      "pool": "uniswap_v2",
+      "fee": 0.01,
+      "fee_index": 4,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 989.8040188042768,
+        "reference_price": 1.0,
+        "avg_price": 0.9898040188042768,
+        "slippage": 0.01019598119572318,
+        "fee_free_avg_price": 0.9998000399920015,
+        "price_impact": 0.00019996000799848979,
+        "spot_before": 1.0,
+        "spot_after": 0.9996021187724847,
+        "slippage_vs_pool_spot": 0.01019598119572318
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 826377.2954924875,
+        "reference_price": 1.0,
+        "avg_price": 0.8263772954924875,
+        "slippage": 0.1736227045075125,
+        "fee_free_avg_price": 0.8333333333333333,
+        "price_impact": 0.16666666666666674,
+        "spot_before": 1.0,
+        "spot_after": 0.6956037840845855,
+        "slippage_vs_pool_spot": 0.1736227045075125
+      },
+      "depeg": {
+        "pool": "uniswap_v2",
+        "fee": 0.01,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 105230.15690949975,
+          "dy": 102051.55295617828,
+          "profit": 2082.9038921535102,
+          "fee_paid": 1052.3015690949976
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 999.6864906402477,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9498041838546128,
+        "final_balances": [
+          5105230.156909499,
+          4897948.447043822
+        ],
+        "final_usdc_value_share": 0.4975389717871649,
+        "final_spot_usdt_per_usdc": 0.9593981655097099,
+        "v_lp_usd": 9747917.096107846,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -2082.903892153874,
+        "lp_minus_hodl_fraction": -0.00021363116842603838
+      },
+      "small_slippage": 0.01019598119572318,
+      "large_slippage": 0.1736227045075125,
+      "lp_minus_hodl_fraction": -0.00021363116842603838
+    },
+    {
+      "pool": "curve",
+      "fee": 0,
+      "fee_index": 0,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.9980198058237,
+        "reference_price": 1.0,
+        "avg_price": 0.9999980198058237,
+        "slippage": 1.9801941762986885e-06,
+        "fee_free_avg_price": 0.9999980198058237,
+        "price_impact": 1.9801941762986885e-06,
+        "spot_before": 1.0,
+        "spot_after": 0.9999960396154134,
+        "slippage_vs_pool_spot": 1.9801941762986885e-06
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 997943.4311462018,
+        "reference_price": 1.0,
+        "avg_price": 0.9979434311462018,
+        "slippage": 0.002056568853798235,
+        "fee_free_avg_price": 0.9979434311462018,
+        "price_impact": 0.002056568853798235,
+        "spot_before": 1.0,
+        "spot_after": 0.9957242568120884,
+        "slippage_vs_pool_spot": 0.002056568853798235
+      },
+      "depeg": {
+        "pool": "curve",
+        "fee": 0,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 3542346.428547347,
+          "dy": 3495110.1939571435,
+          "profit": 129881.08683716413,
+          "fee_paid": 0.0
+        },
+        "fee_token": "USDT",
+        "fee_paid_usd": 0.0,
+        "terminal_marginal_net_rate": 0.9499999999999998,
+        "fresh_marginal_net_rate": 0.95,
+        "final_balances": [
+          8542346.428547347,
+          1504889.8060428565
+        ],
+        "final_usdc_value_share": 0.8435684818839637,
+        "final_spot_usdt_per_usdc": 0.95,
+        "v_lp_usd": 9620118.913162835,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -129881.08683716506,
+        "lp_minus_hodl_fraction": -0.013321137111504108
+      },
+      "small_slippage": 1.9801941762986885e-06,
+      "large_slippage": 0.002056568853798235,
+      "lp_minus_hodl_fraction": -0.013321137111504108
+    },
+    {
+      "pool": "curve",
+      "fee": 0.0001,
+      "fee_index": 1,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.8980200038432,
+        "reference_price": 1.0,
+        "avg_price": 0.9998980200038432,
+        "slippage": 0.00010197999615679798,
+        "fee_free_avg_price": 0.9999980198058237,
+        "price_impact": 1.9801941762986885e-06,
+        "spot_before": 1.0,
+        "spot_after": 0.9999960398134716,
+        "slippage_vs_pool_spot": 0.00010197999615679798
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 997843.6368030872,
+        "reference_price": 1.0,
+        "avg_price": 0.9978436368030872,
+        "slippage": 0.002156363196912814,
+        "fee_free_avg_price": 0.9979434311462018,
+        "price_impact": 0.002056568853798235,
+        "spot_before": 1.0,
+        "spot_after": 0.9957245542082899,
+        "slippage_vs_pool_spot": 0.002156363196912814
+      },
+      "depeg": {
+        "pool": "curve",
+        "fee": 0.0001,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 3540807.067875264,
+          "dy": 3493298.3633875633,
+          "profit": 129531.64890606236,
+          "fee_paid": 349.36477281603794
+        },
+        "fee_token": "USDT",
+        "fee_paid_usd": 349.36477281603794,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9500191096980777,
+        "final_balances": [
+          8540807.067875264,
+          1506701.6366124367
+        ],
+        "final_usdc_value_share": 0.8433858330357575,
+        "final_spot_usdt_per_usdc": 0.9501141211101887,
+        "v_lp_usd": 9620468.351093937,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -129531.64890606329,
+        "lp_minus_hodl_fraction": -0.013285297323698798
+      },
+      "small_slippage": 0.00010197999615679798,
+      "large_slippage": 0.002156363196912814,
+      "lp_minus_hodl_fraction": -0.013285297323698798
+    },
+    {
+      "pool": "curve",
+      "fee": 0.0004,
+      "fee_index": 2,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.5980205979014,
+        "reference_price": 1.0,
+        "avg_price": 0.9995980205979014,
+        "slippage": 0.0004019794020986289,
+        "fee_free_avg_price": 0.9999980198058237,
+        "price_impact": 1.9801941762986885e-06,
+        "spot_before": 1.0,
+        "spot_after": 0.9999960404076466,
+        "slippage_vs_pool_spot": 0.0004019794020986289
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 997544.2537737434,
+        "reference_price": 1.0,
+        "avg_price": 0.9975442537737435,
+        "slippage": 0.00245574622625655,
+        "fee_free_avg_price": 0.9979434311462018,
+        "price_impact": 0.002056568853798235,
+        "spot_before": 1.0,
+        "spot_after": 0.9957254463131673,
+        "slippage_vs_pool_spot": 0.00245574622625655
+      },
+      "depeg": {
+        "pool": "curve",
+        "fee": 0.0004,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 3536163.2464262014,
+          "dy": 3487839.299648762,
+          "profit": 128484.21554387081,
+          "fee_paid": 1395.6939974584882
+        },
+        "fee_token": "USDT",
+        "fee_paid_usd": 1395.6939974584882,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9500756015535935,
+        "final_balances": [
+          8536163.246426202,
+          1512160.7003512378
+        ],
+        "final_usdc_value_share": 0.8428355017829745,
+        "final_spot_usdt_per_usdc": 0.9504557838671404,
+        "v_lp_usd": 9621515.78445613,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -128484.21554386988,
+        "lp_minus_hodl_fraction": -0.013177868260909732
+      },
+      "small_slippage": 0.0004019794020986289,
+      "large_slippage": 0.00245574622625655,
+      "lp_minus_hodl_fraction": -0.013177868260909732
+    },
+    {
+      "pool": "curve",
+      "fee": 0.003,
+      "fee_index": 3,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 996.9980257464063,
+        "reference_price": 1.0,
+        "avg_price": 0.9969980257464063,
+        "slippage": 0.00300197425359372,
+        "fee_free_avg_price": 0.9999980198058237,
+        "price_impact": 1.9801941762986885e-06,
+        "spot_before": 1.0,
+        "spot_after": 0.9999960455571599,
+        "slippage_vs_pool_spot": 0.00300197425359372
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 994949.6008527632,
+        "reference_price": 1.0,
+        "avg_price": 0.9949496008527632,
+        "slippage": 0.005050399147236817,
+        "fee_free_avg_price": 0.9979434311462018,
+        "price_impact": 0.002056568853798235,
+        "spot_before": 1.0,
+        "spot_after": 0.9957331726329455,
+        "slippage_vs_pool_spot": 0.005050399147236817
+      },
+      "depeg": {
+        "pool": "curve",
+        "fee": 0.003,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 3494219.243339228,
+          "dy": 3438971.709183315,
+          "profit": 119463.42801104859,
+          "fee_paid": 10347.959004563636
+        },
+        "fee_token": "USDT",
+        "fee_paid_usd": 10347.959004563636,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9505140822281597,
+        "final_balances": [
+          8494219.243339228,
+          1561028.2908166852
+        ],
+        "final_usdc_value_share": 0.8379084821341067,
+        "final_spot_usdt_per_usdc": 0.9533742048426878,
+        "v_lp_usd": 9630536.571988951,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -119463.42801104859,
+        "lp_minus_hodl_fraction": -0.01225265928318447
+      },
+      "small_slippage": 0.00300197425359372,
+      "large_slippage": 0.005050399147236817,
+      "lp_minus_hodl_fraction": -0.01225265928318447
+    },
+    {
+      "pool": "curve",
+      "fee": 0.01,
+      "fee_index": 4,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 989.9980396077655,
+        "reference_price": 1.0,
+        "avg_price": 0.9899980396077654,
+        "slippage": 0.010001960392234555,
+        "fee_free_avg_price": 0.9999980198058237,
+        "price_impact": 1.9801941762986885e-06,
+        "spot_before": 1.0,
+        "spot_after": 0.9999960594212214,
+        "slippage_vs_pool_spot": 0.010001960392234555
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 987963.9968347398,
+        "reference_price": 1.0,
+        "avg_price": 0.9879639968347398,
+        "slippage": 0.012036003165260212,
+        "fee_free_avg_price": 0.9979434311462018,
+        "price_impact": 0.002056568853798235,
+        "spot_before": 1.0,
+        "spot_after": 0.9957539275677835,
+        "slippage_vs_pool_spot": 0.012036003165260212
+      },
+      "depeg": {
+        "pool": "curve",
+        "fee": 0.01,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          5000000.0,
+          5000000.0
+        ],
+        "initial_usdc_value_share": 0.5,
+        "pre_arb_usdc_value_share": 0.48717948717948717,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 3363334.9618514744,
+          "dy": 3290907.7766670547,
+          "profit": 95739.56290815445,
+          "fee_paid": 33241.49269360661
+        },
+        "fee_token": "USDT",
+        "fee_paid_usd": 33241.49269360661,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9512815454200008,
+        "final_balances": [
+          8363334.961851474,
+          1709092.2233329453
+        ],
+        "final_usdc_value_share": 0.8229701555629696,
+        "final_spot_usdt_per_usdc": 0.9608904499191927,
+        "v_lp_usd": 9654260.437091846,
+        "v_hodl_usd": 9750000.0,
+        "lp_minus_hodl_usd": -95739.56290815398,
+        "lp_minus_hodl_fraction": -0.009819442349554255
+      },
+      "small_slippage": 0.010001960392234555,
+      "large_slippage": 0.012036003165260212,
+      "lp_minus_hodl_fraction": -0.009819442349554255
+    },
+    {
+      "pool": "balancer",
+      "fee": 0,
+      "fee_index": 0,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.6875781079137,
+        "reference_price": 1.0,
+        "avg_price": 0.9996875781079138,
+        "slippage": 0.0003124218920862454,
+        "fee_free_avg_price": 0.9996875781079138,
+        "price_impact": 0.0003124218920862454,
+        "spot_before": 1.0,
+        "spot_after": 0.9993752343066578,
+        "slippage_vs_pool_spot": 0.0003124218920862454
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 751409.8460600518,
+        "reference_price": 1.0,
+        "avg_price": 0.7514098460600518,
+        "slippage": 0.2485901539399482,
+        "fee_free_avg_price": 0.7514098460600518,
+        "price_impact": 0.2485901539399482,
+        "spot_before": 1.0,
+        "spot_after": 0.5549289573066436,
+        "slippage_vs_pool_spot": 0.2485901539399482
+      },
+      "depeg": {
+        "pool": "balancer",
+        "fee": 0,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          8000000.0,
+          2000000.0
+        ],
+        "initial_usdc_value_share": 0.8,
+        "pre_arb_usdc_value_share": 0.7916666666666666,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 82491.6745434888,
+          "dy": 80408.22729592152,
+          "profit": 2041.1364796071575,
+          "fee_paid": 0.0
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 0.0,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.95,
+        "final_balances": [
+          8082491.674543489,
+          1919591.7727040786
+        ],
+        "final_usdc_value_share": 0.7999999999999999,
+        "final_spot_usdt_per_usdc": 0.95,
+        "v_lp_usd": 9597958.863520393,
+        "v_hodl_usd": 9600000.0,
+        "lp_minus_hodl_usd": -2041.136479606852,
+        "lp_minus_hodl_fraction": -0.00021261838329238042
+      },
+      "small_slippage": 0.0003124218920862454,
+      "large_slippage": 0.2485901539399482,
+      "lp_minus_hodl_fraction": -0.00021261838329238042
+    },
+    {
+      "pool": "balancer",
+      "fee": 0.0001,
+      "fee_index": 1,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.5876405813602,
+        "reference_price": 1.0,
+        "avg_price": 0.9995876405813602,
+        "slippage": 0.0004123594186398183,
+        "fee_free_avg_price": 0.9996875781079138,
+        "price_impact": 0.0003124218920862454,
+        "spot_before": 1.0,
+        "spot_after": 0.9993752842691757,
+        "slippage_vs_pool_spot": 0.0004123594186398183
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 751354.3516228176,
+        "reference_price": 1.0,
+        "avg_price": 0.7513543516228176,
+        "slippage": 0.2486456483771824,
+        "fee_free_avg_price": 0.7514098460600518,
+        "price_impact": 0.2485901539399482,
+        "spot_before": 1.0,
+        "spot_after": 0.5549536215009699,
+        "slippage_vs_pool_spot": 0.2486456483771824
+      },
+      "depeg": {
+        "pool": "balancer",
+        "fee": 0.0001,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          8000000.0,
+          2000000.0
+        ],
+        "initial_usdc_value_share": 0.8,
+        "pre_arb_usdc_value_share": 0.7916666666666666,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 82338.2520688234,
+          "dy": 80254.64613175427,
+          "profit": 2033.3066663720383,
+          "fee_paid": 8.233825206882342
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 7.822133946538225,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9499990321941865,
+        "final_balances": [
+          8082338.252068823,
+          1919745.3538682456
+        ],
+        "final_usdc_value_share": 0.7999841617285851,
+        "final_spot_usdt_per_usdc": 0.9500940415983463,
+        "v_lp_usd": 9597966.693333628,
+        "v_hodl_usd": 9600000.0,
+        "lp_minus_hodl_usd": -2033.306666372344,
+        "lp_minus_hodl_fraction": -0.00021180277774711915
+      },
+      "small_slippage": 0.0004123594186398183,
+      "large_slippage": 0.2486456483771824,
+      "lp_minus_hodl_fraction": -0.00021180277774711915
+    },
+    {
+      "pool": "balancer",
+      "fee": 0.0004,
+      "fee_index": 2,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 999.2878279642284,
+        "reference_price": 1.0,
+        "avg_price": 0.9992878279642284,
+        "slippage": 0.0007121720357715633,
+        "fee_free_avg_price": 0.9996875781079138,
+        "price_impact": 0.0003124218920862454,
+        "spot_before": 1.0,
+        "spot_after": 0.9993754341567483,
+        "slippage_vs_pool_spot": 0.0007121720357715633
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 751187.8498114275,
+        "reference_price": 1.0,
+        "avg_price": 0.7511878498114275,
+        "slippage": 0.2488121501885725,
+        "fee_free_avg_price": 0.7514098460600518,
+        "price_impact": 0.2485901539399482,
+        "spot_before": 1.0,
+        "spot_after": 0.5550276223060322,
+        "slippage_vs_pool_spot": 0.2488121501885725
+      },
+      "depeg": {
+        "pool": "balancer",
+        "fee": 0.0004,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          8000000.0,
+          2000000.0
+        ],
+        "initial_usdc_value_share": 0.8,
+        "pre_arb_usdc_value_share": 0.7916666666666666,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 81877.72281792261,
+          "dy": 79793.73670909475,
+          "profit": 2009.9000320682826,
+          "fee_paid": 32.751089127169045
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 31.11353467081059,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9499961502096742,
+        "final_balances": [
+          8081877.722817923,
+          1920206.2632909052
+        ],
+        "final_usdc_value_share": 0.799936628055355,
+        "final_spot_usdt_per_usdc": 0.9503763007299662,
+        "v_lp_usd": 9597990.09996793,
+        "v_hodl_usd": 9600000.0,
+        "lp_minus_hodl_usd": -2009.900032069534,
+        "lp_minus_hodl_fraction": -0.0002093645866739098
+      },
+      "small_slippage": 0.0007121720357715633,
+      "large_slippage": 0.2488121501885725,
+      "lp_minus_hodl_fraction": -0.0002093645866739098
+    },
+    {
+      "pool": "balancer",
+      "fee": 0.003,
+      "fee_index": 3,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 996.6894495945999,
+        "reference_price": 1.0,
+        "avg_price": 0.9966894495945998,
+        "slippage": 0.003310550405400181,
+        "fee_free_avg_price": 0.9996875781079138,
+        "price_impact": 0.0003124218920862454,
+        "spot_before": 1.0,
+        "spot_after": 0.9993767331835548,
+        "slippage_vs_pool_spot": 0.003310550405400181
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 749743.6709403172,
+        "reference_price": 1.0,
+        "avg_price": 0.7497436709403172,
+        "slippage": 0.25025632905968276,
+        "fee_free_avg_price": 0.7514098460600518,
+        "price_impact": 0.2485901539399482,
+        "spot_before": 1.0,
+        "spot_after": 0.5556694795820812,
+        "slippage_vs_pool_spot": 0.25025632905968276
+      },
+      "depeg": {
+        "pool": "balancer",
+        "fee": 0.003,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          8000000.0,
+          2000000.0
+        ],
+        "initial_usdc_value_share": 0.8,
+        "pre_arb_usdc_value_share": 0.7916666666666666,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 77869.95952637935,
+          "dy": 75788.73315812189,
+          "profit": 1812.271608061521,
+          "fee_paid": 233.60987857913804
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 221.92938465018113,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9499725262493997,
+        "final_balances": [
+          8077869.95952638,
+          1924211.2668418782
+        ],
+        "final_usdc_value_share": 0.7995234807556472,
+        "final_spot_usdt_per_usdc": 0.9528310193073216,
+        "v_lp_usd": 9598187.728391938,
+        "v_hodl_usd": 9600000.0,
+        "lp_minus_hodl_usd": -1812.2716080620885,
+        "lp_minus_hodl_fraction": -0.00018877829250646755
+      },
+      "small_slippage": 0.003310550405400181,
+      "large_slippage": 0.25025632905968276,
+      "lp_minus_hodl_fraction": -0.00018877829250646755
+    },
+    {
+      "pool": "balancer",
+      "fee": 0.01,
+      "fee_index": 4,
+      "small": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000,
+        "dy": 989.6937945381964,
+        "reference_price": 1.0,
+        "avg_price": 0.9896937945381964,
+        "slippage": 0.010306205461803608,
+        "fee_free_avg_price": 0.9996875781079138,
+        "price_impact": 0.0003124218920862454,
+        "spot_before": 1.0,
+        "spot_after": 0.9993802305739091,
+        "slippage_vs_pool_spot": 0.010306205461803608
+      },
+      "large": {
+        "i": 0,
+        "j": 1,
+        "dx": 1000000,
+        "dy": 745845.1074721277,
+        "reference_price": 1.0,
+        "avg_price": 0.7458451074721276,
+        "slippage": 0.2541548925278724,
+        "fee_free_avg_price": 0.7514098460600518,
+        "price_impact": 0.2485901539399482,
+        "spot_before": 1.0,
+        "spot_after": 0.5574021744568322,
+        "slippage_vs_pool_spot": 0.2541548925278724
+      },
+      "depeg": {
+        "pool": "balancer",
+        "fee": 0.01,
+        "usdc_market_price_usd": 0.95,
+        "initial_balances": [
+          8000000.0,
+          2000000.0
+        ],
+        "initial_usdc_value_share": 0.8,
+        "pre_arb_usdc_value_share": 0.7916666666666666,
+        "arbitrage": {
+          "i": 0,
+          "j": 1,
+          "dx": 66930.95006553731,
+          "dy": 64911.98016751579,
+          "profit": 1327.577605255341,
+          "fee_paid": 669.3095006553731
+        },
+        "fee_token": "USDC",
+        "fee_paid_usd": 635.8440256226044,
+        "terminal_marginal_net_rate": 0.95,
+        "fresh_marginal_net_rate": 0.9499211789428273,
+        "final_balances": [
+          8066930.950065537,
+          1935088.0198324842
+        ],
+        "final_usdc_value_share": 0.7984004522002737,
+        "final_spot_usdt_per_usdc": 0.9595163423664923,
+        "v_lp_usd": 9598672.422394743,
+        "v_hodl_usd": 9600000.0,
+        "lp_minus_hodl_usd": -1327.5776052568108,
+        "lp_minus_hodl_fraction": -0.0001382893338809178
+      },
+      "small_slippage": 0.010306205461803608,
+      "large_slippage": 0.2541548925278724,
+      "lp_minus_hodl_fraction": -0.0001382893338809178
+    }
+  ]
+}

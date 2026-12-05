@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三種AMM的滑點與LP損益</title>
+<style>
+  :root { color-scheme: light; --ink: #212321; --muted: #616161; --rule: #d4d7d5; --grid: #eaecea; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 400 16px/1.65 "Noto Sans TC", "PingFang TC", sans-serif; }
+  main { width: min(100% - 64px, 1240px); margin: 0 auto; }
+  header { padding: 46px 0 25px; }
+  h1, h2, h3, th { font-weight: 400; }
+  h1 { margin: 0; font-size: clamp(25px, 4vw, 44px); line-height: 1.25; }
+  h2 { margin: 0 0 5px; font-size: 24px; }
+  h3 { margin: 0; font-size: 17px; }
+  p { margin: 0; }
+  header p { max-width: 68ch; margin-top: 12px; }
+  .muted, figcaption, .note { color: var(--muted); }
+  section { border-top: 1px solid var(--rule); padding: 23px 0 28px; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+  .section-head h2 { margin: 0; }
+  .settings { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px 18px; }
+  .settings label { display: grid; gap: 4px; font-size: 14px; }
+  input, button { font: inherit; color: inherit; }
+  input[type=number] { width: 100%; min-height: 44px; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 5px 6px; background: #f7f8f7; font-size: 16px; font-variant-numeric: tabular-nums; }
+  input:invalid { border-color: #a21d48; }
+  button { border: 0; background: transparent; padding: 7px 0; cursor: pointer; text-decoration: underline; text-decoration-color: #949994; text-underline-offset: 4px; }
+  input:focus-visible, button:focus-visible { outline: 2px solid #616161; outline-offset: 2px; }
+  .options, .keys, .shortcuts { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; }
+  .options { justify-content: space-between; margin-top: 9px; font-size: 14px; }
+  .limit { display: inline-flex; gap: 6px; align-items: center; min-height: 38px; cursor: pointer; }
+  .limit input { margin: 0; accent-color: var(--ink); }
+  .keys { padding: 0; margin: 14px 0 19px; list-style: none; font-size: 14px; }
+  .keys li { display: inline-flex; align-items: center; gap: 6px; color: var(--series); }
+  .keys li::before { content: ""; width: 18px; border-top: 2px solid currentColor; }
+  .keys li:last-child::before { border-top-style: dashed; }
+  .chart-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .chart-grid.depeg { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 19px; gap: 28px; }
+  figure { min-width: 0; margin: 0; }
+  figure svg { display: block; width: 100%; height: auto; overflow: hidden; margin-top: 9px; font-size: 11px; font-variant-numeric: tabular-nums; }
+  svg text { fill: var(--muted); }
+  svg .grid { stroke: var(--grid); }
+  svg .axis { stroke: #989d99; }
+  svg .reference, svg .selected { stroke: #616161; stroke-dasharray: 4 4; }
+  svg .selected { stroke: #989d99; }
+  svg .series { fill: none; stroke-width: 2; stroke-linejoin: round; }
+  svg .series, svg line, svg rect { vector-effect: non-scaling-stroke; }
+  figcaption, .note { margin-top: 7px; font-size: 13px; line-height: 1.55; }
+  table { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th, td { width: 25%; padding: 7px 9px; border-bottom: 1px solid var(--grid); text-align: right; }
+  tr > :first-child { padding-left: 0; text-align: left; }
+  tr > :last-child { padding-right: 0; }
+  thead th { border-bottom-color: var(--rule); }
+  tbody td { white-space: nowrap; }
+  table + .note { margin-top: 10px; }
+  footer { border-top: 1px solid var(--rule); padding: 15px 0 28px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 950px) { .settings { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 760px) {
+    main { width: calc(100% - 36px); }
+    header { padding-top: 27px; }
+    .chart-grid, .chart-grid.depeg { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .chart-grid figure + figure { border-top: 1px solid var(--grid); padding-top: 14px; }
+  }
+  @media (max-width: 480px) {
+    .settings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .keys { gap: 5px 12px; }
+    .keys li::before { width: 12px; }
+    h2 { font-size: 21px; }
+    th, td { font-size: 12px; width: auto; padding-inline: 4px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>三種AMM的滑點與LP損益</h1>
+    <p class="muted">用同一組USDC與USDT比較定價曲線、交易成本與脫鉤後的池內資產變化。</p>
+  </header>
+  <section aria-labelledby="parameters-title">
+    <div class="section-head"><h2 id="parameters-title">模擬參數</h2><button type="reset" form="parameters">恢復預設值</button></div>
+    <form id="parameters">
+      <div class="settings">
+        <label for="tvl">初始池值，美元<input id="tvl" type="number" inputmode="decimal" min="10000" max="10000000000" step="any" value="10000000" required></label>
+        <label for="fee">共同費率，%<input id="fee" type="number" inputmode="decimal" min="0" max="10" step="any" value="0.04" required></label>
+        <label for="amplification">Curve放大係數A<input id="amplification" type="number" inputmode="decimal" min="1" max="10000" step="any" value="100" required></label>
+        <label for="weight">Balancer USDC權重，%<input id="weight" type="number" inputmode="decimal" min="1" max="99" step="any" value="80" required></label>
+        <label for="trade">賣出USDC數量<input id="trade" type="number" inputmode="decimal" min="100" max="5000000" step="any" value="1000" required></label>
+        <label for="external">USDC外部價格，美元<input id="external" type="number" inputmode="decimal" min="0.01" max="2" step="any" value="0.95" required></label>
+      </div>
+      <div class="options">
+        <div class="shortcuts"><button type="button" id="small">小額交易1,000</button><button type="button" id="large">大額交易1,000,000</button></div>
+        <label class="limit"><input id="limit" type="checkbox">啟用Balancer單筆30%輸入上限</label>
+      </div>
+      <p class="note" id="input-note" role="status" hidden></p>
+    </form>
+  </section>
+  <section aria-labelledby="trading-title">
+    <h2 id="trading-title">定價曲線與成交價格</h2>
+    <p class="muted">初始參考價為每USDC 1 USDT。每筆交易從初始庫存賣出USDC，各筆互不影響。</p>
+    <ul class="keys" aria-label="圖例">
+      <li style="--series:#C2185B">Uniswap v2</li><li style="--series:#1565C0">Curve</li><li style="--series:#2E7D32">Balancer</li><li style="--series:#616161">參考值</li>
+    </ul>
+    <div class="chart-grid">
+      <figure>
+        <h3 id="invariant-title">不變量曲線</h3>
+        <svg id="invariant" role="img" aria-labelledby="invariant-title" aria-describedby="invariant-note"></svg>
+        <figcaption id="invariant-note">圓點為初始庫存。沿曲線移動時不計手續費。</figcaption>
+      </figure>
+      <figure>
+        <h3 id="execution-title">平均成交價格</h3>
+        <svg id="execution" role="img" aria-labelledby="execution-title" aria-describedby="execution-note"></svg>
+        <figcaption id="execution-note">每賣出1 USDC收到的USDT。直線標示目前的交易量。</figcaption>
+      </figure>
+      <figure>
+        <h3 id="slippage-title">滑點</h3>
+        <svg id="slippage" role="img" aria-labelledby="slippage-title" aria-describedby="slippage-note"></svg>
+        <figcaption id="slippage-note">相對於初始參考價的成交折價，含手續費。</figcaption>
+      </figure>
+    </div>
+    <table aria-label="目前交易量的報價比較"><thead></thead><tbody id="trade-rows"></tbody></table>
+    <p class="note" id="trade-note">價格衝擊比較不含費的平均成交價與交易前即期價格。</p>
+  </section>
+  <section aria-labelledby="depeg-title">
+    <h2 id="depeg-title">脫鉤套利與LP損益</h2>
+    <p class="muted">USDT外部價格維持1美元。套利從初始庫存開始，假設外部流動性無限、交易不計燃料費，且手續費全數留在池內。套利者選擇利潤最高的一筆交易，未達上限時成交至該筆交易的淨邊際價格等於外部價格。</p>
+    <div class="chart-grid depeg">
+      <figure>
+        <h3 id="composition-title">池內USDC市值占比</h3>
+        <svg id="composition" role="img" aria-labelledby="composition-title" aria-describedby="composition-note"></svg>
+        <figcaption id="composition-note">空心為脫鉤前，按每枚USDC 1美元計價。實心為套利後，按設定的外部價格計價。</figcaption>
+      </figure>
+      <figure>
+        <h3 id="divergence-title">LP與持有初始資產的價值差</h3>
+        <svg id="divergence" role="img" aria-labelledby="divergence-title" aria-describedby="divergence-note"></svg>
+        <figcaption id="divergence-note">以外部價格折算美元。實心採用共同費率，空心以零費率重新套利。</figcaption>
+      </figure>
+    </div>
+    <table aria-label="套利後池內庫存與LP損益"><thead></thead><tbody id="depeg-rows"></tbody></table>
+    <p class="note">持有基準按各池初始庫存計算。百分比以各池的持有價值為分母。</p>
+  </section>
+  <footer>分散式金融導論期末專題 · 陳品豪</footer>
+</main>
+
+<script id="amm-engine">
+'use strict';
+
+globalThis.AMM = (() => {
+  function stableD(xp, a) {
+    const n = xp.length;
+    const ann = a * n;
+    const sum = xp.reduce((total, x) => total + x, 0);
+    if (sum === 0) return 0;
+    let d = sum;
+    for (let k = 0; k < 255; k++) {
+      let product = d;
+      for (const x of xp) product *= d / (x * n);
+      const next = (ann * sum + product * n) * d / ((ann - 1) * d + (n + 1) * product);
+      if (Math.abs(next - d) <= 2 * Number.EPSILON * next) return next;
+      d = next;
+    }
+    throw new Error('Curve不變量未收斂');
+  }
+
+  function stableY(i, j, x, xp, d, a) {
+    const n = xp.length;
+    const ann = a * n;
+    let c = d;
+    let sum = 0;
+    for (let k = 0; k < n; k++) {
+      if (k === j) continue;
+      const balance = k === i ? x : xp[k];
+      sum += balance;
+      c *= d / (balance * n);
+    }
+    c *= d / (ann * n);
+    const b = sum + d / ann;
+    let y = d;
+    for (let k = 0; k < 255; k++) {
+      const next = (y * y + c) / (2 * y + b - d);
+      if (Math.abs(next - y) <= 8 * Number.EPSILON * Math.max(d, next)) return next;
+      y = next;
+    }
+    throw new Error('Curve輸出庫存未收斂');
+  }
+
+  class Pool {
+    constructor(balances, fee) {
+      this.balances = [...balances];
+      this.fee = fee;
+    }
+
+    max_input() { return Infinity; }
+    fee_paid(dx) { return dx * this.fee; }
+
+    get_amount_out(i, j, dx) {
+      if (dx < 0 || dx > this.max_input(i)) throw new RangeError('輸入數量超出交易範圍');
+      return dx === 0 ? 0 : this.pricing(i, j).out(dx);
+    }
+
+    swap(i, j, dx) {
+      const dy = this.get_amount_out(i, j, dx);
+      this.balances[i] += dx;
+      this.balances[j] -= dy;
+      return dy;
+    }
+
+    value(prices) { return this.balances.reduce((sum, x, i) => sum + x * prices[i], 0); }
+  }
+
+  class UniswapV2Pool extends Pool {
+    copy() { return new UniswapV2Pool(this.balances, this.fee); }
+    spot_price(i, j) { return this.balances[j] / this.balances[i]; }
+
+    pricing(i, j) {
+      const x = this.balances[i], y = this.balances[j], net = 1 - this.fee;
+      return {
+        out: dx => y * (net * dx / (x + net * dx)),
+        marginal: dx => net * y * x / (x + net * dx) ** 2,
+        reserve: updatedX => y * (x / updatedX),
+      };
+    }
+  }
+
+  class CurveStableSwapPool extends Pool {
+    constructor(balances, A, fee, rates = balances.map(() => 1)) {
+      super(balances, fee);
+      this.A = A;
+      this.rates = [...rates];
+    }
+
+    copy() { return new CurveStableSwapPool(this.balances, this.A, this.fee, this.rates); }
+    fee_paid(dx, dy) { return dy * this.fee / (1 - this.fee); }
+
+    pricing(i, j) {
+      const ri = this.rates[i], rj = this.rates[j];
+      const xp = this.balances.map((x, k) => x * this.rates[k]);
+      const d = stableD(xp, this.A);
+      const n = xp.length, ann = this.A * n, net = 1 - this.fee;
+      const solve = x => stableY(i, j, x, xp, d, this.A);
+      let fixedProduct = d;
+      for (let k = 0; k < n; k++) {
+        if (k !== i && k !== j) fixedProduct *= d / (n * xp[k]);
+      }
+      const slope = (x, y) => {
+        const product = fixedProduct * (d / (n * x)) * (d / (n * y));
+        return (ri / rj) * (ann + product / x) / (ann + product / y);
+      };
+      return {
+        out: dx => (xp[j] - solve(xp[i] + dx * ri)) * net / rj,
+        marginal: dx => {
+          const x = xp[i] + dx * ri;
+          return net * slope(x, dx === 0 ? xp[j] : solve(x));
+        },
+        reserve: updatedX => solve(updatedX * ri) / rj,
+      };
+    }
+
+    spot_price(i, j) { return this.pricing(i, j).marginal(0) / (1 - this.fee); }
+  }
+
+  class BalancerWeightedPool extends Pool {
+    constructor(balances, weights, fee, maxInRatio = null) {
+      super(balances, fee);
+      this.weights = [...weights];
+      this.maxInRatio = maxInRatio;
+    }
+
+    copy() { return new BalancerWeightedPool(this.balances, this.weights, this.fee, this.maxInRatio); }
+    max_input(i) { return this.maxInRatio === null ? Infinity : this.balances[i] * this.maxInRatio / (1 - this.fee); }
+    spot_price(i, j) { return (this.balances[j] / this.balances[i]) * (this.weights[i] / this.weights[j]); }
+
+    pricing(i, j) {
+      const x = this.balances[i], y = this.balances[j], net = 1 - this.fee;
+      const power = this.weights[i] / this.weights[j];
+      return {
+        out: dx => -y * Math.expm1(-power * Math.log1p(net * dx / x)),
+        marginal: dx => (net * power * y / x) * Math.exp(-(power + 1) * Math.log1p(net * dx / x)),
+        reserve: updatedX => y * (x / updatedX) ** power,
+      };
+    }
+  }
+
+  function arbitrage_to_market(pool, prices) {
+    let best = { i: null, j: null, dx: 0, dy: 0, profit: 0, fee_paid: 0 };
+    for (let i = 0; i < prices.length; i++) {
+      for (let j = 0; j < prices.length; j++) {
+        if (i === j) continue;
+        const target = prices[i] / prices[j];
+        const quote = pool.pricing(i, j);
+        if (quote.marginal(0) <= target * (1 + 8 * Number.EPSILON)) continue;
+        // Differentiate the output of the whole trade at its original balances,
+        // rather than the spot quote after the retained fees enter the reserves.
+        const cap = pool.max_input(i);
+        let lo = 0, hi = Math.min(cap, pool.balances[i]);
+        while (hi < cap && quote.marginal(hi) > target) hi = Math.min(cap, hi * 2);
+        if (quote.marginal(hi) <= target) {
+          for (let k = 0; k < 56; k++) {
+            const mid = lo + (hi - lo) / 2;
+            if (quote.marginal(mid) > target) lo = mid;
+            else hi = mid;
+          }
+        }
+        const dy = quote.out(hi);
+        const profit = dy * prices[j] - hi * prices[i];
+        if (profit > best.profit) best = { i, j, dx: hi, dy, profit, fee_paid: pool.fee_paid(hi, dy) };
+      }
+    }
+    if (best.i !== null) pool.swap(best.i, best.j, best.dx);
+    return best;
+  }
+
+  return { UniswapV2Pool, CurveStableSwapPool, BalancerWeightedPool, arbitrage_to_market };
+})();
+</script>
+
+<script>
+'use strict';
+
+(() => {
+  const { UniswapV2Pool, CurveStableSwapPool, BalancerWeightedPool, arbitrage_to_market } = AMM;
+  const models = [
+    { name: 'Uniswap v2', color: '#C2185B', create: s => new UniswapV2Pool([s.tvl / 2, s.tvl / 2], s.fee) },
+    { name: 'Curve', color: '#1565C0', create: s => new CurveStableSwapPool([s.tvl / 2, s.tvl / 2], s.a, s.fee) },
+    { name: 'Balancer', color: '#2E7D32', create: s => new BalancerWeightedPool([s.tvl * s.weight, s.tvl * (1 - s.weight)], [s.weight, 1 - s.weight], s.fee, s.limit ? 0.3 : null) },
+  ];
+  const find = id => document.getElementById(id);
+  const form = find('parameters');
+  const fields = [...form.querySelectorAll('input[type=number]')];
+  const axisGroups = [find('invariant'), find('execution'), find('slippage'), find('composition'), find('divergence')];
+  const low = Number(find('trade').min);
+  const high = Number(find('trade').max);
+  const fromLog = Math.log10(low), toLog = Math.log10(high);
+  const formatter = (minimumFractionDigits, maximumFractionDigits, signDisplay = 'auto') =>
+    new Intl.NumberFormat('zh-TW', { minimumFractionDigits, maximumFractionDigits, signDisplay }).format;
+  const fixed = formatter(6, 6), amount = formatter(0, 2), percentage = formatter(2, 4);
+  const twoDecimals = formatter(2, 2), signed = formatter(2, 2, 'exceptZero'), signedPct = formatter(4, 4, 'exceptZero');
+  const percent = (value, format = percentage) => `${format(value * 100)}%`;
+  const chartNum = new Intl.NumberFormat('zh-TW', { maximumSignificantDigits: 3 }).format;
+  const short = n => Math.abs(n) >= 1e8 ? `${chartNum(n / 1e8)}億` : Math.abs(n) >= 1e4 ? `${chartNum(n / 1e4)}萬` : chartNum(n);
+  const sequence = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+  let market, trade, depeg;
+
+  function createMarket(s) {
+    const sizes = sequence(97, i => i === 0 ? low : i === 96 ? high : 10 ** (fromLog + (toLog - fromLog) * i / 96));
+    return models.map(model => {
+      const pool = model.create(s), free = model.create({ ...s, fee: 0 });
+      const quote = pool.pricing(0, 1), cap = pool.max_input(0);
+      const domain = cap > low && cap < high ? [...sizes.filter(dx => dx < cap), cap] : sizes.filter(dx => dx <= cap);
+      return {
+        ...model, pool, free,
+        invariant: sequence(161, i => {
+          const x = s.tvl * (0.01 + 1.29 * i / 160);
+          return [x, quote.reserve(x)];
+        }),
+        execution: domain.map(dx => [Math.log10(dx), quote.out(dx) / dx]),
+      };
+    });
+  }
+
+  function analyzeTrade(market, dx) {
+    return market.map(({ pool, free }) => {
+      if (dx > pool.max_input(0)) return null;
+      const post = pool.copy();
+      const avg = post.swap(0, 1, dx) / dx;
+      return { avg, slippage: 1 - avg, impact: 1 - free.get_amount_out(0, 1, dx) / (dx * pool.spot_price(0, 1)), spot: post.spot_price(0, 1) };
+    });
+  }
+
+  function analyzeDepeg(market, price) {
+    const prices = [price, 1];
+    return market.map(({ pool, free }) => {
+      const hodl = pool.value(prices), initialShare = pool.balances[0] / (pool.balances[0] + pool.balances[1]);
+      const post = pool.copy(), zeroFee = free.copy();
+      const arb = arbitrage_to_market(post, prices);
+      arbitrage_to_market(zeroFee, prices);
+      const lp = post.value(prices);
+      return { hodl, lp, initialShare, postShare: post.balances[0] * price / lp, balances: post.balances,
+        diff: lp - hodl, freeDiff: zeroFee.value(prices) - hodl, arb };
+    });
+  }
+
+  function line(x1, y1, x2, y2, cls) {
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="${cls}"/>`;
+  }
+
+  function label(x, y, value, anchor = 'middle', color) {
+    return `<text x="${x}" y="${y}" text-anchor="${anchor}"${color ? ` style="fill:${color}"` : ''}>${value}</text>`;
+  }
+
+  function circle(x, y, color) { return `<circle cx="${x}" cy="${y}" r="3.5" fill="${color}" stroke="white" stroke-width="1"/>`; }
+
+  function path(points, color, x, y) {
+    if (points.length === 0) return '';
+    if (points.length === 1) return circle(x(points[0][0]), y(points[0][1]), color);
+    return `<path class="series" stroke="${color}" d="M${points.map(([a, b]) => `${x(a).toFixed(2)},${y(b).toFixed(2)}`).join('L')}"/>`;
+  }
+
+  function chart(svg, { xMax, xMin = 0, yMax, yMin = 0, xTicks, yTicks, xFmt, yFmt, xTitle, yTitle, draw }) {
+    const w = Math.round(svg.getBoundingClientRect().width), h = 216;
+    if (!w) return;
+    const l = 51, r = w - 20, t = 25, b = h - 45;
+    const x = v => l + (r - l) * (v - xMin) / (xMax - xMin);
+    const y = v => b - (b - t) * (v - yMin) / (yMax - yMin);
+    const clip = `${svg.id}-plot`;
+    svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    svg.innerHTML = `<defs><clipPath id="${clip}"><rect x="${l - 4}" y="${t - 4}" width="${r - l + 8}" height="${b - t + 8}"/></clipPath></defs>`
+      + label(l, 13, yTitle, 'start')
+      + yTicks.map(v => line(l, y(v), r, y(v), 'grid') + label(l - 7, y(v) + 4, yFmt(v), 'end')).join('')
+      + line(l, t, l, b, 'axis') + line(l, b, r, b, 'axis')
+      + xTicks.map(v => line(x(v), b, x(v), b + 4, 'axis') + label(x(v), b + 17, xFmt(v))).join('')
+      + label(r, h - 4, xTitle, 'end') + `<g clip-path="url(#${clip})">${draw(x, y, l, r, t, b)}</g>`;
+  }
+
+  function drawTradingCharts() {
+    if (!market) return;
+    const { tvl, dx } = trade;
+    chart(axisGroups[0], {
+      xMax: tvl * 1.3, yMax: tvl * 1.05,
+      xTicks: sequence(5, i => tvl * i * 0.3), yTicks: sequence(5, i => tvl * i * 0.25),
+      xFmt: short, yFmt: short, xTitle: 'USDC庫存', yTitle: 'USDT庫存',
+      draw: (x, y) => market.map(m => path(m.invariant, m.color, x, y)).join('')
+        + market.map(m => circle(x(m.pool.balances[0]), y(m.pool.balances[1]), m.color)).join(''),
+    });
+    const worstSlippage = Math.max(...market.map(m => 1 - (m.execution.at(-1)?.[1] ?? 1)));
+    const step = 10 ** Math.floor(Math.log10(worstSlippage / 4));
+    const tick = [1, 2, 2.5, 5, 10].find(n => n * step >= worstSlippage / 4) * step;
+    const tickCount = Math.ceil(worstSlippage / tick);
+    const depth = Math.min(1, tickCount * tick);
+    const axisTicks = sequence(tickCount + 1, i => i * tick).filter(v => v <= depth);
+    for (const slippage of [false, true]) {
+      const change = slippage ? price => 1 - price : price => price;
+      chart(axisGroups[slippage ? 2 : 1], {
+        xMin: fromLog, xMax: toLog, yMin: slippage ? 0 : 1 - depth, yMax: slippage ? depth * 1.02 : 1 + depth * 0.02,
+        xTicks: [2, 3, 4, 5, 6, toLog],
+        yTicks: slippage ? axisTicks : axisTicks.map(v => 1 - v).reverse(),
+        xFmt: v => short(10 ** v), yFmt: slippage ? v => `${chartNum(100 * v)}%` : v => v.toFixed(Math.max(2, 1 - Math.floor(Math.log10(step)))),
+        xTitle: '賣出USDC數量，對數刻度', yTitle: slippage ? '滑點' : 'USDT／USDC',
+        draw: (x, y, l, r, t, b) => line(l, y(change(1)), r, y(change(1)), 'reference')
+          + line(x(Math.log10(dx)), t, x(Math.log10(dx)), b, 'selected')
+          + market.map(m => path(m.execution, m.color, x, price => y(change(price)))).join('')
+          + market.map((m, i) => trade.metrics[i] ? circle(x(Math.log10(dx)), y(change(trade.metrics[i].avg)), m.color) : '').join(''),
+      });
+    }
+  }
+
+  function drawDepegCharts() {
+    if (!depeg) return;
+    drawBars(axisGroups[3], true);
+    drawBars(axisGroups[4], false);
+  }
+
+  function drawBars(svg, composition) {
+    const w = Math.round(svg.getBoundingClientRect().width), h = 178;
+    if (!w) return;
+    const l = 91, r = w - 28, t = 9, b = h - 42;
+    const maximumLoss = Math.max(...depeg.flatMap(d => [-d.diff, -d.freeDiff]));
+    const power = 10 ** Math.floor(Math.log10(maximumLoss || 1));
+    const step = Math.ceil(maximumLoss / (3 * power)) * power || 1;
+    const min = composition ? 0 : -3 * step, max = composition ? 1 : 0;
+    const x = v => l + (r - l) * (v - min) / (max - min);
+    const ticks = sequence(composition ? 5 : 4, i => composition ? i / 4 : (i - 3) * step);
+    const rect = (value, y, color, filled) => {
+      const [p, q] = [x(0), x(value)];
+      return `<rect x="${Math.min(p, q)}" y="${y}" width="${Math.abs(q - p)}" height="10" fill="${filled ? color : 'none'}" stroke="${color}"/>`;
+    };
+    svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    svg.innerHTML = ticks.map(v => line(x(v), t, x(v), b, v === 0 && !composition ? 'reference' : 'grid')
+      + label(x(v), b + 17, composition ? `${v * 100}%` : short(v))).join('')
+      + line(l, b, r, b, 'axis') + label(r, h - 4, composition ? 'USDC占池內總市值比例' : 'LP價值減持有價值，美元', 'end')
+      + market.map((m, i) => {
+        const y = t + 11 + i * 42, d = depeg[i];
+        const top = composition ? d.initialShare : d.freeDiff;
+        const bottom = composition ? d.postShare : d.diff;
+        return label(0, y + 13, m.name, 'start', m.color) + rect(top, y, m.color, false) + rect(bottom, y + 13, m.color, true);
+      }).join('');
+  }
+
+  function row(name, values) {
+    return `<tr><th scope="row">${name}</th>${values.map(value => `<td>${value}</td>`).join('')}</tr>`;
+  }
+
+  function renderTrade() {
+    const values = select => trade.metrics.map(m => m ? select(m) : '超出上限');
+    find('trade-rows').innerHTML = row('平均成交價', values(m => fixed(m.avg)))
+      + row('滑點', values(m => percent(m.slippage))) + row('價格衝擊', values(m => percent(m.impact)))
+      + row('交易後即期價格', values(m => fixed(m.spot)));
+    find('trade-note').textContent = '價格衝擊比較不含費的平均成交價與交易前即期價格。'
+      + (trade.limit ? `Balancer輸入上限為${amount(market[2].pool.max_input(0))} USDC。執行圖只畫上限內的報價。` : '');
+  }
+
+  function renderDepeg() {
+    const values = select => depeg.map(select);
+    find('depeg-rows').innerHTML = row('套利者賣出', values(d => d.arb.dx ? `${amount(d.arb.dx)}<br>${d.arb.i === 0 ? 'USDC' : 'USDT'}` : '無交易'))
+      + row('池內USDC', values(d => amount(d.balances[0]))) + row('池內USDT', values(d => amount(d.balances[1])))
+      + row('套利後USDC市值占比', values(d => percent(d.postShare, twoDecimals)))
+      + row('LP價值，美元', values(d => twoDecimals(d.lp))) + row('持有價值，美元', values(d => twoDecimals(d.hodl)))
+      + row('價值差，美元', values(d => signed(d.diff))) + row('價值差，%', values(d => percent(d.diff / d.hodl, signedPct)))
+      + row('零費率價值差，美元', values(d => signed(d.freeDiff)))
+      + row('零費率價值差，%', values(d => percent(d.freeDiff / d.hodl, signedPct)));
+  }
+
+  let previous = {};
+  function update() {
+    const invalid = fields.find(input => !input.validity.valid);
+    const note = find('input-note');
+    note.hidden = !invalid;
+    if (invalid) {
+      note.textContent = `請在${amount(Number(invalid.min))}到${amount(Number(invalid.max))}之間輸入${invalid.labels[0].textContent.split('，')[0]}。圖表保留上一組有效結果。`;
+      return;
+    }
+    const [tvl, fee, a, weight, dx, price] = fields.map(input => input.valueAsNumber);
+    const s = { tvl, fee: fee / 100, a, weight: weight / 100, dx, price, limit: find('limit').checked };
+    const rebuild = ['tvl', 'fee', 'a', 'weight', 'limit'].some(key => s[key] !== previous[key]);
+    if (rebuild) market = createMarket(s);
+    if (rebuild || dx !== previous.dx) {
+      trade = { tvl, dx, limit: s.limit, metrics: analyzeTrade(market, dx) };
+      renderTrade();
+      drawTradingCharts();
+    }
+    if (rebuild || price !== previous.price) {
+      depeg = analyzeDepeg(market, price);
+      renderDepeg();
+      drawDepegCharts();
+    }
+    previous = s;
+  }
+
+  const head = `<tr><th scope="col">指標</th>${models.map(m => `<th scope="col" style="color:${m.color}">${m.name}</th>`).join('')}</tr>`;
+  for (const thead of document.querySelectorAll('thead')) thead.innerHTML = head;
+  form.addEventListener('input', update);
+  form.addEventListener('reset', () => requestAnimationFrame(update));
+  form.addEventListener('submit', e => e.preventDefault());
+  for (const [id, dx] of [['small', 1000], ['large', 1000000]]) {
+    find(id).addEventListener('click', () => { find('trade').value = dx; update(); });
+  }
+  new ResizeObserver(() => { drawTradingCharts(); drawDepegCharts(); }).observe(find('trading-title'));
+  update();
+})();
+</script>
+</body>
+</html>

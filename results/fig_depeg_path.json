@@ -1,0 +1,5752 @@
+{
+  "fee": 0.0004,
+  "market_paths_usd": {
+    "round_trip": [
+      1.0,
+      0.95,
+      1.0
+    ],
+    "single_jump": [
+      1.0,
+      0.95
+    ],
+    "gradual": [
+      1.0,
+      0.999,
+      0.998,
+      0.997,
+      0.996,
+      0.995,
+      0.994,
+      0.993,
+      0.992,
+      0.991,
+      0.99,
+      0.989,
+      0.988,
+      0.987,
+      0.986,
+      0.985,
+      0.984,
+      0.983,
+      0.982,
+      0.981,
+      0.98,
+      0.979,
+      0.978,
+      0.977,
+      0.976,
+      0.975,
+      0.974,
+      0.973,
+      0.972,
+      0.971,
+      0.97,
+      0.969,
+      0.968,
+      0.967,
+      0.966,
+      0.965,
+      0.964,
+      0.963,
+      0.962,
+      0.961,
+      0.96,
+      0.959,
+      0.958,
+      0.957,
+      0.956,
+      0.955,
+      0.954,
+      0.953,
+      0.952,
+      0.951,
+      0.95
+    ]
+  },
+  "steps": [
+    {
+      "pool": "uniswap_v2",
+      "path": "round_trip",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "round_trip",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        5128917.2463538665,
+        4874372.144340295
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 128917.24635386695,
+        "dy": 125627.85565970476,
+        "profit": 3156.47162353115,
+        "fee_paid": 51.566898541546784
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 48.988553614469446,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.9499904485583875,
+      "cumulative_fee_usd": 48.988553614469446,
+      "cumulative_fee_tokens": {
+        "USDC": 51.566898541546784,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9746843.528376468,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3156.471623532474,
+      "lp_minus_hodl_fraction": -0.000323740679336664
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5001025.440690858,
+        4999074.911621495
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 124702.76728119938,
+        "dy": 127891.8056630084,
+        "profit": 3189.0383818090195,
+        "fee_paid": 49.88110691247976
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 49.88110691247976,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 0.9999900219324984,
+      "cumulative_fee_usd": 98.8696605269492,
+      "cumulative_fee_tokens": {
+        "USDC": 51.566898541546784,
+        "USDT": 49.88110691247976
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10000100.352312353,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 100.3523123525083,
+      "lp_minus_hodl_fraction": 1.0035231235250831e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "single_jump",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        5128917.2463538665,
+        4874372.144340295
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 128917.24635386695,
+        "dy": 125627.85565970476,
+        "profit": 3156.47162353115,
+        "fee_paid": 51.566898541546784
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 48.988553614469446,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.9499904485583875,
+      "cumulative_fee_usd": 48.988553614469446,
+      "cumulative_fee_tokens": {
+        "USDC": 51.566898541546784,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9746843.528376468,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3156.471623532474,
+      "lp_minus_hodl_fraction": -0.000323740679336664
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 1,
+      "usdc_market_price_usd": 0.999,
+      "balances": [
+        5001501.876869251,
+        4998499.174512189
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1501.8768692511178,
+        "dy": 1500.8254878108391,
+        "profit": 0.4504954289725447,
+        "fee_paid": 0.6007507477004471
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6001499969527466,
+      "terminal_marginal_net_rate": 0.9990000000000001,
+      "fresh_marginal_net_rate": 0.9989998800060437,
+      "cumulative_fee_usd": 0.6001499969527466,
+      "cumulative_fee_tokens": {
+        "USDC": 0.6007507477004471,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9994999.54950457,
+      "v_hodl_usd": 9995000.0,
+      "lp_minus_hodl_usd": -0.4504954293370247,
+      "lp_minus_hodl_fraction": -4.507207897318906e-08
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 2,
+      "usdc_market_price_usd": 0.998,
+      "balances": [
+        5004007.713759807,
+        4995997.096840937
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2505.836890555554,
+        "dy": 2502.0776712521592,
+        "profit": 1.252454477716583,
+        "fee_paid": 1.0023347562222216
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.000330086709777,
+      "terminal_marginal_net_rate": 0.998,
+      "fresh_marginal_net_rate": 0.9979998000942156,
+      "cumulative_fee_usd": 1.6004800836625237,
+      "cumulative_fee_tokens": {
+        "USDC": 1.6030855039226686,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 9989996.795173224,
+      "v_hodl_usd": 9990000.0,
+      "lp_minus_hodl_usd": -3.2048267759382725,
+      "lp_minus_hodl_fraction": -3.2080348107490216e-07
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 3,
+      "usdc_market_price_usd": 0.997,
+      "balances": [
+        5006517.119602166,
+        4993493.965078342
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2509.405842359574,
+        "dy": 2503.1317625950805,
+        "profit": 1.2541377625852874,
+        "fee_paid": 1.0037623369438295
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0007510499329981,
+      "terminal_marginal_net_rate": 0.997,
+      "fresh_marginal_net_rate": 0.9969998001103312,
+      "cumulative_fee_usd": 2.6012311335955216,
+      "cumulative_fee_tokens": {
+        "USDC": 2.6068478408664983,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 3,
+      "v_lp_usd": 9984991.533321701,
+      "v_hodl_usd": 9985000.0,
+      "lp_minus_hodl_usd": -8.4666782990098,
+      "lp_minus_hodl_fraction": -8.479397395102454e-07
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 4,
+      "usdc_market_price_usd": 0.996,
+      "balances": [
+        5009030.304015019,
+        4990989.577377239
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2513.1844128525836,
+        "dy": 2504.3877011023346,
+        "profit": 1.2560259011615926,
+        "fee_paid": 1.0052737651410335
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0012526700804694,
+      "terminal_marginal_net_rate": 0.9959999999999999,
+      "fresh_marginal_net_rate": 0.9959998001104786,
+      "cumulative_fee_usd": 3.602483803675991,
+      "cumulative_fee_tokens": {
+        "USDC": 3.612121606007532,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 4,
+      "v_lp_usd": 9979983.760176199,
+      "v_hodl_usd": 9980000.0,
+      "lp_minus_hodl_usd": -16.23982380144298,
+      "lp_minus_hodl_fraction": -1.627236853852002e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 5,
+      "usdc_market_price_usd": 0.995,
+      "balances": [
+        5011547.276450109,
+        4988483.931885583
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2516.972435089636,
+        "dy": 2505.6454916560565,
+        "profit": 1.257918741868707,
+        "fee_paid": 1.0067889740358544
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0017550291656752,
+      "terminal_marginal_net_rate": 0.9949999999999999,
+      "fresh_marginal_net_rate": 0.9949998001106298,
+      "cumulative_fee_usd": 4.604238832841666,
+      "cumulative_fee_tokens": {
+        "USDC": 4.618910580043386,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 5,
+      "v_lp_usd": 9974973.47195344,
+      "v_hodl_usd": 9975000.0,
+      "lp_minus_hodl_usd": -26.528046559542418,
+      "lp_minus_hodl_fraction": -2.659453289177185e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 6,
+      "usdc_market_price_usd": 0.994,
+      "balances": [
+        5014068.0464326525,
+        4985977.026706593
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2520.769982543671,
+        "dy": 2506.905178989858,
+        "profit": 1.2598163414490955,
+        "fee_paid": 1.0083079930174685
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0022581450593637,
+      "terminal_marginal_net_rate": 0.994,
+      "fresh_marginal_net_rate": 0.993999800110781,
+      "cumulative_fee_usd": 5.60649697790103,
+      "cumulative_fee_tokens": {
+        "USDC": 5.627218573060855,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 6,
+      "v_lp_usd": 9969960.66486065,
+      "v_hodl_usd": 9970000.0,
+      "lp_minus_hodl_usd": -39.335139349102974,
+      "lp_minus_hodl_fraction": -3.945349984864892e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 7,
+      "usdc_market_price_usd": 0.993,
+      "balances": [
+        5016592.623521423,
+        4983468.859938728
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2524.577088770223,
+        "dy": 2508.1667678654894,
+        "profit": 1.2617187166579242,
+        "fee_paid": 1.0098308355080892
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0027620196595326,
+      "terminal_marginal_net_rate": 0.9930000000000002,
+      "fresh_marginal_net_rate": 0.9929998001109327,
+      "cumulative_fee_usd": 6.609258997560563,
+      "cumulative_fee_tokens": {
+        "USDC": 6.637049408568944,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 7,
+      "v_lp_usd": 9964945.3350955,
+      "v_hodl_usd": 9965000.0,
+      "lp_minus_hodl_usd": -54.664904499426484,
+      "lp_minus_hodl_fraction": -5.485690366224434e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 8,
+      "usdc_market_price_usd": 0.992,
+      "balances": [
+        5019121.017308911,
+        4980959.4296756545
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2528.393787488426,
+        "dy": 2509.4302630728594,
+        "profit": 1.263625884340854,
+        "fee_paid": 1.0113575149953704
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0032666548754074,
+      "terminal_marginal_net_rate": 0.992,
+      "fresh_marginal_net_rate": 0.9919998001110847,
+      "cumulative_fee_usd": 7.61252565243597,
+      "cumulative_fee_tokens": {
+        "USDC": 7.648406923564314,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 8,
+      "v_lp_usd": 9959927.478846096,
+      "v_hodl_usd": 9960000.0,
+      "lp_minus_hodl_usd": -72.52115390449762,
+      "lp_minus_hodl_fraction": -7.281240351857191e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 9,
+      "usdc_market_price_usd": 0.991,
+      "balances": [
+        5021653.23742148,
+        4978448.734006237
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2532.2201125691417,
+        "dy": 2510.6956694174355,
+        "profit": 1.2655378614158508,
+        "fee_paid": 1.0128880450276567
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0037720526224079,
+      "terminal_marginal_net_rate": 0.9910000000000001,
+      "fresh_marginal_net_rate": 0.9909998001112373,
+      "cumulative_fee_usd": 8.616297705058377,
+      "cumulative_fee_tokens": {
+        "USDC": 8.661294968591971,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 9,
+      "v_lp_usd": 9954907.092290923,
+      "v_hodl_usd": 9955000.0,
+      "lp_minus_hodl_usd": -92.90770907700062,
+      "lp_minus_hodl_fraction": -9.33276836534411e-06
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 10,
+      "usdc_market_price_usd": 0.99,
+      "balances": [
+        5024189.293519519,
+        4975936.771014513
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2536.056098038871,
+        "dy": 2511.962991723363,
+        "profit": 1.2674546648804608,
+        "fee_paid": 1.0144224392155483
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0042782148233929,
+      "terminal_marginal_net_rate": 0.99,
+      "fresh_marginal_net_rate": 0.9899998001113895,
+      "cumulative_fee_usd": 9.62057591988177,
+      "cumulative_fee_tokens": {
+        "USDC": 9.67571740780752,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 10,
+      "v_lp_usd": 9949884.171598837,
+      "v_hodl_usd": 9950000.0,
+      "lp_minus_hodl_usd": -115.8284011632204,
+      "lp_minus_hodl_fraction": -1.1641045343037226e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 11,
+      "usdc_market_price_usd": 0.989,
+      "balances": [
+        5026729.195297592,
+        4973423.538779688
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2539.90177807276,
+        "dy": 2513.2322348257653,
+        "profit": 1.2693763118058996,
+        "fee_paid": 1.015960711229104
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.004785143405584,
+      "terminal_marginal_net_rate": 0.9889999999999999,
+      "fresh_marginal_net_rate": 0.988999800111543,
+      "cumulative_fee_usd": 10.625361063287354,
+      "cumulative_fee_tokens": {
+        "USDC": 10.691678119036624,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 11,
+      "v_lp_usd": 9944858.712929007,
+      "v_hodl_usd": 9945000.0,
+      "lp_minus_hodl_usd": -141.28707099333405,
+      "lp_minus_hodl_fraction": -1.4206844745433288e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 12,
+      "usdc_market_price_usd": 0.988,
+      "balances": [
+        5029272.952484605,
+        4970909.0353761
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2543.757187012786,
+        "dy": 2514.5034035879794,
+        "profit": 1.2713028193470564,
+        "fee_paid": 1.0175028748051145
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.005292840307453,
+      "terminal_marginal_net_rate": 0.9880000000000001,
+      "fresh_marginal_net_rate": 0.9879998001116962,
+      "cumulative_fee_usd": 11.630653903594807,
+      "cumulative_fee_tokens": {
+        "USDC": 11.709180993841738,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 12,
+      "v_lp_usd": 9939830.71243089,
+      "v_hodl_usd": 9940000.0,
+      "lp_minus_hodl_usd": -169.28756910935044,
+      "lp_minus_hodl_fraction": -1.7030942566333044e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 13,
+      "usdc_market_price_usd": 0.987,
+      "balances": [
+        5031820.574843951,
+        4968393.2588732205
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2547.622359345754,
+        "dy": 2515.7765028789886,
+        "profit": 1.273234204729306,
+        "fee_paid": 1.0190489437383017
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0058013074697036,
+      "terminal_marginal_net_rate": 0.9870000000000001,
+      "fresh_marginal_net_rate": 0.9869998001118496,
+      "cumulative_fee_usd": 12.63645521106451,
+      "cumulative_fee_tokens": {
+        "USDC": 12.72822993758004,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 13,
+      "v_lp_usd": 9934800.1662442,
+      "v_hodl_usd": 9935000.0,
+      "lp_minus_hodl_usd": -199.8337558005005,
+      "lp_minus_hodl_fraction": -2.011411734277811e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 14,
+      "usdc_market_price_usd": 0.986,
+      "balances": [
+        5034372.072173673,
+        4965876.2073356295
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2551.497329722344,
+        "dy": 2517.0515375914933,
+        "profit": 1.2751704852621515,
+        "fee_paid": 1.0205989318889377
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0063105468424924,
+      "terminal_marginal_net_rate": 0.9859999999999999,
+      "fresh_marginal_net_rate": 0.9859998001120037,
+      "cumulative_fee_usd": 13.642765757907002,
+      "cumulative_fee_tokens": {
+        "USDC": 13.748828869468976,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 14,
+      "v_lp_usd": 9929767.07049887,
+      "v_hodl_usd": 9930000.0,
+      "lp_minus_hodl_usd": -232.9295011293143,
+      "lp_minus_hodl_fraction": -2.3457150164079992e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 15,
+      "usdc_market_price_usd": 0.985,
+      "balances": [
+        5036927.454306624,
+        4963357.8788229935
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2555.3821329516186,
+        "dy": 2518.328512635679,
+        "profit": 1.277111678334677,
+        "fee_paid": 1.0221528531806474
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0068205603829377,
+      "terminal_marginal_net_rate": 0.9849999999999999,
+      "fresh_marginal_net_rate": 0.9849998001121578,
+      "cumulative_fee_usd": 14.64958631828994,
+      "cumulative_fee_tokens": {
+        "USDC": 14.770981722649625,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 15,
+      "v_lp_usd": 9924731.421315018,
+      "v_hodl_usd": 9925000.0,
+      "lp_minus_hodl_usd": -268.5786849819124,
+      "lp_minus_hodl_fraction": -2.7060824683316108e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 16,
+      "usdc_market_price_usd": 0.984,
+      "balances": [
+        5039486.731110622,
+        4960838.271390058
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2559.276803998237,
+        "dy": 2519.6074329356766,
+        "profit": 1.2790578014114544,
+        "fee_paid": 1.0237107215992949
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0073313500537062,
+      "terminal_marginal_net_rate": 0.9840000000000002,
+      "fresh_marginal_net_rate": 0.9839998001123124,
+      "cumulative_fee_usd": 15.656917668343645,
+      "cumulative_fee_tokens": {
+        "USDC": 15.79469244424892,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 16,
+      "v_lp_usd": 9919693.21480291,
+      "v_hodl_usd": 9920000.0,
+      "lp_minus_hodl_usd": -306.78519709035754,
+      "lp_minus_hodl_fraction": -3.092592712604411e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 17,
+      "usdc_market_price_usd": 0.983,
+      "balances": [
+        5042049.912488612,
+        4958317.383086622
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2563.181377989909,
+        "dy": 2520.8883034361193,
+        "profit": 1.2810088720389103,
+        "fee_paid": 1.0252725511959637
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0078429178256323,
+      "terminal_marginal_net_rate": 0.9829999999999999,
+      "fresh_marginal_net_rate": 0.982999800112467,
+      "cumulative_fee_usd": 16.664760586169276,
+      "cumulative_fee_tokens": {
+        "USDC": 16.819964995444884,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 17,
+      "v_lp_usd": 9914652.447062928,
+      "v_hodl_usd": 9915000.0,
+      "lp_minus_hodl_usd": -347.55293707177043,
+      "lp_minus_hodl_fraction": -3.505324630073328e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 18,
+      "usdc_market_price_usd": 0.982,
+      "balances": [
+        5044617.008378827,
+        4955795.211957524
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2567.0958902143648,
+        "dy": 2522.1711290983503,
+        "profit": 1.2829649078439616,
+        "fee_paid": 1.026838356085746
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0083552656762025,
+      "terminal_marginal_net_rate": 0.982,
+      "fresh_marginal_net_rate": 0.9819998001126219,
+      "cumulative_fee_usd": 17.673115851845477,
+      "cumulative_fee_tokens": {
+        "USDC": 17.84680335153063,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 18,
+      "v_lp_usd": 9909609.11418553,
+      "v_hodl_usd": 9910000.0,
+      "lp_minus_hodl_usd": -390.88581446930766,
+      "lp_minus_hodl_fraction": -3.944357360941551e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 19,
+      "usdc_market_price_usd": 0.981,
+      "balances": [
+        5047188.028754947,
+        4953271.756042624
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2571.0203761195557,
+        "dy": 2523.4559148998196,
+        "profit": 1.2849259265353794,
+        "fee_paid": 1.0284081504478224
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0088683955893138,
+      "terminal_marginal_net_rate": 0.9810000000000002,
+      "fresh_marginal_net_rate": 0.9809998001127777,
+      "cumulative_fee_usd": 18.68198424743479,
+      "cumulative_fee_tokens": {
+        "USDC": 18.875211501978455,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 19,
+      "v_lp_usd": 9904563.212251227,
+      "v_hodl_usd": 9905000.0,
+      "lp_minus_hodl_usd": -436.78774877265096,
+      "lp_minus_hodl_fraction": -4.409770305629995e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 20,
+      "usdc_market_price_usd": 0.98,
+      "balances": [
+        5049762.983626269,
+        4950747.013376783
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2574.9548713216545,
+        "dy": 2524.7426658411237,
+        "profit": 1.2868919459024255,
+        "fee_paid": 1.0299819485286619
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0093823095580887,
+      "terminal_marginal_net_rate": 0.9800000000000001,
+      "fresh_marginal_net_rate": 0.9799998001129331,
+      "cumulative_fee_usd": 19.69136655699288,
+      "cumulative_fee_tokens": {
+        "USDC": 19.905193450507117,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 20,
+      "v_lp_usd": 9899514.737330526,
+      "v_hodl_usd": 9900000.0,
+      "lp_minus_hodl_usd": -485.2626694738865,
+      "lp_minus_hodl_fraction": -4.9016431259988535e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 21,
+      "usdc_market_price_usd": 0.979,
+      "balances": [
+        5052341.8830378605,
+        4948220.981989851
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2578.899411591464,
+        "dy": 2526.031386931856,
+        "profit": 1.2888629838130328,
+        "fee_paid": 1.0315597646365855
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0098970095792172,
+      "terminal_marginal_net_rate": 0.9790000000000001,
+      "fresh_marginal_net_rate": 0.9789998001130894,
+      "cumulative_fee_usd": 20.701263566572095,
+      "cumulative_fee_tokens": {
+        "USDC": 20.936753215143703,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 21,
+      "v_lp_usd": 9894463.685483918,
+      "v_hodl_usd": 9895000.0,
+      "lp_minus_hodl_usd": -536.314516082406,
+      "lp_minus_hodl_fraction": -5.420055746158727e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 22,
+      "usdc_market_price_usd": 0.978,
+      "balances": [
+        5054924.737070735,
+        4945693.6599066425
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2582.8540328737845,
+        "dy": 2527.322083208785,
+        "profit": 1.2908390582238098,
+        "fee_paid": 1.033141613149514
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0104124976602247,
+      "terminal_marginal_net_rate": 0.9780000000000001,
+      "fresh_marginal_net_rate": 0.9779998001132458,
+      "cumulative_fee_usd": 21.71167606423232,
+      "cumulative_fee_tokens": {
+        "USDC": 21.969894828293217,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 22,
+      "v_lp_usd": 9889410.052761821,
+      "v_hodl_usd": 9890000.0,
+      "lp_minus_hodl_usd": -589.9472381789237,
+      "lp_minus_hodl_fraction": -5.9650883536797144e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 23,
+      "usdc_market_price_usd": 0.977,
+      "balances": [
+        5057511.555842007,
+        4943165.045146923
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2586.818771271806,
+        "dy": 2528.6147597197214,
+        "profit": 1.2928201871673082,
+        "fee_paid": 1.0347275085087224
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0109287758130219,
+      "terminal_marginal_net_rate": 0.9770000000000002,
+      "fresh_marginal_net_rate": 0.9769998001134026,
+      "cumulative_fee_usd": 22.722604840045342,
+      "cumulative_fee_tokens": {
+        "USDC": 23.00462233680194,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 23,
+      "v_lp_usd": 9884353.835204564,
+      "v_hodl_usd": 9885000.0,
+      "lp_minus_hodl_usd": -646.1647954359651,
+      "lp_minus_hodl_fraction": -6.536821400464998e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 24,
+      "usdc_market_price_usd": 0.976,
+      "balances": [
+        5060102.349505066,
+        4940635.135725388
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2590.7936630592217,
+        "dy": 2529.909421534564,
+        "profit": 1.2948063887638455,
+        "fee_paid": 1.0363174652236886
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.01144584605832,
+      "terminal_marginal_net_rate": 0.9760000000000002,
+      "fresh_marginal_net_rate": 0.9759998001135597,
+      "cumulative_fee_usd": 23.73405068610366,
+      "cumulative_fee_tokens": {
+        "USDC": 24.04093980202563,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 24,
+      "v_lp_usd": 9879295.028842334,
+      "v_hodl_usd": 9880000.0,
+      "lp_minus_hodl_usd": -704.9711576662958,
+      "lp_minus_hodl_fraction": -7.135335603909876e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 25,
+      "usdc_market_price_usd": 0.975,
+      "balances": [
+        5062697.128249741,
+        4938103.929651649
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2594.7787446755688,
+        "dy": 2531.2060737398947,
+        "profit": 1.2967976812151392,
+        "fee_paid": 1.0379114978702275
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0119637104234718,
+      "terminal_marginal_net_rate": 0.9749999999999998,
+      "fresh_marginal_net_rate": 0.9749998001137173,
+      "cumulative_fee_usd": 24.746014396527134,
+      "cumulative_fee_tokens": {
+        "USDC": 25.078851299895856,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 25,
+      "v_lp_usd": 9874233.629695147,
+      "v_hodl_usd": 9875000.0,
+      "lp_minus_hodl_usd": -766.3703048527241,
+      "lp_minus_hodl_fraction": -7.760711947875686e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 26,
+      "usdc_market_price_usd": 0.974,
+      "balances": [
+        5065295.902302471,
+        4935571.424930207
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2598.7740527297055,
+        "dy": 2532.5047214415413,
+        "profit": 1.2987940828079445,
+        "fee_paid": 1.0395096210918822
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0124823709434931,
+      "terminal_marginal_net_rate": 0.974,
+      "fresh_marginal_net_rate": 0.9739998001138748,
+      "cumulative_fee_usd": 25.758496767470625,
+      "cumulative_fee_tokens": {
+        "USDC": 26.118360920987737,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 26,
+      "v_lp_usd": 9869169.633772813,
+      "v_hodl_usd": 9870000.0,
+      "lp_minus_hodl_usd": -830.3662271872163,
+      "lp_minus_hodl_fraction": -8.413031683761056e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 27,
+      "usdc_market_price_usd": 0.973,
+      "balances": [
+        5067898.681926467,
+        4933037.6195604475
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2602.7796239963536,
+        "dy": 2533.805369760363,
+        "profit": 1.300795611911326,
+        "fee_paid": 1.0411118495985414
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0130018296593808,
+      "terminal_marginal_net_rate": 0.9729999999999999,
+      "fresh_marginal_net_rate": 0.9729998001140329,
+      "cumulative_fee_usd": 26.771498597130005,
+      "cumulative_fee_tokens": {
+        "USDC": 27.159472770586277,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 27,
+      "v_lp_usd": 9864103.037074901,
+      "v_hodl_usd": 9865000.0,
+      "lp_minus_hodl_usd": -896.9629250988364,
+      "lp_minus_hodl_fraction": -9.092376331463116e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 28,
+      "usdc_market_price_usd": 0.972,
+      "balances": [
+        5070505.477421894,
+        4930502.511536607
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2606.7954954259176,
+        "dy": 2535.108023840976,
+        "profit": 1.3028022869839333,
+        "fee_paid": 1.042718198170367
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0135220886215968,
+      "terminal_marginal_net_rate": 0.972,
+      "fresh_marginal_net_rate": 0.9719998001141912,
+      "cumulative_fee_usd": 27.7850206857516,
+      "cumulative_fee_tokens": {
+        "USDC": 28.202190968756643,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 28,
+      "v_lp_usd": 9859033.835590687,
+      "v_hodl_usd": 9860000.0,
+      "lp_minus_hodl_usd": -966.1644093133509,
+      "lp_minus_hodl_fraction": -9.798827680662788e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 29,
+      "usdc_market_price_usd": 0.971,
+      "balances": [
+        5073116.29912603,
+        4927966.098847764
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2610.821704136201,
+        "dy": 2536.4126888428173,
+        "profit": 1.3048141265662707,
+        "fee_paid": 1.0443286816544803
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0140431498865004,
+      "terminal_marginal_net_rate": 0.9710000000000001,
+      "fresh_marginal_net_rate": 0.9709998001143498,
+      "cumulative_fee_usd": 28.7990638356381,
+      "cumulative_fee_tokens": {
+        "USDC": 29.246519650411123,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 29,
+      "v_lp_usd": 9853962.02529914,
+      "v_hodl_usd": 9855000.0,
+      "lp_minus_hodl_usd": -1037.9747008606791,
+      "lp_minus_hodl_fraction": -0.00010532467791584771
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 30,
+      "usdc_market_price_usd": 0.97,
+      "balances": [
+        5075731.157413447,
+        4925428.379477819
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2614.8582874176223,
+        "dy": 2537.719369944378,
+        "profit": 1.306831149284335,
+        "fee_paid": 1.045943314967049
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0145650155180375,
+      "terminal_marginal_net_rate": 0.9699999999999998,
+      "fresh_marginal_net_rate": 0.9699998001145088,
+      "cumulative_fee_usd": 29.81362885115614,
+      "cumulative_fee_tokens": {
+        "USDC": 30.29246296537817,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 30,
+      "v_lp_usd": 9848887.602168862,
+      "v_hodl_usd": 9850000.0,
+      "lp_minus_hodl_usd": -1112.3978311382234,
+      "lp_minus_hodl_fraction": -0.00011293378996327142
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 31,
+      "usdc_market_price_usd": 0.969,
+      "balances": [
+        5078350.062696183,
+        4922889.351405475
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2618.90528273542,
+        "dy": 2539.0280723444753,
+        "profit": 1.308853373853708,
+        "fee_paid": 1.047562113094168
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0150876875882486,
+      "terminal_marginal_net_rate": 0.9690000000000001,
+      "fresh_marginal_net_rate": 0.968999800114668,
+      "cumulative_fee_usd": 30.828716538744388,
+      "cumulative_fee_tokens": {
+        "USDC": 31.340025078472337,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 31,
+      "v_lp_usd": 9843810.562158078,
+      "v_hodl_usd": 9845000.0,
+      "lp_minus_hodl_usd": -1189.4378419220448,
+      "lp_minus_hodl_fraction": -0.00012081643899665259
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 32,
+      "usdc_market_price_usd": 0.968,
+      "balances": [
+        5080973.02542391,
+        4920349.012604217
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2622.9627277263608,
+        "dy": 2540.338801258191,
+        "profit": 1.3108808190736454,
+        "fee_paid": 1.0491850910905443
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0156111681756468,
+      "terminal_marginal_net_rate": 0.9680000000000001,
+      "fresh_marginal_net_rate": 0.9679998001148277,
+      "cumulative_fee_usd": 31.844327706920033,
+      "cumulative_fee_tokens": {
+        "USDC": 32.38921016956288,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 32,
+      "v_lp_usd": 9838730.901214562,
+      "v_hodl_usd": 9840000.0,
+      "lp_minus_hodl_usd": -1269.0987854376435,
+      "lp_minus_hodl_fraction": -0.00012897345380463856
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 33,
+      "usdc_market_price_usd": 0.967,
+      "balances": [
+        5083600.056084114,
+        4917807.361042296
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2627.030660204233,
+        "dy": 2541.6515619213255,
+        "profit": 1.312913503832533,
+        "fee_paid": 1.0508122640816933
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0161354593669973,
+      "terminal_marginal_net_rate": 0.9669999999999999,
+      "fresh_marginal_net_rate": 0.9669998001149878,
+      "cumulative_fee_usd": 32.86046316628703,
+      "cumulative_fee_tokens": {
+        "USDC": 33.44002243364457,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 33,
+      "v_lp_usd": 9833648.615275633,
+      "v_hodl_usd": 9835000.0,
+      "lp_minus_hodl_usd": -1351.38472436741,
+      "lp_minus_hodl_fraction": -0.00013740566592449516
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 34,
+      "usdc_market_price_usd": 0.966,
+      "balances": [
+        5086231.165202274,
+        4915264.394682706
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2631.109118159833,
+        "dy": 2542.9663595895067,
+        "profit": 1.3149514471078874,
+        "fee_paid": 1.0524436472639334
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0166605632569596,
+      "terminal_marginal_net_rate": 0.9659999999999999,
+      "fresh_marginal_net_rate": 0.9659998001151481,
+      "cumulative_fee_usd": 33.877123729543996,
+      "cumulative_fee_tokens": {
+        "USDC": 34.49246608090851,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 34,
+      "v_lp_usd": 9828563.700268103,
+      "v_hodl_usd": 9830000.0,
+      "lp_minus_hodl_usd": -1436.2997318971902,
+      "lp_minus_hodl_fraction": -0.0001461139096538342
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 35,
+      "usdc_market_price_usd": 0.965,
+      "balances": [
+        5088866.363342032,
+        4912720.111483172
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2635.198139758195,
+        "dy": 2544.283199534623,
+        "profit": 1.316994667964991,
+        "fee_paid": 1.0540792559032781
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0171864819466634,
+      "terminal_marginal_net_rate": 0.9650000000000001,
+      "fresh_marginal_net_rate": 0.9649998001153087,
+      "cumulative_fee_usd": 34.89431021149066,
+      "cumulative_fee_tokens": {
+        "USDC": 35.54654533681178,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 35,
+      "v_lp_usd": 9823476.152108233,
+      "v_hodl_usd": 9825000.0,
+      "lp_minus_hodl_usd": -1523.847891766578,
+      "lp_minus_hodl_fraction": -0.00015509902206275601
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 36,
+      "usdc_market_price_usd": 0.964,
+      "balances": [
+        5091505.661105376,
+        4910174.509396123
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2639.2977633440064,
+        "dy": 2545.6020870491766,
+        "profit": 1.3190431855546194,
+        "fee_paid": 1.0557191053376027
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.017713217545449,
+      "terminal_marginal_net_rate": 0.964,
+      "fresh_marginal_net_rate": 0.9639998001154697,
+      "cumulative_fee_usd": 35.91202342903611,
+      "cumulative_fee_tokens": {
+        "USDC": 36.602264442149384,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 36,
+      "v_lp_usd": 9818385.966701705,
+      "v_hodl_usd": 9820000.0,
+      "lp_minus_hodl_usd": -1614.0332982949913,
+      "lp_minus_hodl_fraction": -0.00016436184300356327
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 37,
+      "usdc_market_price_usd": 0.963,
+      "balances": [
+        5094149.069132817,
+        4907627.586368678
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2643.4080274412354,
+        "dy": 2546.9230274450315,
+        "profit": 1.3210970191216802,
+        "fee_paid": 1.057363210976494
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0182407721703637,
+      "terminal_marginal_net_rate": 0.963,
+      "fresh_marginal_net_rate": 0.9629998001156311,
+      "cumulative_fee_usd": 36.93026420120648,
+      "cumulative_fee_tokens": {
+        "USDC": 37.65962765312588,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 37,
+      "v_lp_usd": 9813293.139943581,
+      "v_hodl_usd": 9815000.0,
+      "lp_minus_hodl_usd": -1706.8600564189255,
+      "lp_minus_hodl_fraction": -0.00017390321512164296
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 38,
+      "usdc_market_price_usd": 0.962,
+      "balances": [
+        5096796.598103572,
+        4905079.340342624
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2647.5289707546667,
+        "dy": 2548.2460260539883,
+        "profit": 1.3231561879988476,
+        "fee_paid": 1.0590115883018667
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0187691479463958,
+      "terminal_marginal_net_rate": 0.9620000000000002,
+      "fresh_marginal_net_rate": 0.9619998001157926,
+      "cumulative_fee_usd": 37.94903334915287,
+      "cumulative_fee_tokens": {
+        "USDC": 38.718639241427745,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 38,
+      "v_lp_usd": 9808197.66771826,
+      "v_hodl_usd": 9810000.0,
+      "lp_minus_hodl_usd": -1802.3322817403823,
+      "lp_minus_hodl_fraction": -0.00018372398386752112
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 39,
+      "usdc_market_price_usd": 0.961,
+      "balances": [
+        5099448.25873574,
+        4902529.769254399
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2651.6606321679646,
+        "dy": 2549.5710882250237,
+        "profit": 1.3252207116097452,
+        "fee_paid": 1.060664252867186
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0192983470053656,
+      "terminal_marginal_net_rate": 0.9610000000000001,
+      "fresh_marginal_net_rate": 0.9609998001159544,
+      "cumulative_fee_usd": 38.96833169615824,
+      "cumulative_fee_tokens": {
+        "USDC": 39.77930349429493,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 39,
+      "v_lp_usd": 9803099.545899445,
+      "v_hodl_usd": 9805000.0,
+      "lp_minus_hodl_usd": -1900.454100554809,
+      "lp_minus_hodl_fraction": -0.00019382499750686475
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 40,
+      "usdc_market_price_usd": 0.96,
+      "balances": [
+        5102104.061786488,
+        4899978.871035072
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2655.8030507483586,
+        "dy": 2550.8982193278925,
+        "profit": 1.3272906094684913,
+        "fee_paid": 1.0623212202993435
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0198283714873697,
+      "terminal_marginal_net_rate": 0.96,
+      "fresh_marginal_net_rate": 0.9599998001161172,
+      "cumulative_fee_usd": 39.98816006764561,
+      "cumulative_fee_tokens": {
+        "USDC": 40.841624714594275,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 40,
+      "v_lp_usd": 9797998.7703501,
+      "v_hodl_usd": 9800000.0,
+      "lp_minus_hodl_usd": -2001.2296498995274,
+      "lp_minus_hodl_fraction": -0.00020420710713260485
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 41,
+      "usdc_market_price_usd": 0.959,
+      "balances": [
+        5104764.018052238,
+        4897426.643610316
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2659.956265749894,
+        "dy": 2552.227424755332,
+        "profit": 1.329365901183337,
+        "fee_paid": 1.0639825062999577
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0203592235416594,
+      "terminal_marginal_net_rate": 0.9589999999999997,
+      "fresh_marginal_net_rate": 0.9589998001162795,
+      "cumulative_fee_usd": 41.00851929118727,
+      "cumulative_fee_tokens": {
+        "USDC": 41.90560722089423,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 41,
+      "v_lp_usd": 9792895.336922413,
+      "v_hodl_usd": 9795000.0,
+      "lp_minus_hodl_usd": -2104.663077587262,
+      "lp_minus_hodl_fraction": -0.00021487116667557546
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 42,
+      "usdc_market_price_usd": 0.958,
+      "balances": [
+        5107428.138368841,
+        4894873.084900404
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2664.120316602778,
+        "dy": 2553.5587099119107,
+        "profit": 1.33144660644939,
+        "fee_paid": 1.0656481266411113
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0208909053221846,
+      "terminal_marginal_net_rate": 0.958,
+      "fresh_marginal_net_rate": 0.9579998001164426,
+      "cumulative_fee_usd": 42.02941019650945,
+      "cumulative_fee_tokens": {
+        "USDC": 42.97125534753535,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 42,
+      "v_lp_usd": 9787789.241457753,
+      "v_hodl_usd": 9790000.0,
+      "lp_minus_hodl_usd": -2210.7585422471166,
+      "lp_minus_hodl_fraction": -0.00022581803291594652
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 43,
+      "usdc_market_price_usd": 0.957,
+      "balances": [
+        5110096.433611772,
+        4892318.192820175
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2668.2952429307375,
+        "dy": 2554.892080229774,
+        "profit": 1.3335327450581644,
+        "fee_paid": 1.067318097172295
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0214234189938864,
+      "terminal_marginal_net_rate": 0.957,
+      "fresh_marginal_net_rate": 0.9569998001166059,
+      "cumulative_fee_usd": 43.050833615503336,
+      "cumulative_fee_tokens": {
+        "USDC": 44.038573444707644,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 43,
+      "v_lp_usd": 9782680.47978664,
+      "v_hodl_usd": 9785000.0,
+      "lp_minus_hodl_usd": -2319.520213359967,
+      "lp_minus_hodl_fraction": -0.00023704856549412026
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 44,
+      "usdc_market_price_usd": 0.956,
+      "balances": [
+        5112768.914696311,
+        4889761.9652790185
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2672.4810845388356,
+        "dy": 2556.2275411560217,
+        "profit": 1.3356243368948526,
+        "fee_paid": 1.0689924338155343
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0219567667276508,
+      "terminal_marginal_net_rate": 0.9559999999999998,
+      "fresh_marginal_net_rate": 0.9559998001167699,
+      "cumulative_fee_usd": 44.072790382230984,
+      "cumulative_fee_tokens": {
+        "USDC": 45.107565878523175,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 44,
+      "v_lp_usd": 9777569.047728691,
+      "v_hodl_usd": 9780000.0,
+      "lp_minus_hodl_usd": -2430.95227130875,
+      "lp_minus_hodl_fraction": -0.00024856362692318506
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 45,
+      "usdc_market_price_usd": 0.955,
+      "balances": [
+        5115445.592577734,
+        4887204.400180858
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2676.6778814231648,
+        "dy": 2557.5650981610593,
+        "profit": 1.3377214019369603,
+        "fee_paid": 1.070671152569266
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.022490950703649,
+      "terminal_marginal_net_rate": 0.9549999999999998,
+      "fresh_marginal_net_rate": 0.9549998001169338,
+      "cumulative_fee_usd": 45.09528133293463,
+      "cumulative_fee_tokens": {
+        "USDC": 46.17823703109244,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 45,
+      "v_lp_usd": 9772454.941092594,
+      "v_hodl_usd": 9775000.0,
+      "lp_minus_hodl_usd": -2545.0589074064046,
+      "lp_minus_hodl_fraction": -0.0002603640825991207
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 46,
+      "usdc_market_price_usd": 0.954,
+      "balances": [
+        5118126.478251499,
+        4884645.495424125
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2680.885673764917,
+        "dy": 2558.904756731986,
+        "profit": 1.3398239602552167,
+        "fee_paid": 1.072354269505967
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0230259731086924,
+      "terminal_marginal_net_rate": 0.9540000000000001,
+      "fresh_marginal_net_rate": 0.9539998001170978,
+      "cumulative_fee_usd": 46.11830730604333,
+      "cumulative_fee_tokens": {
+        "USDC": 47.25059130059841,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 46,
+      "v_lp_usd": 9767338.155676056,
+      "v_hodl_usd": 9770000.0,
+      "lp_minus_hodl_usd": -2661.8443239443004,
+      "lp_minus_hodl_fraction": -0.0002724508008131321
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 47,
+      "usdc_market_price_usd": 0.953,
+      "balances": [
+        5120811.582753436,
+        4882085.248901748
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2685.1045019363182,
+        "dy": 2560.2465223773256,
+        "profit": 1.3419320320144834,
+        "fee_paid": 1.0740418007745274
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0235618361381245,
+      "terminal_marginal_net_rate": 0.9530000000000001,
+      "fresh_marginal_net_rate": 0.9529998001172626,
+      "cumulative_fee_usd": 47.14186914218145,
+      "cumulative_fee_tokens": {
+        "USDC": 48.32463310137294,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 47,
+      "v_lp_usd": 9762218.687265772,
+      "v_hodl_usd": 9765000.0,
+      "lp_minus_hodl_usd": -2781.3127342276275,
+      "lp_minus_hodl_fraction": -0.00028482465276268585
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 48,
+      "usdc_market_price_usd": 0.952,
+      "balances": [
+        5123500.917159939,
+        4879523.658501119
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2689.3344065030665,
+        "dy": 2561.590400628399,
+        "profit": 1.3440456374796668,
+        "fee_paid": 1.0757337626012267
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0240985419963677,
+      "terminal_marginal_net_rate": 0.952,
+      "fresh_marginal_net_rate": 0.9519998001174276,
+      "cumulative_fee_usd": 48.165967684177815,
+      "cumulative_fee_tokens": {
+        "USDC": 49.40036686397416,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 48,
+      "v_lp_usd": 9757096.531637382,
+      "v_hodl_usd": 9760000.0,
+      "lp_minus_hodl_usd": -2903.4683626182377,
+      "lp_minus_hodl_fraction": -0.00029748651256334405
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 49,
+      "usdc_market_price_usd": 0.951,
+      "balances": [
+        5126194.492588158,
+        4876960.722104087
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2693.5754282184766,
+        "dy": 2562.9363970327777,
+        "profit": 1.3461647970066224,
+        "fee_paid": 1.0774301712873906
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0246360928943083,
+      "terminal_marginal_net_rate": 0.951,
+      "fresh_marginal_net_rate": 0.9509998001175932,
+      "cumulative_fee_usd": 49.19060377707213,
+      "cumulative_fee_tokens": {
+        "USDC": 50.47779703526155,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 49,
+      "v_lp_usd": 9751971.684555424,
+      "v_hodl_usd": 9755000.0,
+      "lp_minus_hodl_usd": -3028.3154445756227,
+      "lp_minus_hodl_fraction": -0.00031043725726044314
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        5128892.320196191,
+        4874396.437586924
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2697.8276080330297,
+        "dy": 2564.2845171624285,
+        "profit": 1.3482895310503409,
+        "fee_paid": 1.079131043213212
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0251744910525513,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499998001177588,
+      "cumulative_fee_usd": 50.21577826812468,
+      "cumulative_fee_tokens": {
+        "USDC": 51.55692807847476,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9746844.141773306,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3155.8582266941667,
+      "lp_minus_hodl_fraction": -0.00032367776684042734
+    },
+    {
+      "pool": "curve",
+      "path": "round_trip",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "curve",
+      "path": "round_trip",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8536163.246426202,
+        1512160.7003512378
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 3536163.2464262014,
+        "dy": 3487839.299648762,
+        "profit": 128484.21554387081,
+        "fee_paid": 1395.6939974584882
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 1395.6939974584882,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9500756015535935,
+      "cumulative_fee_usd": 1395.6939974584882,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1395.6939974584882
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9621515.78445613,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128484.21554386988,
+      "lp_minus_hodl_fraction": -0.013177868260909732
+    },
+    {
+      "pool": "curve",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5103063.159871487,
+        4899781.08584605
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 3387620.3854948124,
+        "dy": 3433100.086554716,
+        "profit": 45479.701059903484,
+        "fee_paid": 1373.7895504420633
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1373.7895504420633,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 1.0000026711553827,
+      "cumulative_fee_usd": 2769.4835479005515,
+      "cumulative_fee_tokens": {
+        "USDC": 1373.7895504420633,
+        "USDT": 1395.6939974584882
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10002844.245717537,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 2844.245717536658,
+      "lp_minus_hodl_fraction": 0.0002844245717536658
+    },
+    {
+      "pool": "curve",
+      "path": "single_jump",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "curve",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8536163.246426202,
+        1512160.7003512378
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 3536163.2464262014,
+        "dy": 3487839.299648762,
+        "profit": 128484.21554387081,
+        "fee_paid": 1395.6939974584882
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 1395.6939974584882,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9500756015535935,
+      "cumulative_fee_usd": 1395.6939974584882,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1395.6939974584882
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9621515.78445613,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128484.21554386988,
+      "lp_minus_hodl_fraction": -0.013177868260909732
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 1,
+      "usdc_market_price_usd": 0.999,
+      "balances": [
+        5151356.659432397,
+        4848749.256268983
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 151356.6594323971,
+        "dy": 151250.74373101754,
+        "profit": 45.44095805284451,
+        "fee_paid": 60.52450729532515
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 60.52450729532515,
+      "terminal_marginal_net_rate": 0.999,
+      "fresh_marginal_net_rate": 0.9990001240208808,
+      "cumulative_fee_usd": 60.52450729532515,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 60.52450729532515
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9994954.559041947,
+      "v_hodl_usd": 9995000.0,
+      "lp_minus_hodl_usd": -45.44095805287361,
+      "lp_minus_hodl_fraction": -4.546368989782252e-06
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 2,
+      "usdc_market_price_usd": 0.998,
+      "balances": [
+        5399632.264592118,
+        4600845.416574833
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 248275.6051597201,
+        "dy": 247903.83969415005,
+        "profit": 124.78574474941706,
+        "fee_paid": 99.2012163642057
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 99.2012163642057,
+      "terminal_marginal_net_rate": 0.998,
+      "fresh_marginal_net_rate": 0.9980002197873074,
+      "cumulative_fee_usd": 159.72572365953084,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 159.72572365953084
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 9989678.416637767,
+      "v_hodl_usd": 9990000.0,
+      "lp_minus_hodl_usd": -321.5833622328937,
+      "lp_minus_hodl_fraction": -3.219052675003941e-05
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 3,
+      "usdc_market_price_usd": 0.997,
+      "balances": [
+        5637369.786832888,
+        4363701.105981101
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 237737.52224076987,
+        "dy": 237144.3105937321,
+        "profit": 120.00091968453489,
+        "fee_paid": 94.89568251049704
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 94.89568251049704,
+      "terminal_marginal_net_rate": 0.997,
+      "fresh_marginal_net_rate": 0.9970002322127673,
+      "cumulative_fee_usd": 254.62140617002788,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 254.62140617002788
+      },
+      "cumulative_trade_count": 3,
+      "v_lp_usd": 9984158.78345349,
+      "v_hodl_usd": 9985000.0,
+      "lp_minus_hodl_usd": -841.2165465094149,
+      "lp_minus_hodl_fraction": -8.424802669097796e-05
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 4,
+      "usdc_market_price_usd": 0.996,
+      "balances": [
+        5859967.682546777,
+        4141880.8832435193
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 222597.89571388916,
+        "dy": 221820.22273758173,
+        "profit": 112.7186065481219,
+        "fee_paid": 88.76359453284583
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 88.76359453284583,
+      "terminal_marginal_net_rate": 0.996,
+      "fresh_marginal_net_rate": 0.9960002435155616,
+      "cumulative_fee_usd": 343.3850007028737,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 343.3850007028737
+      },
+      "cumulative_trade_count": 4,
+      "v_lp_usd": 9978408.69506011,
+      "v_hodl_usd": 9980000.0,
+      "lp_minus_hodl_usd": -1591.3049398902804,
+      "lp_minus_hodl_fraction": -0.0001594493927745772
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 5,
+      "usdc_market_price_usd": 0.995,
+      "balances": [
+        6065052.054839862,
+        3937717.859021989
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 205084.37229308486,
+        "dy": 204163.02422152998,
+        "profit": 104.07378991055884,
+        "fee_paid": 81.69788884414965
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 81.69788884414965,
+      "terminal_marginal_net_rate": 0.995,
+      "fresh_marginal_net_rate": 0.9950002534776076,
+      "cumulative_fee_usd": 425.08288954702334,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 425.08288954702334
+      },
+      "cumulative_trade_count": 5,
+      "v_lp_usd": 9972444.65358765,
+      "v_hodl_usd": 9975000.0,
+      "lp_minus_hodl_usd": -2555.3464123494923,
+      "lp_minus_hodl_fraction": -0.0002561750789322799
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 6,
+      "usdc_market_price_usd": 0.994,
+      "balances": [
+        6252077.336652108,
+        3751719.700594407
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 187025.2818122456,
+        "dy": 185998.15842758192,
+        "profit": 95.02830620977329,
+        "fee_paid": 74.42903498502677
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 74.42903498502677,
+      "terminal_marginal_net_rate": 0.994,
+      "fresh_marginal_net_rate": 0.9940002620952433,
+      "cumulative_fee_usd": 499.5119245320501,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 499.5119245320501
+      },
+      "cumulative_trade_count": 6,
+      "v_lp_usd": 9966284.573226603,
+      "v_hodl_usd": 9970000.0,
+      "lp_minus_hodl_usd": -3715.426773397252,
+      "lp_minus_hodl_fraction": -0.0003726606593176782
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 7,
+      "usdc_market_price_usd": 0.993,
+      "balances": [
+        6421710.584733129,
+        3583187.6447383277
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 169633.24808102107,
+        "dy": 168532.0558560795,
+        "profit": 86.24051162556862,
+        "fee_paid": 67.4397982617365
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 67.4397982617365,
+      "terminal_marginal_net_rate": 0.993,
+      "fresh_marginal_net_rate": 0.9930002694995153,
+      "cumulative_fee_usd": 566.9517227937866,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 566.9517227937866
+      },
+      "cumulative_trade_count": 7,
+      "v_lp_usd": 9959946.255378325,
+      "v_hodl_usd": 9965000.0,
+      "lp_minus_hodl_usd": -5053.7446216754615,
+      "lp_minus_hodl_fraction": -0.0005071494853663283
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 8,
+      "usdc_market_price_usd": 0.992,
+      "balances": [
+        6575273.779818017,
+        3430774.8771235296
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 153563.19508488852,
+        "dy": 152412.76761479824,
+        "profit": 78.07809058882413,
+        "fee_paid": 60.98950284705812
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 60.98950284705812,
+      "terminal_marginal_net_rate": 0.992,
+      "fresh_marginal_net_rate": 0.9920002758701832,
+      "cumulative_fee_usd": 627.9412256408448,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 627.9412256408448
+      },
+      "cumulative_trade_count": 8,
+      "v_lp_usd": 9953446.466703003,
+      "v_hodl_usd": 9960000.0,
+      "lp_minus_hodl_usd": -6553.533296996728,
+      "lp_minus_hodl_fraction": -0.000657985270782804
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 9,
+      "usdc_market_price_usd": 0.991,
+      "balances": [
+        6714351.123681778,
+        3292878.531513153
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 139077.34386376129,
+        "dy": 137896.34561037627,
+        "profit": 70.69784138884279,
+        "fee_paid": 55.18061048834585
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 55.18061048834585,
+      "terminal_marginal_net_rate": 0.991,
+      "fresh_marginal_net_rate": 0.9910002813853178,
+      "cumulative_fee_usd": 683.1218361291906,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 683.1218361291906
+      },
+      "cumulative_trade_count": 9,
+      "v_lp_usd": 9946800.495081795,
+      "v_hodl_usd": 9955000.0,
+      "lp_minus_hodl_usd": -8199.50491820462,
+      "lp_minus_hodl_fraction": -0.0008236569480868529
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 10,
+      "usdc_market_price_usd": 0.99,
+      "balances": [
+        6840553.812020965,
+        3167873.7425706605
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 126202.68833918648,
+        "dy": 125004.78894249264,
+        "profit": 64.12748669802386,
+        "fee_paid": 50.02192434673575
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 50.02192434673575,
+      "terminal_marginal_net_rate": 0.99,
+      "fresh_marginal_net_rate": 0.9900002862000156,
+      "cumulative_fee_usd": 733.1437604759263,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 733.1437604759263
+      },
+      "cumulative_trade_count": 10,
+      "v_lp_usd": 9940022.016471416,
+      "v_hodl_usd": 9950000.0,
+      "lp_minus_hodl_usd": -9977.983528584242,
+      "lp_minus_hodl_fraction": -0.0010028124149330897
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 11,
+      "usdc_market_price_usd": 0.989,
+      "balances": [
+        6955397.617155979,
+        3054234.8932212843
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 114843.8051350142,
+        "dy": 113638.84934937631,
+        "profit": 58.32607084726624,
+        "fee_paid": 45.4737292314431
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 45.4737292314431,
+      "terminal_marginal_net_rate": 0.989,
+      "fresh_marginal_net_rate": 0.9890002904414886,
+      "cumulative_fee_usd": 778.6174897073695,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 778.6174897073695
+      },
+      "cumulative_trade_count": 11,
+      "v_lp_usd": 9933123.136588547,
+      "v_hodl_usd": 9945000.0,
+      "lp_minus_hodl_usd": -11876.863411452621,
+      "lp_minus_hodl_fraction": -0.0011942547422275135
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 12,
+      "usdc_market_price_usd": 0.988,
+      "balances": [
+        7060250.092988826,
+        2950587.4251932665
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 104852.47583284674,
+        "dy": 103647.46802801786,
+        "profit": 53.22190516527917,
+        "fee_paid": 41.47557744218402
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 41.47557744218402,
+      "terminal_marginal_net_rate": 0.988,
+      "fresh_marginal_net_rate": 0.9880002942112747,
+      "cumulative_fee_usd": 820.0930671495535,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 820.0930671495535
+      },
+      "cumulative_trade_count": 12,
+      "v_lp_usd": 9926114.517066227,
+      "v_hodl_usd": 9940000.0,
+      "lp_minus_hodl_usd": -13885.482933772728,
+      "lp_minus_hodl_fraction": -0.0013969298726129505
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 13,
+      "usdc_market_price_usd": 0.987,
+      "balances": [
+        7156316.570975883,
+        2855721.077413357
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 96066.4779870562,
+        "dy": 94866.3477799095,
+        "profit": 48.73400668503018,
+        "fee_paid": 37.961723801484396
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 37.961723801484396,
+      "terminal_marginal_net_rate": 0.987,
+      "fresh_marginal_net_rate": 0.987000297589635,
+      "cumulative_fee_usd": 858.0547909510378,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 858.0547909510378
+      },
+      "cumulative_trade_count": 13,
+      "v_lp_usd": 9919005.532966554,
+      "v_hodl_usd": 9935000.0,
+      "lp_minus_hodl_usd": -15994.467033445835,
+      "lp_minus_hodl_fraction": -0.0016099111256613825
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 14,
+      "usdc_market_price_usd": 0.986,
+      "balances": [
+        7244645.795854048,
+        2768583.6785610346
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 88329.22487816503,
+        "dy": 87137.39885232205,
+        "profit": 44.78312245133566,
+        "fee_paid": 34.868907103770326
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 34.868907103770326,
+      "terminal_marginal_net_rate": 0.986,
+      "fresh_marginal_net_rate": 0.9860003006400156,
+      "cumulative_fee_usd": 892.9236980548081,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 892.9236980548081
+      },
+      "cumulative_trade_count": 14,
+      "v_lp_usd": 9911804.433273125,
+      "v_hodl_usd": 9930000.0,
+      "lp_minus_hodl_usd": -18195.56672687456,
+      "lp_minus_hodl_fraction": -0.0018323833561807211
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 15,
+      "usdc_market_price_usd": 0.985,
+      "balances": [
+        7326144.262030357,
+        2688266.3926349753
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 81498.46617630913,
+        "dy": 80317.28592605928,
+        "profit": 41.296742394784815,
+        "fee_paid": 32.139770278535124
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 32.139770278535124,
+      "terminal_marginal_net_rate": 0.985,
+      "fresh_marginal_net_rate": 0.9850003034128412,
+      "cumulative_fee_usd": 925.0634683333433,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 925.0634683333433
+      },
+      "cumulative_trade_count": 15,
+      "v_lp_usd": 9904518.490734877,
+      "v_hodl_usd": 9925000.0,
+      "lp_minus_hodl_usd": -20481.509265122935,
+      "lp_minus_hodl_fraction": -0.0020636281375438726
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 16,
+      "usdc_market_price_usd": 0.984,
+      "balances": [
+        7401593.394056072,
+        2613986.235858177
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 75449.13202571569,
+        "dy": 74280.15677679858,
+        "profit": 38.21086349434336,
+        "fee_paid": 29.723952291636085
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 29.723952291636085,
+      "terminal_marginal_net_rate": 0.984,
+      "fresh_marginal_net_rate": 0.9840003059485163,
+      "cumulative_fee_usd": 954.7874206249794,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 954.7874206249794
+      },
+      "cumulative_trade_count": 16,
+      "v_lp_usd": 9897154.135609351,
+      "v_hodl_usd": 9920000.0,
+      "lp_minus_hodl_usd": -22845.8643906489,
+      "lp_minus_hodl_fraction": -0.0023030105232508973
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 17,
+      "usdc_market_price_usd": 0.983,
+      "balances": [
+        7471666.643346507,
+        2545068.761694914
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 70073.24929043432,
+        "dy": 68917.47416326262,
+        "profit": 35.47011076568742,
+        "fee_paid": 27.578020873654513
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 27.578020873654513,
+      "terminal_marginal_net_rate": 0.983,
+      "fresh_marginal_net_rate": 0.9830003082797261,
+      "cumulative_fee_usd": 982.3654414986339,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 982.3654414986339
+      },
+      "cumulative_trade_count": 17,
+      "v_lp_usd": 9889717.07210453,
+      "v_hodl_usd": 9915000.0,
+      "lp_minus_hodl_usd": -25282.92789546959,
+      "lp_minus_hodl_fraction": -0.0025499675134109524
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 18,
+      "usdc_market_price_usd": 0.982,
+      "balances": [
+        7536945.180218435,
+        2480932.2113848967
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 65278.53687192824,
+        "dy": 64136.550310017534,
+        "profit": 33.02710178399866,
+        "fee_paid": 25.66488607843839
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 25.66488607843839,
+      "terminal_marginal_net_rate": 0.9820000000000001,
+      "fresh_marginal_net_rate": 0.9820003104331743,
+      "cumulative_fee_usd": 1008.0303275770723,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1008.0303275770723
+      },
+      "cumulative_trade_count": 18,
+      "v_lp_usd": 9882212.3783594,
+      "v_hodl_usd": 9910000.0,
+      "lp_minus_hodl_usd": -27787.621640600264,
+      "lp_minus_hodl_fraction": -0.002803998147386505
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 19,
+      "usdc_market_price_usd": 0.981,
+      "balances": [
+        7597931.704393119,
+        2421073.5896458556
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 60986.52417468378,
+        "dy": 59858.62173904088,
+        "profit": 30.841523676092038,
+        "fee_paid": 23.953029907579385
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 23.953029907579385,
+      "terminal_marginal_net_rate": 0.981,
+      "fresh_marginal_net_rate": 0.9810003124308915,
+      "cumulative_fee_usd": 1031.9833574846516,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1031.9833574846516
+      },
+      "cumulative_trade_count": 19,
+      "v_lp_usd": 9874644.591655504,
+      "v_hodl_usd": 9905000.0,
+      "lp_minus_hodl_usd": -30355.40834449604,
+      "lp_minus_hodl_fraction": -0.0030646550574958144
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 20,
+      "usdc_market_price_usd": 0.98,
+      "balances": [
+        7655062.317835183,
+        2365056.709314118
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 57130.613442064714,
+        "dy": 56016.88033173737,
+        "profit": 28.879158513947914,
+        "fee_paid": 22.415718420062973
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 22.415718420062973,
+      "terminal_marginal_net_rate": 0.9800000000000001,
+      "fresh_marginal_net_rate": 0.9800003142912256,
+      "cumulative_fee_usd": 1054.3990759047147,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1054.3990759047147
+      },
+      "cumulative_trade_count": 20,
+      "v_lp_usd": 9867017.780792598,
+      "v_hodl_usd": 9900000.0,
+      "lp_minus_hodl_usd": -32982.21920740232,
+      "lp_minus_hodl_fraction": -0.003331537293677002
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 21,
+      "usdc_market_price_usd": 0.979,
+      "balances": [
+        7708716.596677475,
+        2312502.059360431
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 53654.27884229159,
+        "dy": 52554.64995368696,
+        "profit": 27.11096708349214,
+        "fee_paid": 21.030272090310905
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 21.030272090310905,
+      "terminal_marginal_net_rate": 0.979,
+      "fresh_marginal_net_rate": 0.9790003160295926,
+      "cumulative_fee_usd": 1075.4293479950256,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1075.4293479950256
+      },
+      "cumulative_trade_count": 21,
+      "v_lp_usd": 9859335.607507678,
+      "v_hodl_usd": 9895000.0,
+      "lp_minus_hodl_usd": -35664.39249232225,
+      "lp_minus_hodl_fraction": -0.0036042842336859275
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 22,
+      "usdc_market_price_usd": 0.978,
+      "balances": [
+        7759226.073059705,
+        2263078.279183631
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 50509.476382230816,
+        "dy": 49423.780176800276,
+        "profit": 25.51227497853688,
+        "fee_paid": 19.777423039936085
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 19.777423039936085,
+      "terminal_marginal_net_rate": 0.978,
+      "fresh_marginal_net_rate": 0.9780003176590548,
+      "cumulative_fee_usd": 1095.2067710349618,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1095.2067710349618
+      },
+      "cumulative_trade_count": 22,
+      "v_lp_usd": 9851601.378636021,
+      "v_hodl_usd": 9890000.0,
+      "lp_minus_hodl_usd": -38398.62136397883,
+      "lp_minus_hodl_fraction": -0.003882570410917981
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 23,
+      "usdc_market_price_usd": 0.977,
+      "balances": [
+        7806881.352430576,
+        2216495.009166568
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 47655.27937087092,
+        "dy": 46583.27001706275,
+        "profit": 24.062071721862594,
+        "fee_paid": 18.640764312550118
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 18.640764312550118,
+      "terminal_marginal_net_rate": 0.9769999999999999,
+      "fresh_marginal_net_rate": 0.9770003191907618,
+      "cumulative_fee_usd": 1113.847535347512,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1113.847535347512
+      },
+      "cumulative_trade_count": 23,
+      "v_lp_usd": 9843818.09049124,
+      "v_hodl_usd": 9885000.0,
+      "lp_minus_hodl_usd": -41181.909508759156,
+      "lp_minus_hodl_fraction": -0.004166101113683273
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 24,
+      "usdc_market_price_usd": 0.976,
+      "balances": [
+        7851938.07896276,
+        2172496.9016532344
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 45056.726532183915,
+        "dy": 43998.10751333351,
+        "profit": 22.742417922010645,
+        "fee_paid": 17.60628551954122
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 17.60628551954122,
+      "terminal_marginal_net_rate": 0.976,
+      "fresh_marginal_net_rate": 0.9760003206343026,
+      "cumulative_fee_usd": 1131.453820867053,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1131.453820867053
+      },
+      "cumulative_trade_count": 24,
+      "v_lp_usd": 9835988.466720888,
+      "v_hodl_usd": 9880000.0,
+      "lp_minus_hodl_usd": -44011.53327911161,
+      "lp_minus_hodl_fraction": -0.004454608631489029
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 25,
+      "usdc_market_price_usd": 0.975,
+      "balances": [
+        7894621.937740638,
+        2130858.601395838
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 42683.858777877416,
+        "dy": 41638.30025739661,
+        "profit": 21.53794896612817,
+        "fee_paid": 16.66198489691741
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 16.66198489691741,
+      "terminal_marginal_net_rate": 0.9749999999999999,
+      "fresh_marginal_net_rate": 0.9750003219979749,
+      "cumulative_fee_usd": 1148.1158057639705,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1148.1158057639705
+      },
+      "cumulative_trade_count": 25,
+      "v_lp_usd": 9828114.99069296,
+      "v_hodl_usd": 9875000.0,
+      "lp_minus_hodl_usd": -46885.0093070399,
+      "lp_minus_hodl_fraction": -0.004747849043750876
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 26,
+      "usdc_market_price_usd": 0.974,
+      "balances": [
+        7935132.855600217,
+        2091380.531938725
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 40510.91785957899,
+        "dy": 39478.06945711305,
+        "profit": 20.43546188311302,
+        "fee_paid": 15.797546801565847
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 15.797546801565847,
+      "terminal_marginal_net_rate": 0.974,
+      "fresh_marginal_net_rate": 0.9740003232890051,
+      "cumulative_fee_usd": 1163.9133525655363,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1163.9133525655363
+      },
+      "cumulative_trade_count": 26,
+      "v_lp_usd": 9820199.933293337,
+      "v_hodl_usd": 9870000.0,
+      "lp_minus_hodl_usd": -49800.066706663,
+      "lp_minus_hodl_fraction": -0.005045599463694326
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 27,
+      "usdc_market_price_usd": 0.973,
+      "balances": [
+        7973648.536849455,
+        2053885.35051085
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 38515.68124923792,
+        "dy": 37495.18142787484,
+        "profit": 19.423572366351436,
+        "fee_paid": 15.00407420083027
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 15.00407420083027,
+      "terminal_marginal_net_rate": 0.973,
+      "fresh_marginal_net_rate": 0.97300032451372,
+      "cumulative_fee_usd": 1178.9174267663666,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1178.9174267663666
+      },
+      "cumulative_trade_count": 27,
+      "v_lp_usd": 9812245.37686537,
+      "v_hodl_usd": 9865000.0,
+      "lp_minus_hodl_usd": -52754.6231346298,
+      "lp_minus_hodl_fraction": -0.005347655664939666
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 28,
+      "usdc_market_price_usd": 0.972,
+      "balances": [
+        8010327.44720106,
+        2018214.957218844
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 36678.91035160485,
+        "dy": 35670.393292006214,
+        "profit": 18.49243024630414,
+        "fee_paid": 14.273866863547905
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 14.273866863547905,
+      "terminal_marginal_net_rate": 0.972,
+      "fresh_marginal_net_rate": 0.9720003256776879,
+      "cumulative_fee_usd": 1193.1912936299145,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1193.1912936299145
+      },
+      "cumulative_trade_count": 28,
+      "v_lp_usd": 9804253.235898275,
+      "v_hodl_usd": 9860000.0,
+      "lp_minus_hodl_usd": -55746.76410172507,
+      "lp_minus_hodl_fraction": -0.00565383003060092
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 29,
+      "usdc_market_price_usd": 0.971,
+      "balances": [
+        8045311.339582048,
+        1984227.9642335963
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 34983.892380988604,
+        "dy": 33986.99298524756,
+        "profit": 17.633483307625283,
+        "fee_paid": 13.600237289014629
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 13.600237289014629,
+      "terminal_marginal_net_rate": 0.971,
+      "fresh_marginal_net_rate": 0.9710003267858341,
+      "cumulative_fee_usd": 1206.791530918929,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1206.791530918929
+      },
+      "cumulative_trade_count": 29,
+      "v_lp_usd": 9796225.274967765,
+      "v_hodl_usd": 9855000.0,
+      "lp_minus_hodl_usd": -58774.725032234564,
+      "lp_minus_hodl_fraction": -0.005963949774960382
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 30,
+      "usdc_market_price_usd": 0.97,
+      "balances": [
+        8078727.398962013,
+        1951797.5473540928
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 33416.059379964834,
+        "dy": 32430.416879503467,
+        "profit": 16.839280937580043,
+        "fee_paid": 12.977357694879338
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 12.977357694879338,
+      "terminal_marginal_net_rate": 0.97,
+      "fresh_marginal_net_rate": 0.9700003278425334,
+      "cumulative_fee_usd": 1219.7688886138085,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1219.7688886138085
+      },
+      "cumulative_trade_count": 30,
+      "v_lp_usd": 9788163.124347245,
+      "v_hodl_usd": 9850000.0,
+      "lp_minus_hodl_usd": -61836.87565275468,
+      "lp_minus_hodl_fraction": -0.006277855396218749
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 31,
+      "usdc_market_price_usd": 0.969,
+      "balances": [
+        8110690.06964788,
+        1920809.61614895
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 31962.670685866422,
+        "dy": 30987.93120514273,
+        "profit": 16.103310538168444,
+        "fee_paid": 12.40013253507112
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 12.40013253507112,
+      "terminal_marginal_net_rate": 0.969,
+      "fresh_marginal_net_rate": 0.9690003288516882,
+      "cumulative_fee_usd": 1232.1690211488797,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1232.1690211488797
+      },
+      "cumulative_trade_count": 31,
+      "v_lp_usd": 9780068.293637745,
+      "v_hodl_usd": 9845000.0,
+      "lp_minus_hodl_usd": -64931.70636225492,
+      "lp_minus_hodl_fraction": -0.006595399325775004
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 32,
+      "usdc_market_price_usd": 0.968,
+      "balances": [
+        8141302.617233197,
+        1891161.2502254786
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 30612.547585316614,
+        "dy": 29648.365923471563,
+        "profit": 15.419860885082016,
+        "fee_paid": 11.864092006191102
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 11.864092006191102,
+      "terminal_marginal_net_rate": 0.968,
+      "fresh_marginal_net_rate": 0.9680003298167921,
+      "cumulative_fee_usd": 1244.0331131550709,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1244.0331131550709
+      },
+      "cumulative_trade_count": 32,
+      "v_lp_usd": 9771942.183707213,
+      "v_hodl_usd": 9840000.0,
+      "lp_minus_hodl_usd": -68057.81629278697,
+      "lp_minus_hodl_fraction": -0.006916444745201928
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 33,
+      "usdc_market_price_usd": 0.967,
+      "balances": [
+        8170658.468173696,
+        1862759.3584583465
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 29355.850940498698,
+        "dy": 28401.891767132038,
+        "profit": 14.783907669796463,
+        "fee_paid": 11.365302827984008
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 11.365302827984008,
+      "terminal_marginal_net_rate": 0.967,
+      "fresh_marginal_net_rate": 0.9670003307409859,
+      "cumulative_fee_usd": 1255.3984159830547,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1255.3984159830547
+      },
+      "cumulative_trade_count": 33,
+      "v_lp_usd": 9763786.09718231,
+      "v_hodl_usd": 9835000.0,
+      "lp_minus_hodl_usd": -71213.90281769074,
+      "lp_minus_hodl_fraction": -0.0072408645467911285
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 34,
+      "usdc_market_price_usd": 0.966,
+      "balances": [
+        8198842.362434034,
+        1835519.5255855264
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 28183.894260338413,
+        "dy": 27239.832872820185,
+        "profit": 14.191017333279888,
+        "fee_paid": 10.900293266434648
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 10.900293266434648,
+      "terminal_marginal_net_rate": 0.966,
+      "fresh_marginal_net_rate": 0.9660003316271005,
+      "cumulative_fee_usd": 1266.2987092494893,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1266.2987092494893
+      },
+      "cumulative_trade_count": 34,
+      "v_lp_usd": 9755601.247696804,
+      "v_hodl_usd": 9830000.0,
+      "lp_minus_hodl_usd": -74398.75230319612,
+      "lp_minus_hodl_fraction": -0.007568540417415678
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 35,
+      "usdc_market_price_usd": 0.965,
+      "balances": [
+        8225931.348507035,
+        1809365.0167590657
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 27088.986073000586,
+        "dy": 26154.508826460642,
+        "profit": 13.63726601507733,
+        "fee_paid": 10.46598992655488
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 10.46598992655488,
+      "terminal_marginal_net_rate": 0.965,
+      "fresh_marginal_net_rate": 0.9650003324776967,
+      "cumulative_fee_usd": 1276.7646991760441,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1276.7646991760441
+      },
+      "cumulative_trade_count": 35,
+      "v_lp_usd": 9747388.768068353,
+      "v_hodl_usd": 9825000.0,
+      "lp_minus_hodl_usd": -77611.23193164729,
+      "lp_minus_hodl_fraction": -0.00789936202866639
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 36,
+      "usdc_market_price_usd": 0.964,
+      "balances": [
+        8251995.645090285,
+        1784225.9156817873
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 26064.29658325058,
+        "dy": 25139.101077278345,
+        "profit": 13.119171024787647,
+        "fee_paid": 10.059664296629991
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 10.059664296629991,
+      "terminal_marginal_net_rate": 0.964,
+      "fresh_marginal_net_rate": 0.9640003332950977,
+      "cumulative_fee_usd": 1286.8243634726741,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1286.8243634726741
+      },
+      "cumulative_trade_count": 36,
+      "v_lp_usd": 9739149.717548821,
+      "v_hodl_usd": 9820000.0,
+      "lp_minus_hodl_usd": -80850.28245117888,
+      "lp_minus_hodl_fraction": -0.008233226318857319
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 37,
+      "usdc_market_price_usd": 0.963,
+      "balances": [
+        8277099.389602841,
+        1760038.3760834797
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 25103.744512556295,
+        "dy": 24187.539598307503,
+        "profit": 12.633632715791464,
+        "fee_paid": 9.678887394280714
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 9.678887394280714,
+      "terminal_marginal_net_rate": 0.963,
+      "fresh_marginal_net_rate": 0.9630003340814169,
+      "cumulative_fee_usd": 1296.5032508669549,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1296.5032508669549
+      },
+      "cumulative_trade_count": 37,
+      "v_lp_usd": 9730885.088271014,
+      "v_hodl_usd": 9815000.0,
+      "lp_minus_hodl_usd": -84114.91172898561,
+      "lp_minus_hodl_fraction": -0.008570036854710708
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 38,
+      "usdc_market_price_usd": 0.962,
+      "balances": [
+        8301301.290365222,
+        1736743.9696650438
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 24201.900762380978,
+        "dy": 23294.406418436054,
+        "profit": 12.177885025554133,
+        "fee_paid": 9.321491163839957
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 9.321491163839957,
+      "terminal_marginal_net_rate": 0.962,
+      "fresh_marginal_net_rate": 0.9620003348385822,
+      "cumulative_fee_usd": 1305.8247420307948,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1305.8247420307948
+      },
+      "cumulative_trade_count": 38,
+      "v_lp_usd": 9722595.810996387,
+      "v_hodl_usd": 9810000.0,
+      "lp_minus_hodl_usd": -87404.18900361285,
+      "lp_minus_hodl_fraction": -0.008909703262345857
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 39,
+      "usdc_market_price_usd": 0.961,
+      "balances": [
+        8324655.196507048,
+        1714289.1164094913
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 23353.906141825795,
+        "dy": 22454.853255552487,
+        "profit": 11.749453257900313,
+        "fee_paid": 8.985535516427566
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 8.985535516427566,
+      "terminal_marginal_net_rate": 0.961,
+      "fresh_marginal_net_rate": 0.9610003355683555,
+      "cumulative_fee_usd": 1314.8102775472223,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1314.8102775472223
+      },
+      "cumulative_trade_count": 39,
+      "v_lp_usd": 9714282.760252764,
+      "v_hodl_usd": 9805000.0,
+      "lp_minus_hodl_usd": -90717.23974723555,
+      "lp_minus_hodl_fraction": -0.009252140718738965
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 40,
+      "usdc_market_price_usd": 0.96,
+      "balances": [
+        8347210.59739702,
+        1692624.585437182
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 22555.400889972625,
+        "dy": 21664.53097230914,
+        "profit": 11.346117935423536,
+        "fee_paid": 8.669280100964041
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 8.669280100964041,
+      "terminal_marginal_net_rate": 0.96,
+      "fresh_marginal_net_rate": 0.960000336272353,
+      "cumulative_fee_usd": 1323.4795576481863,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1323.4795576481863
+      },
+      "cumulative_trade_count": 40,
+      "v_lp_usd": 9705946.75893832,
+      "v_hodl_usd": 9800000.0,
+      "lp_minus_hodl_usd": -94053.24106168002,
+      "lp_minus_hodl_fraction": -0.009597269496089798
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 41,
+      "usdc_market_price_usd": 0.959,
+      "balances": [
+        8369013.061516213,
+        1671705.056463121
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 21802.46411919269,
+        "dy": 20919.52897406111,
+        "profit": 10.965883755321556,
+        "fee_paid": 8.371160053645903
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 8.371160053645903,
+      "terminal_marginal_net_rate": 0.9589999999999999,
+      "fresh_marginal_net_rate": 0.9590003369520577,
+      "cumulative_fee_usd": 1331.8507177018323,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1331.8507177018323
+      },
+      "cumulative_trade_count": 41,
+      "v_lp_usd": 9697588.58245717,
+      "v_hodl_usd": 9795000.0,
+      "lp_minus_hodl_usd": -97411.41754283011,
+      "lp_minus_hodl_fraction": -0.009945014552611547
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 42,
+      "usdc_market_price_usd": 0.958,
+      "balances": [
+        8390104.623145469,
+        1651488.7334694462
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 21091.561629254382,
+        "dy": 20216.32299367478,
+        "profit": 10.606952849084337,
+        "fee_paid": 8.089765103511317
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 8.089765103511317,
+      "terminal_marginal_net_rate": 0.9579999999999999,
+      "fresh_marginal_net_rate": 0.9580003376088363,
+      "cumulative_fee_usd": 1339.9404828053437,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1339.9404828053437
+      },
+      "cumulative_trade_count": 42,
+      "v_lp_usd": 9689208.962442804,
+      "v_hodl_usd": 9790000.0,
+      "lp_minus_hodl_usd": -100791.03755719587,
+      "lp_minus_hodl_fraction": -0.010295305164167096
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 43,
+      "usdc_market_price_usd": 0.957,
+      "balances": [
+        8410524.123951042,
+        1631937.00349683
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 20419.500805573294,
+        "dy": 19551.72997261637,
+        "profit": 10.267701682729239,
+        "fee_paid": 7.823821517653609
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 7.823821517653609,
+      "terminal_marginal_net_rate": 0.957,
+      "fresh_marginal_net_rate": 0.9570003382439476,
+      "cumulative_fee_usd": 1347.7643043229973,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1347.7643043229973
+      },
+      "cumulative_trade_count": 43,
+      "v_lp_usd": 9680808.590117976,
+      "v_hodl_usd": 9785000.0,
+      "lp_minus_hodl_usd": -104191.40988202393,
+      "lp_minus_hodl_fraction": -0.010648074591928864
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 44,
+      "usdc_market_price_usd": 0.956,
+      "balances": [
+        8430307.515481535,
+        1613014.1345326332
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 19783.391530492758,
+        "dy": 18922.868964196743,
+        "profit": 9.946661045665678,
+        "fee_paid": 7.572176456261202
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 7.572176456261202,
+      "terminal_marginal_net_rate": 0.956,
+      "fresh_marginal_net_rate": 0.9560003388585558,
+      "cumulative_fee_usd": 1355.3364807792584,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1355.3364807792584
+      },
+      "cumulative_trade_count": 44,
+      "v_lp_usd": 9672388.11933298,
+      "v_hodl_usd": 9780000.0,
+      "lp_minus_hodl_usd": -107611.88066701964,
+      "lp_minus_hodl_fraction": -0.011003259781903849
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 45,
+      "usdc_market_price_usd": 0.955,
+      "balances": [
+        8449488.127695212,
+        1594687.0073699031
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 19180.61221367772,
+        "dy": 18327.12716273011,
+        "profit": 9.642498667890322,
+        "fee_paid": 7.333784378843581
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 7.333784378843581,
+      "terminal_marginal_net_rate": 0.9550000000000001,
+      "fresh_marginal_net_rate": 0.9550003394537383,
+      "cumulative_fee_usd": 1362.670265158102,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1362.670265158102
+      },
+      "cumulative_trade_count": 45,
+      "v_lp_usd": 9663948.16931883,
+      "v_hodl_usd": 9775000.0,
+      "lp_minus_hodl_usd": -111051.8306811694,
+      "lp_minus_hodl_fraction": -0.011360801092702752
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 46,
+      "usdc_market_price_usd": 0.954,
+      "balances": [
+        8468096.907887952,
+        1576924.8770619493
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 18608.780192740156,
+        "dy": 17762.130307953892,
+        "profit": 9.354004079785227,
+        "fee_paid": 7.107695201262062
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 7.107695201262062,
+      "terminal_marginal_net_rate": 0.954,
+      "fresh_marginal_net_rate": 0.9540003400304949,
+      "cumulative_fee_usd": 1369.777960359364,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1369.777960359364
+      },
+      "cumulative_trade_count": 46,
+      "v_lp_usd": 9655489.327187056,
+      "v_hodl_usd": 9770000.0,
+      "lp_minus_hodl_usd": -114510.67281294428,
+      "lp_minus_hodl_fraction": -0.011720642048407807
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 47,
+      "usdc_market_price_usd": 0.953,
+      "balances": [
+        8486162.633763745,
+        1559699.1602269262
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 18065.72587579395,
+        "dy": 17225.716835023126,
+        "profit": 9.080075391491846,
+        "fee_paid": 6.8930439515898865
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 6.8930439515898865,
+      "terminal_marginal_net_rate": 0.9530000000000001,
+      "fresh_marginal_net_rate": 0.9530003405897534,
+      "cumulative_fee_usd": 1376.6710043109538,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1376.6710043109538
+      },
+      "cumulative_trade_count": 47,
+      "v_lp_usd": 9647012.150203776,
+      "v_hodl_usd": 9765000.0,
+      "lp_minus_hodl_usd": -117987.84979622439,
+      "lp_minus_hodl_fraction": -0.01208272911379666
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 48,
+      "usdc_market_price_usd": 0.952,
+      "balances": [
+        8503712.10385984,
+        1542983.2449877246
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 17549.470096095098,
+        "dy": 16715.915239201575,
+        "profit": 8.819707719041617,
+        "fee_paid": 6.689041712365576
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 6.689041712365576,
+      "terminal_marginal_net_rate": 0.952,
+      "fresh_marginal_net_rate": 0.9520003411323772,
+      "cumulative_fee_usd": 1383.3600460233195,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1383.3600460233195
+      },
+      "cumulative_trade_count": 48,
+      "v_lp_usd": 9638517.167862292,
+      "v_hodl_usd": 9760000.0,
+      "lp_minus_hodl_usd": -121482.83213770762,
+      "lp_minus_hodl_fraction": -0.012447011489519223
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 49,
+      "usdc_market_price_usd": 0.951,
+      "balances": [
+        8520770.308091935,
+        1526752.3207799753
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 17058.204232093878,
+        "dy": 16230.92420774924,
+        "profit": 8.571983027963142,
+        "fee_paid": 6.494967670167763
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 6.494967670167763,
+      "terminal_marginal_net_rate": 0.9509999999999998,
+      "fresh_marginal_net_rate": 0.9510003416591712,
+      "cumulative_fee_usd": 1389.8550136934873,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1389.8550136934873
+      },
+      "cumulative_trade_count": 49,
+      "v_lp_usd": 9630004.883775404,
+      "v_hodl_usd": 9755000.0,
+      "lp_minus_hodl_usd": -124995.11622459628,
+      "lp_minus_hodl_fraction": -0.012813440925125196
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8537360.58080583,
+        1510983.225640574
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 16590.27271389681,
+        "dy": 15769.095139401275,
+        "profit": 8.336061199304822,
+        "fee_paid": 6.310162120608754
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 6.310162120608754,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.950000342170886,
+      "cumulative_fee_usd": 1396.165175814096,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1396.165175814096
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9621475.777406113,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128524.22259388678,
+      "lp_minus_hodl_fraction": -0.013181971548090952
+    },
+    {
+      "pool": "balancer",
+      "path": "round_trip",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        8000000.0,
+        2000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "balancer",
+      "path": "round_trip",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8081877.722817923,
+        1920206.2632909052
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 81877.72281792261,
+        "dy": 79793.73670909475,
+        "profit": 2009.9000320682826,
+        "fee_paid": 32.751089127169045
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 31.11353467081059,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499961502096742,
+      "cumulative_fee_usd": 31.11353467081059,
+      "cumulative_fee_tokens": {
+        "USDC": 32.751089127169045,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9597990.09996793,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.900032069534,
+      "lp_minus_hodl_fraction": -0.0002093645866739098
+    },
+    {
+      "pool": "balancer",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        8000666.091244564,
+        1999398.1329498803
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 79191.86965897512,
+        "dy": 81211.6315733584,
+        "profit": 2019.7619143832853,
+        "fee_paid": 31.676747863590048
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 31.676747863590048,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 0.9999841568583357,
+      "cumulative_fee_usd": 62.79028253440064,
+      "cumulative_fee_tokens": {
+        "USDC": 32.751089127169045,
+        "USDT": 31.676747863590048
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10000064.224194445,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 64.22419444471598,
+      "lp_minus_hodl_fraction": 6.422419444471598e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "single_jump",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        8000000.0,
+        2000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "balancer",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8081877.722817923,
+        1920206.2632909052
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 81877.72281792261,
+        "dy": 79793.73670909475,
+        "profit": 2009.9000320682826,
+        "fee_paid": 32.751089127169045
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 31.11353467081059,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499961502096742,
+      "cumulative_fee_usd": 31.11353467081059,
+      "cumulative_fee_tokens": {
+        "USDC": 32.751089127169045,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9597990.09996793,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.900032069534,
+      "lp_minus_hodl_fraction": -0.0002093645866739098
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 0,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        8000000.0,
+        2000000.0
+      ],
+      "arbitrage": {
+        "i": null,
+        "j": null,
+        "dx": 0.0,
+        "dy": 0.0,
+        "profit": 0.0,
+        "fee_paid": 0.0
+      },
+      "fee_token": null,
+      "fee_paid_usd": 0.0,
+      "terminal_marginal_net_rate": null,
+      "fresh_marginal_net_rate": null,
+      "cumulative_fee_usd": 0.0,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 0,
+      "v_lp_usd": 10000000.0,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 0.0,
+      "lp_minus_hodl_fraction": 0.0
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 1,
+      "usdc_market_price_usd": 0.999,
+      "balances": [
+        8000961.114628479,
+        1999039.5581863858
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 961.1146284785591,
+        "dy": 960.4418136142597,
+        "profit": 0.28829976417910075,
+        "fee_paid": 0.3844458513914237
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.38406140554003226,
+      "terminal_marginal_net_rate": 0.999,
+      "fresh_marginal_net_rate": 0.9989999519980913,
+      "cumulative_fee_usd": 0.38406140554003226,
+      "cumulative_fee_tokens": {
+        "USDC": 0.3844458513914237,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9991999.711700236,
+      "v_hodl_usd": 9992000.0,
+      "lp_minus_hodl_usd": -0.28829976357519627,
+      "lp_minus_hodl_fraction": -2.8853058804563277e-08
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 2,
+      "usdc_market_price_usd": 0.998,
+      "balances": [
+        8002564.435814538,
+        1997438.642181145
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1603.321186058716,
+        "dy": 1600.9160052408117,
+        "profit": 0.8014615542131196,
+        "fee_paid": 0.6413284744234864
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6400458174746394,
+      "terminal_marginal_net_rate": 0.998,
+      "fresh_marginal_net_rate": 0.9979999200199107,
+      "cumulative_fee_usd": 1.0241072230146717,
+      "cumulative_fee_tokens": {
+        "USDC": 1.0257743258149101,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 9983997.949124053,
+      "v_hodl_usd": 9984000.0,
+      "lp_minus_hodl_usd": -2.050875946879387,
+      "lp_minus_hodl_fraction": -2.054162607050668e-07
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 3,
+      "usdc_market_price_usd": 0.997,
+      "balances": [
+        8004169.634800086,
+        1995837.4564181496
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1605.1989855476531,
+        "dy": 1601.1857629953238,
+        "profit": 0.8023744043136958,
+        "fee_paid": 0.6420795942190612
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6401533554364041,
+      "terminal_marginal_net_rate": 0.997,
+      "fresh_marginal_net_rate": 0.9969999200225151,
+      "cumulative_fee_usd": 1.6642605784510758,
+      "cumulative_fee_tokens": {
+        "USDC": 1.6678539200339713,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 3,
+      "v_lp_usd": 9975994.582313836,
+      "v_hodl_usd": 9976000.0,
+      "lp_minus_hodl_usd": -5.41768616437912,
+      "lp_minus_hodl_fraction": -5.430719892120208e-07
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 4,
+      "usdc_market_price_usd": 0.996,
+      "balances": [
+        8005776.767091613,
+        1994235.9493151614
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1607.1322915275753,
+        "dy": 1601.5071029881071,
+        "profit": 0.8033406266422389,
+        "fee_paid": 0.6428529166110302
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.640281504944586,
+      "terminal_marginal_net_rate": 0.996,
+      "fresh_marginal_net_rate": 0.9959999200225632,
+      "cumulative_fee_usd": 2.3045420833956616,
+      "cumulative_fee_tokens": {
+        "USDC": 2.3107068366450014,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 4,
+      "v_lp_usd": 9967989.609338408,
+      "v_hodl_usd": 9968000.0,
+      "lp_minus_hodl_usd": -10.390661591663957,
+      "lp_minus_hodl_fraction": -1.0424018450706216e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 5,
+      "usdc_market_price_usd": 0.995,
+      "balances": [
+        8007385.836958065,
+        1992634.1204890625
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1609.0698664512047,
+        "dy": 1601.828826099027,
+        "profit": 0.804308980078531,
+        "fee_paid": 0.643627946580482
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6404098068475795,
+      "terminal_marginal_net_rate": 0.995,
+      "fresh_marginal_net_rate": 0.9949999200226116,
+      "cumulative_fee_usd": 2.944951890243241,
+      "cumulative_fee_tokens": {
+        "USDC": 2.9543347832254834,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 5,
+      "v_lp_usd": 9959983.028262336,
+      "v_hodl_usd": 9960000.0,
+      "lp_minus_hodl_usd": -16.971737664192915,
+      "lp_minus_hodl_fraction": -1.7039897253205738e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 6,
+      "usdc_market_price_usd": 0.994,
+      "balances": [
+        8008996.848686236,
+        1991031.9695517847
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1611.0117281713647,
+        "dy": 1602.1509372779303,
+        "profit": 0.8052794755938066,
+        "fee_paid": 0.6444046912685459
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6405382631209346,
+      "terminal_marginal_net_rate": 0.994,
+      "fresh_marginal_net_rate": 0.9939999200226602,
+      "cumulative_fee_usd": 3.5854901533641756,
+      "cumulative_fee_tokens": {
+        "USDC": 3.598739474494029,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 6,
+      "v_lp_usd": 9951974.837145902,
+      "v_hodl_usd": 9952000.0,
+      "lp_minus_hodl_usd": -25.162854097783566,
+      "lp_minus_hodl_fraction": -2.5284218345843617e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 7,
+      "usdc_market_price_usd": 0.993,
+      "balances": [
+        8010609.806576733,
+        1989429.4961144011
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1612.9578904969833,
+        "dy": 1602.4734373835915,
+        "profit": 0.8062521200872652,
+        "fee_paid": 0.6451831561987933
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6406668741054017,
+      "terminal_marginal_net_rate": 0.993,
+      "fresh_marginal_net_rate": 0.9929999200227088,
+      "cumulative_fee_usd": 4.226157027469577,
+      "cumulative_fee_tokens": {
+        "USDC": 4.243922630692822,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 7,
+      "v_lp_usd": 9943965.034045096,
+      "v_hodl_usd": 9944000.0,
+      "lp_minus_hodl_usd": -34.96595490351319,
+      "lp_minus_hodl_fraction": -3.5162866958480687e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 8,
+      "usdc_market_price_usd": 0.992,
+      "balances": [
+        8012224.714944028,
+        1987826.6997871236
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1614.9083672953602,
+        "dy": 1602.796327277484,
+        "profit": 0.8072269204865279,
+        "fee_paid": 0.6459633469181442
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.640795640142799,
+      "terminal_marginal_net_rate": 0.992,
+      "fresh_marginal_net_rate": 0.9919999200227573,
+      "cumulative_fee_usd": 4.866952667612376,
+      "cumulative_fee_tokens": {
+        "USDC": 4.889885977610966,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 8,
+      "v_lp_usd": 9935953.6170116,
+      "v_hodl_usd": 9936000.0,
+      "lp_minus_hodl_usd": -46.38298840075731,
+      "lp_minus_hodl_fraction": -4.668175161106815e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 9,
+      "usdc_market_price_usd": 0.991,
+      "balances": [
+        8013841.578116521,
+        1986223.5801792995
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1616.8631724928234,
+        "dy": 1603.1196078241378,
+        "profit": 0.8082038837499113,
+        "fee_paid": 0.6467452689971294
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6409245615761552,
+      "terminal_marginal_net_rate": 0.991,
+      "fresh_marginal_net_rate": 0.9909999200228062,
+      "cumulative_fee_usd": 5.507877229188532,
+      "cumulative_fee_tokens": {
+        "USDC": 5.536631246608096,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 9,
+      "v_lp_usd": 9927940.584092772,
+      "v_hodl_usd": 9928000.0,
+      "lp_minus_hodl_usd": -59.41590722836554,
+      "lp_minus_hodl_fraction": -5.984680421874047e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 10,
+      "usdc_market_price_usd": 0.99,
+      "balances": [
+        8015460.400436597,
+        1984620.1368994075
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1618.8223200758655,
+        "dy": 1603.443279891972,
+        "profit": 0.8091830168650631,
+        "fee_paid": 0.6475289280303462
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6410536387500427,
+      "terminal_marginal_net_rate": 0.99,
+      "fresh_marginal_net_rate": 0.9899999200228549,
+      "cumulative_fee_usd": 6.148930867938574,
+      "cumulative_fee_tokens": {
+        "USDC": 6.184160174638442,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 10,
+      "v_lp_usd": 9919925.933331639,
+      "v_hodl_usd": 9920000.0,
+      "lp_minus_hodl_usd": -74.0666683614254,
+      "lp_minus_hodl_fraction": -7.4663980203049795e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 11,
+      "usdc_market_price_usd": 0.989,
+      "balances": [
+        8017081.186260684,
+        1983016.3695550582
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1620.7858240873868,
+        "dy": 1603.767344349273,
+        "profit": 0.8101643268473708,
+        "fee_paid": 0.6483143296349547
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6411828720089702,
+      "terminal_marginal_net_rate": 0.989,
+      "fresh_marginal_net_rate": 0.9889999200229039,
+      "cumulative_fee_usd": 6.790113739947545,
+      "cumulative_fee_tokens": {
+        "USDC": 6.832474504273397,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 11,
+      "v_lp_usd": 9911909.662766876,
+      "v_hodl_usd": 9912000.0,
+      "lp_minus_hodl_usd": -90.33723312430084,
+      "lp_minus_hodl_fraction": -9.113925859998067e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 12,
+      "usdc_market_price_usd": 0.988,
+      "balances": [
+        8018703.939959318,
+        1981412.2777529873
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1622.7536986337175,
+        "dy": 1604.091802070858,
+        "profit": 0.811147820745191,
+        "fee_paid": 0.6491014794534871
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6413122617000452,
+      "terminal_marginal_net_rate": 0.988,
+      "fresh_marginal_net_rate": 0.987999920022953,
+      "cumulative_fee_usd": 7.43142600164759,
+      "cumulative_fee_tokens": {
+        "USDC": 7.481575983726884,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 12,
+      "v_lp_usd": 9903891.770432794,
+      "v_hodl_usd": 9904000.0,
+      "lp_minus_hodl_usd": -108.22956720553339,
+      "lp_minus_hodl_fraction": -1.0927864217036893e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 13,
+      "usdc_market_price_usd": 0.987,
+      "balances": [
+        8020328.665917196,
+        1979807.8610990557
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1624.7259578783344,
+        "dy": 1604.4166539315504,
+        "profit": 0.8121335056343923,
+        "fee_paid": 0.6498903831513337
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6414418081703664,
+      "terminal_marginal_net_rate": 0.987,
+      "fresh_marginal_net_rate": 0.9869999200230023,
+      "cumulative_fee_usd": 8.072867809817955,
+      "cumulative_fee_tokens": {
+        "USDC": 8.131466366878218,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 13,
+      "v_lp_usd": 9895872.254359327,
+      "v_hodl_usd": 9896000.0,
+      "lp_minus_hodl_usd": -127.74564067274332,
+      "lp_minus_hodl_fraction": -1.2908815751085622e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 14,
+      "usdc_market_price_usd": 0.986,
+      "balances": [
+        8021955.3685332425,
+        1978203.1191982452
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1626.7026160464288,
+        "dy": 1604.7419008104007,
+        "profit": 0.8131213886219939,
+        "fee_paid": 0.6506810464185716
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6415715117687116,
+      "terminal_marginal_net_rate": 0.986,
+      "fresh_marginal_net_rate": 0.9859999200230513,
+      "cumulative_fee_usd": 8.714439321586667,
+      "cumulative_fee_tokens": {
+        "USDC": 8.782147413296789,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 14,
+      "v_lp_usd": 9887851.112572022,
+      "v_hodl_usd": 9888000.0,
+      "lp_minus_hodl_usd": -148.8874279782176,
+      "lp_minus_hodl_fraction": -1.5057385515596441e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 15,
+      "usdc_market_price_usd": 0.985,
+      "balances": [
+        8023584.052220665,
+        1976598.0516546573
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1628.6836874223163,
+        "dy": 1605.0675435878256,
+        "profit": 0.8141114768441184,
+        "fee_paid": 0.6514734749689266
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6417013728443927,
+      "terminal_marginal_net_rate": 0.985,
+      "fresh_marginal_net_rate": 0.9849999200231008,
+      "cumulative_fee_usd": 9.35614069443106,
+      "cumulative_fee_tokens": {
+        "USDC": 9.433620888265715,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 15,
+      "v_lp_usd": 9879828.343092013,
+      "v_hodl_usd": 9880000.0,
+      "lp_minus_hodl_usd": -171.65690798684955,
+      "lp_minus_hodl_fraction": -1.7374180970328902e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 16,
+      "usdc_market_price_usd": 0.984,
+      "balances": [
+        8025214.7214070195,
+        1974992.6580715072
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1630.6691863542317,
+        "dy": 1605.393583150034,
+        "profit": 0.8151037774700853,
+        "fee_paid": 0.6522676745416927
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6418313917490256,
+      "terminal_marginal_net_rate": 0.984,
+      "fresh_marginal_net_rate": 0.9839999200231503,
+      "cumulative_fee_usd": 9.997972086180086,
+      "cumulative_fee_tokens": {
+        "USDC": 10.085888562807407,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 16,
+      "v_lp_usd": 9871803.943936015,
+      "v_hodl_usd": 9872000.0,
+      "lp_minus_hodl_usd": -196.05606398545206,
+      "lp_minus_hodl_fraction": -1.985981199204336e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 17,
+      "usdc_market_price_usd": 0.983,
+      "balances": [
+        8026847.380534268,
+        1973386.9380511243
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1632.659127248514,
+        "dy": 1605.7200203829855,
+        "profit": 0.816098297696044,
+        "fee_paid": 0.6530636508994057
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6419615688341157,
+      "terminal_marginal_net_rate": 0.983,
+      "fresh_marginal_net_rate": 0.9829999200231998,
+      "cumulative_fee_usd": 10.639933655014202,
+      "cumulative_fee_tokens": {
+        "USDC": 10.738952213706812,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 17,
+      "v_lp_usd": 9863777.91311631,
+      "v_hodl_usd": 9864000.0,
+      "lp_minus_hodl_usd": -222.0868836902082,
+      "lp_minus_hodl_fraction": -2.2514890885057604e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 18,
+      "usdc_market_price_usd": 0.982,
+      "balances": [
+        8028482.034058843,
+        1971780.8911949475
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1634.6535245743592,
+        "dy": 1606.046856176773,
+        "profit": 0.81709504475225,
+        "fee_paid": 0.6538614098297437
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6420919044528083,
+      "terminal_marginal_net_rate": 0.982,
+      "fresh_marginal_net_rate": 0.9819999200232494,
+      "cumulative_fee_usd": 11.28202555946701,
+      "cumulative_fee_tokens": {
+        "USDC": 11.392813623536556,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 18,
+      "v_lp_usd": 9855750.248640731,
+      "v_hodl_usd": 9856000.0,
+      "lp_minus_hodl_usd": -249.75135926902294,
+      "lp_minus_hodl_fraction": -2.5340032393366775e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 19,
+      "usdc_market_price_usd": 0.981,
+      "balances": [
+        8030118.686451706,
+        1970174.5171035226
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1636.652392863486,
+        "dy": 1606.374091424978,
+        "profit": 0.8180940258980627,
+        "fee_paid": 0.6546609571453944
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.642222398959632,
+      "terminal_marginal_net_rate": 0.981,
+      "fresh_marginal_net_rate": 0.9809999200232993,
+      "cumulative_fee_usd": 11.924247958426642,
+      "cumulative_fee_tokens": {
+        "USDC": 12.04747458068195,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 19,
+      "v_lp_usd": 9847720.948512645,
+      "v_hodl_usd": 9848000.0,
+      "lp_minus_hodl_usd": -279.0514873545617,
+      "lp_minus_hodl_fraction": -2.8335853711876693e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 20,
+      "usdc_market_price_usd": 0.98,
+      "balances": [
+        8031757.342198416,
+        1968567.8153764992
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1638.6557467092196,
+        "dy": 1606.70172702346,
+        "profit": 0.819095248424901,
+        "fee_paid": 0.6554622986836879
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6423530527100141,
+      "terminal_marginal_net_rate": 0.98,
+      "fresh_marginal_net_rate": 0.9799999200233492,
+      "cumulative_fee_usd": 12.566601011136656,
+      "cumulative_fee_tokens": {
+        "USDC": 12.702936879365637,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 20,
+      "v_lp_usd": 9839690.010730946,
+      "v_hodl_usd": 9840000.0,
+      "lp_minus_hodl_usd": -309.9892690535635,
+      "lp_minus_hodl_fraction": -3.150297449731336e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 21,
+      "usdc_market_price_usd": 0.979,
+      "balances": [
+        8033398.005799183,
+        1966960.7856126283
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1640.6636007673144,
+        "dy": 1607.0297638708548,
+        "profit": 0.82009871965397,
+        "fee_paid": 0.6562654403069258
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6424838660604804,
+      "terminal_marginal_net_rate": 0.979,
+      "fresh_marginal_net_rate": 0.9789999200233991,
+      "cumulative_fee_usd": 13.209084877197137,
+      "cumulative_fee_tokens": {
+        "USDC": 13.359202319672564,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 21,
+      "v_lp_usd": 9831657.433290029,
+      "v_hodl_usd": 9832000.0,
+      "lp_minus_hodl_usd": -342.5667099710554,
+      "lp_minus_hodl_fraction": -3.484201688070132e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 22,
+      "usdc_market_price_usd": 0.978,
+      "balances": [
+        8035040.681768939,
+        1965353.4274097597
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1642.6759697564112,
+        "dy": 1607.3582028687097,
+        "profit": 0.8211044469396711,
+        "fee_paid": 0.6570703879025646
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6426148393687081,
+      "terminal_marginal_net_rate": 0.978,
+      "fresh_marginal_net_rate": 0.9779999200234493,
+      "cumulative_fee_usd": 13.851699716565845,
+      "cumulative_fee_tokens": {
+        "USDC": 14.016272707575128,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 22,
+      "v_lp_usd": 9823623.214179782,
+      "v_hodl_usd": 9824000.0,
+      "lp_minus_hodl_usd": -376.7858202178031,
+      "lp_minus_hodl_fraction": -3.835360547819657e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 23,
+      "usdc_market_price_usd": 0.977,
+      "balances": [
+        8036685.374637398,
+        1963745.7403648372
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1644.6928684594964,
+        "dy": 1607.6870449225946,
+        "profit": 0.8221124376666467,
+        "fee_paid": 0.6578771473837985
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6427459729939712,
+      "terminal_marginal_net_rate": 0.977,
+      "fresh_marginal_net_rate": 0.9769999200234994,
+      "cumulative_fee_usd": 14.494445689559816,
+      "cumulative_fee_tokens": {
+        "USDC": 14.674149854958927,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 23,
+      "v_lp_usd": 9815587.351385575,
+      "v_hodl_usd": 9816000.0,
+      "lp_minus_hodl_usd": -412.64861442521214,
+      "lp_minus_hodl_fraction": -4.2038367402731475e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 24,
+      "usdc_market_price_usd": 0.976,
+      "balances": [
+        8038332.08894912,
+        1962137.7240738976
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1646.7143117216158,
+        "dy": 1608.0162909395492,
+        "profit": 0.8231226992522807,
+        "fee_paid": 0.6586857246886464
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6428772672961188,
+      "terminal_marginal_net_rate": 0.976,
+      "fresh_marginal_net_rate": 0.9759999200235495,
+      "cumulative_fee_usd": 15.137322956855934,
+      "cumulative_fee_tokens": {
+        "USDC": 15.332835579647574,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 24,
+      "v_lp_usd": 9807549.842888238,
+      "v_hodl_usd": 9808000.0,
+      "lp_minus_hodl_usd": -450.1571117620915,
+      "lp_minus_hodl_fraction": -4.5896932275906554e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 25,
+      "usdc_market_price_usd": 0.975,
+      "balances": [
+        8039980.829263572,
+        1960529.3781320676
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1648.7403144520497,
+        "dy": 1608.3459418298937,
+        "profit": 0.8241352391453347,
+        "fee_paid": 0.65949612578082
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6430087226362995,
+      "terminal_marginal_net_rate": 0.975,
+      "fresh_marginal_net_rate": 0.9749999200236,
+      "cumulative_fee_usd": 15.780331679492233,
+      "cumulative_fee_tokens": {
+        "USDC": 15.992331705428393,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 25,
+      "v_lp_usd": 9799510.686664049,
+      "v_hodl_usd": 9800000.0,
+      "lp_minus_hodl_usd": -489.3133359514177,
+      "lp_minus_hodl_fraction": -4.992993223994058e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 26,
+      "usdc_market_price_usd": 0.974,
+      "balances": [
+        8041631.600155198,
+        1958920.702133559
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1650.7708916260337,
+        "dy": 1608.6759985085837,
+        "profit": 0.8251500648268575,
+        "fee_paid": 0.6603083566504135
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6431403393775028,
+      "terminal_marginal_net_rate": 0.974,
+      "fresh_marginal_net_rate": 0.9739999200236503,
+      "cumulative_fee_usd": 16.423472018869738,
+      "cumulative_fee_tokens": {
+        "USDC": 16.652640062078806,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 26,
+      "v_lp_usd": 9791469.880684722,
+      "v_hodl_usd": 9792000.0,
+      "lp_minus_hodl_usd": -530.1193152777851,
+      "lp_minus_hodl_fraction": -5.413800196872805e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 27,
+      "usdc_market_price_usd": 0.973,
+      "balances": [
+        8043284.406213479,
+        1957311.6956716678
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1652.8060582807989,
+        "dy": 1609.0064618910271,
+        "profit": 0.8261671838099574,
+        "fee_paid": 0.6611224233123196
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.643272117882887,
+      "terminal_marginal_net_rate": 0.973,
+      "fresh_marginal_net_rate": 0.9729999200237011,
+      "cumulative_fee_usd": 17.066744136752625,
+      "cumulative_fee_tokens": {
+        "USDC": 17.313762485391127,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 27,
+      "v_lp_usd": 9783427.422917383,
+      "v_hodl_usd": 9784000.0,
+      "lp_minus_hodl_usd": -572.5770826172084,
+      "lp_minus_hodl_fraction": -5.8521778681235524e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 28,
+      "usdc_market_price_usd": 0.972,
+      "balances": [
+        8044939.252043,
+        1955702.3583387698
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1654.8458295210937,
+        "dy": 1609.3373328981438,
+        "profit": 0.8271866036407118,
+        "fee_paid": 0.6619383318084375
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6434040585178012,
+      "terminal_marginal_net_rate": 0.972,
+      "fresh_marginal_net_rate": 0.9719999200237517,
+      "cumulative_fee_usd": 17.710148195270428,
+      "cumulative_fee_tokens": {
+        "USDC": 17.975700817199563,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 28,
+      "v_lp_usd": 9775383.311324567,
+      "v_hodl_usd": 9776000.0,
+      "lp_minus_hodl_usd": -616.6886754333973,
+      "lp_minus_hodl_fraction": -6.308190215153409e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 29,
+      "usdc_market_price_usd": 0.971,
+      "balances": [
+        8046596.142263515,
+        1954092.6897263182
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1656.8902205146433,
+        "dy": 1609.6686124516157,
+        "profit": 0.8282083318970308,
+        "fee_paid": 0.6627560882058573
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6435361616478874,
+      "terminal_marginal_net_rate": 0.971,
+      "fresh_marginal_net_rate": 0.9709999200238025,
+      "cumulative_fee_usd": 18.353684356918315,
+      "cumulative_fee_tokens": {
+        "USDC": 18.63845690540542,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 29,
+      "v_lp_usd": 9767337.54386419,
+      "v_hodl_usd": 9768000.0,
+      "lp_minus_hodl_usd": -662.4561358094215,
+      "lp_minus_hodl_fraction": -6.781901472250426e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 30,
+      "usdc_market_price_usd": 0.97,
+      "balances": [
+        8048255.081510011,
+        1952482.6894248407
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1658.9392464962352,
+        "dy": 1610.0003014775386,
+        "profit": 0.8292323761904754,
+        "fee_paid": 0.6635756985984941
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6436684276405392,
+      "terminal_marginal_net_rate": 0.97,
+      "fresh_marginal_net_rate": 0.9699999200238536,
+      "cumulative_fee_usd": 18.997352784558853,
+      "cumulative_fee_tokens": {
+        "USDC": 19.302032604003912,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 30,
+      "v_lp_usd": 9759290.118489552,
+      "v_hodl_usd": 9760000.0,
+      "lp_minus_hodl_usd": -709.8815104477108,
+      "lp_minus_hodl_fraction": -7.27337613163638e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 31,
+      "usdc_market_price_usd": 0.969,
+      "balances": [
+        8049916.074432778,
+        1950872.3570239355
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1660.9929227669131,
+        "dy": 1610.3324009053035,
+        "profit": 0.8302587441646665,
+        "fee_paid": 0.6643971691067653
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6438008568644555,
+      "terminal_marginal_net_rate": 0.969,
+      "fresh_marginal_net_rate": 0.9689999200239043,
+      "cumulative_fee_usd": 19.64115364142331,
+      "cumulative_fee_tokens": {
+        "USDC": 19.96642977311068,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 31,
+      "v_lp_usd": 9751241.033149296,
+      "v_hodl_usd": 9752000.0,
+      "lp_minus_hodl_usd": -758.9668507035822,
+      "lp_minus_hodl_fraction": -7.782678944868562e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 32,
+      "usdc_market_price_usd": 0.968,
+      "balances": [
+        8051579.12569747,
+        1949261.6921122703
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1663.0512646919178,
+        "dy": 1610.6649116652734,
+        "profit": 0.8312874434968762,
+        "fee_paid": 0.6652205058767672
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6439334496887106,
+      "terminal_marginal_net_rate": 0.968,
+      "fresh_marginal_net_rate": 0.9679999200239556,
+      "cumulative_fee_usd": 20.28508709111202,
+      "cumulative_fee_tokens": {
+        "USDC": 20.631650278987447,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 32,
+      "v_lp_usd": 9743190.28578742,
+      "v_hodl_usd": 9744000.0,
+      "lp_minus_hodl_usd": -809.7142125796527,
+      "lp_minus_hodl_fraction": -8.30987492384701e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 33,
+      "usdc_market_price_usd": 0.967,
+      "balances": [
+        8053244.239985177,
+        1947650.694277576
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1665.1142877068653,
+        "dy": 1610.9978346944374,
+        "profit": 0.8323184818987102,
+        "fee_paid": 0.6660457150827461
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6440662064850154,
+      "terminal_marginal_net_rate": 0.967,
+      "fresh_marginal_net_rate": 0.9669999200240068,
+      "cumulative_fee_usd": 20.929153297597033,
+      "cumulative_fee_tokens": {
+        "USDC": 21.297695994070192,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 33,
+      "v_lp_usd": 9735137.874343242,
+      "v_hodl_usd": 9736000.0,
+      "lp_minus_hodl_usd": -862.1256567575037,
+      "lp_minus_hodl_fraction": -8.855029342209365e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 34,
+      "usdc_market_price_usd": 0.966,
+      "balances": [
+        8054911.421992488,
+        1946039.3631066466
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1667.1820073108324,
+        "dy": 1611.3311709293769,
+        "profit": 0.8333518671126967,
+        "fee_paid": 0.666872802924333
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6441991276249057,
+      "terminal_marginal_net_rate": 0.966,
+      "fresh_marginal_net_rate": 0.9659999200240582,
+      "cumulative_fee_usd": 21.573352425221938,
+      "cumulative_fee_tokens": {
+        "USDC": 21.964568796994527,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 34,
+      "v_lp_usd": 9727083.796751391,
+      "v_hodl_usd": 9728000.0,
+      "lp_minus_hodl_usd": -916.2032486088574,
+      "lp_minus_hodl_fraction": -9.418207736521971e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 35,
+      "usdc_market_price_usd": 0.965,
+      "balances": [
+        8056580.676431561,
+        1944427.6981853344
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1669.2544390727162,
+        "dy": 1611.6649213120888,
+        "profit": 0.834387606917744,
+        "fee_paid": 0.6677017756290865
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6443322134820685,
+      "terminal_marginal_net_rate": 0.965,
+      "fresh_marginal_net_rate": 0.9649999200241094,
+      "cumulative_fee_usd": 22.217684638704007,
+      "cumulative_fee_tokens": {
+        "USDC": 22.632270572623614,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 35,
+      "v_lp_usd": 9719028.050941791,
+      "v_hodl_usd": 9720000.0,
+      "lp_minus_hodl_usd": -971.9490582086146,
+      "lp_minus_hodl_fraction": -9.999475907496035e-05
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 36,
+      "usdc_market_price_usd": 0.964,
+      "balances": [
+        8058252.008030188,
+        1942815.6990985486
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1671.331598627403,
+        "dy": 1611.999086785941,
+        "profit": 0.8354257091245927,
+        "fee_paid": 0.6685326394509613
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6444654644307267,
+      "terminal_marginal_net_rate": 0.964,
+      "fresh_marginal_net_rate": 0.9639999200241611,
+      "cumulative_fee_usd": 22.862150103134734,
+      "cumulative_fee_tokens": {
+        "USDC": 23.300803212074577,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 36,
+      "v_lp_usd": 9710970.63483965,
+      "v_hodl_usd": 9712000.0,
+      "lp_minus_hodl_usd": -1029.3651603497565,
+      "lp_minus_hodl_fraction": -0.00010598899921228959
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 37,
+      "usdc_market_price_usd": 0.963,
+      "balances": [
+        8059925.421531868,
+        1941203.365430249
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1673.4135016802034,
+        "dy": 1612.333668299616,
+        "profit": 0.8364661815801355,
+        "fee_paid": 0.6693654006720814
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6445988808472144,
+      "terminal_marginal_net_rate": 0.963,
+      "fresh_marginal_net_rate": 0.9629999200242128,
+      "cumulative_fee_usd": 23.50674898398195,
+      "cumulative_fee_tokens": {
+        "USDC": 23.970168612746658,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 37,
+      "v_lp_usd": 9702911.546365438,
+      "v_hodl_usd": 9704000.0,
+      "lp_minus_hodl_usd": -1088.4536345619708,
+      "lp_minus_hodl_fraction": -0.0001121654611049022
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 38,
+      "usdc_market_price_usd": 0.962,
+      "balances": [
+        8061600.921695871,
+        1939590.696763446
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1675.500164002776,
+        "dy": 1612.6686668028337,
+        "profit": 0.8375090321633252,
+        "fee_paid": 0.6702000656011105
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6447324631082683,
+      "terminal_marginal_net_rate": 0.962,
+      "fresh_marginal_net_rate": 0.9619999200242643,
+      "cumulative_fee_usd": 24.15148144709022,
+      "cumulative_fee_tokens": {
+        "USDC": 24.64036867834777,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 38,
+      "v_lp_usd": 9694850.783434873,
+      "v_hodl_usd": 9696000.0,
+      "lp_minus_hodl_usd": -1149.2165651265532,
+      "lp_minus_hodl_fraction": -0.00011852481075975177
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 39,
+      "usdc_market_price_usd": 0.961,
+      "balances": [
+        8063278.513297307,
+        1937977.692680197
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1677.5916014362833,
+        "dy": 1613.0040832490563,
+        "profit": 0.8385542687881298,
+        "fee_paid": 0.6710366405745134
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6448662115921073,
+      "terminal_marginal_net_rate": 0.961,
+      "fresh_marginal_net_rate": 0.9609999200243162,
+      "cumulative_fee_usd": 24.796347658682325,
+      "cumulative_fee_tokens": {
+        "USDC": 25.311405318922283,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 39,
+      "v_lp_usd": 9686788.343958909,
+      "v_hodl_usd": 9688000.0,
+      "lp_minus_hodl_usd": -1211.656041091308,
+      "lp_minus_hodl_fraction": -0.00012506771687565113
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 40,
+      "usdc_market_price_usd": 0.96,
+      "balances": [
+        8064958.201127199,
+        1936364.3527616009
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1679.6878298925392,
+        "dy": 1613.3399185962423,
+        "profit": 0.8396018994048973,
+        "fee_paid": 0.6718751319570158
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6450001266787351,
+      "terminal_marginal_net_rate": 0.96,
+      "fresh_marginal_net_rate": 0.9599999200243683,
+      "cumulative_fee_usd": 25.44134778536106,
+      "cumulative_fee_tokens": {
+        "USDC": 25.9832804508793,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 40,
+      "v_lp_usd": 9678724.225843713,
+      "v_hodl_usd": 9680000.0,
+      "lp_minus_hodl_usd": -1275.7741562873125,
+      "lp_minus_hodl_fraction": -0.00013179485085612733
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 41,
+      "usdc_market_price_usd": 0.959,
+      "balances": [
+        8066639.989992551,
+        1934750.676587797
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1681.7888653512584,
+        "dy": 1613.6761738038535,
+        "profit": 0.8406519319967174,
+        "fee_paid": 0.6727155461405034
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6451342087487427,
+      "terminal_marginal_net_rate": 0.959,
+      "fresh_marginal_net_rate": 0.9589999200244205,
+      "cumulative_fee_usd": 26.086481994109803,
+      "cumulative_fee_tokens": {
+        "USDC": 26.6559959970198,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 41,
+      "v_lp_usd": 9670658.426990652,
+      "v_hodl_usd": 9672000.0,
+      "lp_minus_hodl_usd": -1341.5730093475431,
+      "lp_minus_hodl_fraction": -0.0001387068868225334
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 42,
+      "usdc_market_price_usd": 0.958,
+      "balances": [
+        8068323.884716414,
+        1933136.6637379616
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1683.8947238632193,
+        "dy": 1614.012849835546,
+        "profit": 0.8417043745819228,
+        "fee_paid": 0.6735578895452877
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6452684581843856,
+      "terminal_marginal_net_rate": 0.958,
+      "fresh_marginal_net_rate": 0.9579999200244725,
+      "cumulative_fee_usd": 26.73175045229419,
+      "cumulative_fee_tokens": {
+        "USDC": 27.329553886565087,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 42,
+      "v_lp_usd": 9662590.945296286,
+      "v_hodl_usd": 9664000.0,
+      "lp_minus_hodl_usd": -1409.054703714326,
+      "lp_minus_hodl_fraction": -0.0001458045016260685
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 43,
+      "usdc_market_price_usd": 0.957,
+      "balances": [
+        8070009.890137962,
+        1931522.3137903046
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1686.005421548441,
+        "dy": 1614.349947657072,
+        "profit": 0.8427592352140891,
+        "fee_paid": 0.6744021686193764
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6454028753687432,
+      "terminal_marginal_net_rate": 0.957,
+      "fresh_marginal_net_rate": 0.9569999200245248,
+      "cumulative_fee_usd": 27.37715332766293,
+      "cumulative_fee_tokens": {
+        "USDC": 28.003956055184464,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 43,
+      "v_lp_usd": 9654521.778652333,
+      "v_hodl_usd": 9656000.0,
+      "lp_minus_hodl_usd": -1478.2213476672769,
+      "lp_minus_hodl_fraction": -0.0001530883748619798
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 44,
+      "usdc_market_price_usd": 0.956,
+      "balances": [
+        8071698.011112561,
+        1929907.6263220657
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1688.1209745991957,
+        "dy": 1614.6874682388147,
+        "profit": 0.8438165219836264,
+        "fee_paid": 0.6752483898396783
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6455374606867325,
+      "terminal_marginal_net_rate": 0.956,
+      "fresh_marginal_net_rate": 0.9559999200245772,
+      "cumulative_fee_usd": 28.022690788349664,
+      "cumulative_fee_tokens": {
+        "USDC": 28.67920444502414,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 44,
+      "v_lp_usd": 9646450.924945675,
+      "v_hodl_usd": 9648000.0,
+      "lp_minus_hodl_usd": -1549.0750543251634,
+      "lp_minus_hodl_fraction": -0.0001605591888811322
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 45,
+      "usdc_market_price_usd": 0.955,
+      "balances": [
+        8073388.252511839,
+        1928292.6009095118
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1690.2413992783972,
+        "dy": 1615.025412553884,
+        "profit": 0.8448762430148236,
+        "fee_paid": 0.676096559711359
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6456722145243478,
+      "terminal_marginal_net_rate": 0.955,
+      "fresh_marginal_net_rate": 0.9549999200246299,
+      "cumulative_fee_usd": 28.66836300287401,
+      "cumulative_fee_tokens": {
+        "USDC": 29.355301004735498,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 45,
+      "v_lp_usd": 9638378.382058319,
+      "v_hodl_usd": 9640000.0,
+      "lp_minus_hodl_usd": -1621.6179416812956,
+      "lp_minus_hodl_fraction": -0.00016821762880511366
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 46,
+      "usdc_market_price_usd": 0.954,
+      "balances": [
+        8075080.6192237595,
+        1926677.2371279332
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1692.366711920501,
+        "dy": 1615.363781578626,
+        "profit": 0.8459384064681217,
+        "fee_paid": 0.6769466847682004
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6458071372688632,
+      "terminal_marginal_net_rate": 0.954,
+      "fresh_marginal_net_rate": 0.9539999200246823,
+      "cumulative_fee_usd": 29.314170140142874,
+      "cumulative_fee_tokens": {
+        "USDC": 30.0322476895037,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 46,
+      "v_lp_usd": 9630304.1478674,
+      "v_hodl_usd": 9632000.0,
+      "lp_minus_hodl_usd": -1695.8521325998008,
+      "lp_minus_hodl_fraction": -0.00017606438253735474
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 47,
+      "usdc_market_price_usd": 0.953,
+      "balances": [
+        8076775.116152691,
+        1925061.5345516417
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1694.496928930773,
+        "dy": 1615.7025762915664,
+        "profit": 0.8470030205396597,
+        "fee_paid": 0.6777987715723093
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6459422293084107,
+      "terminal_marginal_net_rate": 0.953,
+      "fresh_marginal_net_rate": 0.952999920024735,
+      "cumulative_fee_usd": 29.960112369451284,
+      "cumulative_fee_tokens": {
+        "USDC": 30.710046461076008,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 47,
+      "v_lp_usd": 9622228.220245155,
+      "v_hodl_usd": 9624000.0,
+      "lp_minus_hodl_usd": -1771.7797548454255,
+      "lp_minus_hodl_fraction": -0.00018410014077778735
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 48,
+      "usdc_market_price_usd": 0.952,
+      "balances": [
+        8078471.74821948,
+        1923445.4927539648
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1696.6320667891775,
+        "dy": 1616.04179767676,
+        "profit": 0.8480700934630931,
+        "fee_paid": 0.6786528267156711
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6460774910333188,
+      "terminal_marginal_net_rate": 0.952,
+      "fresh_marginal_net_rate": 0.951999920024788,
+      "cumulative_fee_usd": 30.6061898604846,
+      "cumulative_fee_tokens": {
+        "USDC": 31.388699287791678,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 48,
+      "v_lp_usd": 9614150.597058909,
+      "v_hodl_usd": 9616000.0,
+      "lp_minus_hodl_usd": -1849.4029410909861,
+      "lp_minus_hodl_fraction": -0.0001923255970352523
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 49,
+      "usdc_market_price_usd": 0.951,
+      "balances": [
+        8080170.520361527,
+        1921829.111307245
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1698.7721420466273,
+        "dy": 1616.381446719849,
+        "profit": 0.849139633506411,
+        "fee_paid": 0.6795088568186509
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.646212922834537,
+      "terminal_marginal_net_rate": 0.951,
+      "fresh_marginal_net_rate": 0.9509999200248408,
+      "cumulative_fee_usd": 31.252402783319138,
+      "cumulative_fee_tokens": {
+        "USDC": 32.06820814461033,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 49,
+      "v_lp_usd": 9606071.276171057,
+      "v_hodl_usd": 9608000.0,
+      "lp_minus_hodl_usd": -1928.7238289434463,
+      "lp_minus_hodl_fraction": -0.0002007414476419074
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8081871.437532854,
+        1920212.3897828348
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1700.9171713275114,
+        "dy": 1616.7215244101117,
+        "profit": 0.8502116489760283,
+        "fee_paid": 0.6803668685310046
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6463485251044543,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.949999920024894,
+      "cumulative_fee_usd": 31.89875130842359,
+      "cumulative_fee_tokens": {
+        "USDC": 32.748575013141334,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9597990.255439047,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.7445609532297,
+      "lp_minus_hodl_fraction": -0.00020934839176596143
+    }
+  ],
+  "endpoints": [
+    {
+      "pool": "uniswap_v2",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5001025.440690858,
+        4999074.911621495
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 124702.76728119938,
+        "dy": 127891.8056630084,
+        "profit": 3189.0383818090195,
+        "fee_paid": 49.88110691247976
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 49.88110691247976,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 0.9999900219324984,
+      "cumulative_fee_usd": 98.8696605269492,
+      "cumulative_fee_tokens": {
+        "USDC": 51.566898541546784,
+        "USDT": 49.88110691247976
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10000100.352312353,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 100.3523123525083,
+      "lp_minus_hodl_fraction": 1.0035231235250831e-05
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        5128917.2463538665,
+        4874372.144340295
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 128917.24635386695,
+        "dy": 125627.85565970476,
+        "profit": 3156.47162353115,
+        "fee_paid": 51.566898541546784
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 48.988553614469446,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.9499904485583875,
+      "cumulative_fee_usd": 48.988553614469446,
+      "cumulative_fee_tokens": {
+        "USDC": 51.566898541546784,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9746843.528376468,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3156.471623532474,
+      "lp_minus_hodl_fraction": -0.000323740679336664
+    },
+    {
+      "pool": "uniswap_v2",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        5128892.320196191,
+        4874396.437586924
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 2697.8276080330297,
+        "dy": 2564.2845171624285,
+        "profit": 1.3482895310503409,
+        "fee_paid": 1.079131043213212
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1.0251744910525513,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499998001177588,
+      "cumulative_fee_usd": 50.21577826812468,
+      "cumulative_fee_tokens": {
+        "USDC": 51.55692807847476,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9746844.141773306,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3155.8582266941667,
+      "lp_minus_hodl_fraction": -0.00032367776684042734
+    },
+    {
+      "pool": "curve",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        5103063.159871487,
+        4899781.08584605
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 3387620.3854948124,
+        "dy": 3433100.086554716,
+        "profit": 45479.701059903484,
+        "fee_paid": 1373.7895504420633
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 1373.7895504420633,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 1.0000026711553827,
+      "cumulative_fee_usd": 2769.4835479005515,
+      "cumulative_fee_tokens": {
+        "USDC": 1373.7895504420633,
+        "USDT": 1395.6939974584882
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10002844.245717537,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 2844.245717536658,
+      "lp_minus_hodl_fraction": 0.0002844245717536658
+    },
+    {
+      "pool": "curve",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8536163.246426202,
+        1512160.7003512378
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 3536163.2464262014,
+        "dy": 3487839.299648762,
+        "profit": 128484.21554387081,
+        "fee_paid": 1395.6939974584882
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 1395.6939974584882,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9500756015535935,
+      "cumulative_fee_usd": 1395.6939974584882,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1395.6939974584882
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9621515.78445613,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128484.21554386988,
+      "lp_minus_hodl_fraction": -0.013177868260909732
+    },
+    {
+      "pool": "curve",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8537360.58080583,
+        1510983.225640574
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 16590.27271389681,
+        "dy": 15769.095139401275,
+        "profit": 8.336061199304822,
+        "fee_paid": 6.310162120608754
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 6.310162120608754,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.950000342170886,
+      "cumulative_fee_usd": 1396.165175814096,
+      "cumulative_fee_tokens": {
+        "USDC": 0.0,
+        "USDT": 1396.165175814096
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9621475.777406113,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128524.22259388678,
+      "lp_minus_hodl_fraction": -0.013181971548090952
+    },
+    {
+      "pool": "balancer",
+      "path": "round_trip",
+      "step": 2,
+      "usdc_market_price_usd": 1.0,
+      "balances": [
+        8000666.091244564,
+        1999398.1329498803
+      ],
+      "arbitrage": {
+        "i": 1,
+        "j": 0,
+        "dx": 79191.86965897512,
+        "dy": 81211.6315733584,
+        "profit": 2019.7619143832853,
+        "fee_paid": 31.676747863590048
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 31.676747863590048,
+      "terminal_marginal_net_rate": 1.0,
+      "fresh_marginal_net_rate": 0.9999841568583357,
+      "cumulative_fee_usd": 62.79028253440064,
+      "cumulative_fee_tokens": {
+        "USDC": 32.751089127169045,
+        "USDT": 31.676747863590048
+      },
+      "cumulative_trade_count": 2,
+      "v_lp_usd": 10000064.224194445,
+      "v_hodl_usd": 10000000.0,
+      "lp_minus_hodl_usd": 64.22419444471598,
+      "lp_minus_hodl_fraction": 6.422419444471598e-06
+    },
+    {
+      "pool": "balancer",
+      "path": "single_jump",
+      "step": 1,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8081877.722817923,
+        1920206.2632909052
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 81877.72281792261,
+        "dy": 79793.73670909475,
+        "profit": 2009.9000320682826,
+        "fee_paid": 32.751089127169045
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 31.11353467081059,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499961502096742,
+      "cumulative_fee_usd": 31.11353467081059,
+      "cumulative_fee_tokens": {
+        "USDC": 32.751089127169045,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 1,
+      "v_lp_usd": 9597990.09996793,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.900032069534,
+      "lp_minus_hodl_fraction": -0.0002093645866739098
+    },
+    {
+      "pool": "balancer",
+      "path": "gradual",
+      "step": 50,
+      "usdc_market_price_usd": 0.95,
+      "balances": [
+        8081871.437532854,
+        1920212.3897828348
+      ],
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 1700.9171713275114,
+        "dy": 1616.7215244101117,
+        "profit": 0.8502116489760283,
+        "fee_paid": 0.6803668685310046
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 0.6463485251044543,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.949999920024894,
+      "cumulative_fee_usd": 31.89875130842359,
+      "cumulative_fee_tokens": {
+        "USDC": 32.748575013141334,
+        "USDT": 0.0
+      },
+      "cumulative_trade_count": 50,
+      "v_lp_usd": 9597990.255439047,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.7445609532297,
+      "lp_minus_hodl_fraction": -0.00020934839176596143
+    }
+  ],
+  "gradual_minus_jump": [
+    {
+      "pool": "uniswap_v2",
+      "fee_difference_usd": 1.2272246536552345,
+      "lp_minus_hodl_difference_usd": 0.6133968383073807
+    },
+    {
+      "pool": "curve",
+      "fee_difference_usd": 0.4711783556078899,
+      "lp_minus_hodl_difference_usd": -40.00705001689494
+    },
+    {
+      "pool": "balancer",
+      "fee_difference_usd": 0.7852166376130008,
+      "lp_minus_hodl_difference_usd": 0.15547111630439758
+    }
+  ]
+}

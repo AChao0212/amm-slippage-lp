@@ -1,0 +1,469 @@
+{
+  "chain_id": 1,
+  "block": 26564824,
+  "block_hash": "0x3cc1bb1a9fd7dbc7190896f0fb7801a14ffdef1bfd75eb8de5ee438135c5c1c3",
+  "timestamp_utc": "2026-12-05T15:18:47Z",
+  "rpc": "https://rpc.mevblocker.io",
+  "sources": {
+    "uniswap_deployments": "https://docs.uniswap.org/docs/protocols/v2/deployments",
+    "uniswap_math": "https://github.com/Uniswap/v2-periphery/blob/master/contracts/libraries/UniswapV2Library.sol",
+    "curve_3pool": "https://etherscan.io/address/0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+    "curve_math": "https://github.com/curvefi/curve-contract/blob/master/contracts/pools/3pool/StableSwap3Pool.vy",
+    "balancer_deployment": "https://raw.githubusercontent.com/balancer/balancer-deployments/master/v2/tasks/20210418-vault/output/mainnet.json",
+    "balancer_pool_source": "https://etherscan.io/address/0x5c6ee304399dbdb9c8ef030ab642b10820db8f56#code"
+  },
+  "pools": {
+    "uniswap_v2": {
+      "factory": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "router": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+      "pair": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "tokens": [
+        {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        {
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "decimals": 6
+        }
+      ],
+      "balances_raw": [
+        1210760697609,
+        1212560699081
+      ],
+      "reserves_timestamp_unix": 1796483375,
+      "fee": 0.003,
+      "quotes": [
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99839999,
+          "amount_in": "100.000000",
+          "onchain_out": "99.839999",
+          "engine_out": 99.83999967055918,
+          "engine_minus_onchain": 6.705591803447532e-07,
+          "relative_error": 6.7163380114292e-09
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 997660686,
+          "amount_in": "1000.000000",
+          "onchain_out": "997.660686",
+          "engine_out": 997.6606869254173,
+          "engine_minus_onchain": 9.254172806904535e-07,
+          "relative_error": 9.275871984099146e-10
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 92251756896,
+          "amount_in": "100000.000000",
+          "onchain_out": "92251.756896",
+          "engine_out": 92251.75689660106,
+          "engine_minus_onchain": 6.010585427284241e-07,
+          "relative_error": 6.5154156728530096e-12
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000000,
+          "onchain_out_raw": 547578828762,
+          "amount_in": "1000000.000000",
+          "onchain_out": "547578.828762",
+          "engine_out": 547578.8287621108,
+          "engine_minus_onchain": 1.1078837513923645e-07,
+          "relative_error": 2.0232406608873767e-13
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99543814,
+          "amount_in": "100.000000",
+          "onchain_out": "99.543814",
+          "engine_out": 99.54381428064944,
+          "engine_minus_onchain": 2.8064944259404e-07,
+          "relative_error": 2.8193559329969014e-09
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 994702119,
+          "amount_in": "1000.000000",
+          "onchain_out": "994.702119",
+          "engine_out": 994.7021195863239,
+          "engine_minus_onchain": 5.863238745005219e-07,
+          "relative_error": 5.89446692935538e-10
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 91988460552,
+          "amount_in": "100000.000000",
+          "onchain_out": "91988.460552",
+          "engine_out": 91988.46055220178,
+          "engine_minus_onchain": 2.0178095623850822e-07,
+          "relative_error": 2.193546397316257e-12
+        }
+      ],
+      "balances": [
+        "1210760.697609",
+        "1212560.699081"
+      ],
+      "max_relative_error": 6.7163380114292e-09
+    },
+    "curve_3pool": {
+      "address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+      "tokens": [
+        {
+          "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+          "symbol": "DAI",
+          "decimals": 18
+        },
+        {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        {
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "decimals": 6
+        }
+      ],
+      "balances_raw": [
+        23909297042052693895359141,
+        24209537229428,
+        112672111632348
+      ],
+      "A": 4000,
+      "fee_raw": 1500000,
+      "admin_fee_raw": 10000000000,
+      "fee": 0.00015,
+      "admin_fee": 1.0,
+      "quotes": [
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 100087495,
+          "amount_in": "100.000000",
+          "onchain_out": "100.087495",
+          "engine_out": 100.08749495950786,
+          "engine_minus_onchain": -4.049213532198337e-08,
+          "relative_error": 4.045673769933334e-10
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 1000874910,
+          "amount_in": "1000.000000",
+          "onchain_out": "1000.874910",
+          "engine_out": 1000.874909259308,
+          "engine_minus_onchain": -7.406920305220411e-07,
+          "relative_error": 7.400445581376808e-10
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 100087049034,
+          "amount_in": "100000.000000",
+          "onchain_out": "100087.049034",
+          "engine_out": 100087.04903367243,
+          "engine_minus_onchain": -3.275675848126411e-07,
+          "relative_error": 3.27282688393945e-12
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 1000000000000,
+          "onchain_out_raw": 1000831890678,
+          "amount_in": "1000000.000000",
+          "onchain_out": "1000831.890678",
+          "engine_out": 1000831.890677371,
+          "engine_minus_onchain": -6.290540769696236e-07,
+          "relative_error": 6.285312077170916e-13
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99882609,
+          "amount_in": "100.000000",
+          "onchain_out": "99.882609",
+          "engine_out": 99.88260910672672,
+          "engine_minus_onchain": 1.0672671855081717e-07,
+          "relative_error": 1.0685215336217056e-09
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 998826051,
+          "amount_in": "1000.000000",
+          "onchain_out": "998.826051",
+          "engine_out": 998.826050851684,
+          "engine_minus_onchain": -1.4831595542636932e-07,
+          "relative_error": 1.48490275436728e-10
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 99882160909,
+          "amount_in": "100000.000000",
+          "onchain_out": "99882.160909",
+          "engine_out": 99882.16090882283,
+          "engine_minus_onchain": -1.771712126210332e-07,
+          "relative_error": 1.773802358786062e-12
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 100000000000000000000,
+          "onchain_out_raw": 100089134,
+          "amount_in": "100.000000000000000000",
+          "onchain_out": "100.089134",
+          "engine_out": 100.08913426561851,
+          "engine_minus_onchain": 2.65618511676621e-07,
+          "relative_error": 2.653819661149441e-09
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 1000000000000000000000,
+          "onchain_out_raw": 1000891301,
+          "amount_in": "1000.000000000000000000",
+          "onchain_out": "1000.891301",
+          "engine_out": 1000.8913012251668,
+          "engine_minus_onchain": 2.251667851160164e-07,
+          "relative_error": 2.249662724524133e-10
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 100000000000000000000000,
+          "onchain_out_raw": 100088676256,
+          "amount_in": "100000.000000000000000000",
+          "onchain_out": "100088.676256",
+          "engine_out": 100088.67625544885,
+          "engine_minus_onchain": -5.511476835235953e-07,
+          "relative_error": 5.506593794026282e-12
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99983361841788457693,
+          "amount_in": "100.000000",
+          "onchain_out": "99.983361841788457693",
+          "engine_out": 99.98336184178847,
+          "engine_minus_onchain": 7.392301140788943e-15,
+          "relative_error": 7.393531288222097e-17
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 999833569321931769191,
+          "amount_in": "1000.000000",
+          "onchain_out": "999.833569321931769191",
+          "engine_out": 999.8335693219318,
+          "engine_minus_onchain": 3.5361150424569844e-14,
+          "relative_error": 3.5367036584449857e-17
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 99982816814436317772452,
+          "amount_in": "100000.000000",
+          "onchain_out": "99982.816814436317772452",
+          "engine_out": 99982.81681443633,
+          "engine_minus_onchain": 1.2105483349941253e-11,
+          "relative_error": 1.2107563815098844e-16
+        }
+      ],
+      "balances": [
+        "23909297.042052693895359141",
+        "24209537.229428",
+        "112672111.632348"
+      ],
+      "max_relative_error": 2.653819661149441e-09
+    },
+    "balancer_v2": {
+      "address": "0x5c6ee304399dbdb9c8ef030ab642b10820db8f56",
+      "vault": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "pool_id": "0x5c6ee304399dbdb9c8ef030ab642b10820db8f56000200000000000000000014",
+      "vault_specialization": 2,
+      "vault_last_change_block": 26564795,
+      "paused": false,
+      "tokens": [
+        {
+          "address": "0xba100000625a3754423978a60c9317c58a424e3d",
+          "symbol": "BAL",
+          "decimals": 18
+        },
+        {
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "decimals": 18
+        }
+      ],
+      "balances_raw": [
+        27196465142148361740428789,
+        559450599830606408945
+      ],
+      "weights_raw": [
+        800000000000000000,
+        200000000000000000
+      ],
+      "weights": [
+        0.8,
+        0.2
+      ],
+      "fee_raw": 10000000000000000,
+      "fee": 0.01,
+      "quotes": [
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000000000000,
+          "onchain_out_raw": 81459998934805,
+          "amount_in": "1.000000000000000000",
+          "onchain_out": "0.000081459998934805",
+          "engine_out": 8.146000453133452e-05,
+          "engine_minus_onchain": 5.59652951851221e-12,
+          "relative_error": 6.87027939073666e-08
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000000000000000,
+          "onchain_out_raw": 8145927057143964,
+          "amount_in": "100.000000000000000000",
+          "onchain_out": "0.008145927057143964",
+          "engine_out": 0.008145927062740413,
+          "engine_minus_onchain": 5.596448546992808e-12,
+          "relative_error": 6.870241419710151e-10
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 10000000000000000000000,
+          "onchain_out_raw": 813859336253313318,
+          "amount_in": "10000.000000000000000000",
+          "onchain_out": "0.813859336253313318",
+          "engine_out": 0.8138593362589028,
+          "engine_minus_onchain": 5.589514383910209e-12,
+          "relative_error": 6.8679121009314994e-12
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 10000000000000000,
+          "onchain_out_raw": 120315371268351877846,
+          "amount_in": "0.010000000000000000",
+          "onchain_out": "120.315371268351877846",
+          "engine_out": 120.3153715403704,
+          "engine_minus_onchain": 2.72018529087107e-07,
+          "relative_error": 2.2608792726940586e-09
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000000000000,
+          "onchain_out_raw": 12018380880922965583609,
+          "amount_in": "1.000000000000000000",
+          "onchain_out": "12018.380880922965583609",
+          "engine_out": 12018.380881194844,
+          "engine_minus_onchain": 2.718782397140263e-07,
+          "relative_error": 2.2621869152573162e-11
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 50000000000000000000,
+          "onchain_out_raw": 570376063211422515922272,
+          "amount_in": "50.000000000000000000",
+          "onchain_out": "570376.063211422515922272",
+          "engine_out": 570376.0632116889,
+          "engine_minus_onchain": 2.663723369600442e-07,
+          "relative_error": 4.670117737064071e-13
+        }
+      ],
+      "limit_probes": [
+        {
+          "label": "30% gross",
+          "amount_in_raw": 8158939542644508522128636,
+          "net_amount_in_raw": 8077350147218063436907349,
+          "gross_input_fraction": 0.3,
+          "net_input_fraction": 0.297,
+          "onchain_out_raw": 361752798456196792962
+        },
+        {
+          "label": "30% gross + 1 wei",
+          "amount_in_raw": 8158939542644508522128637,
+          "net_amount_in_raw": 8077350147218063436907350,
+          "gross_input_fraction": 0.3,
+          "net_input_fraction": 0.297,
+          "onchain_out_raw": 361752798456196792962
+        },
+        {
+          "label": "last allowed gross",
+          "amount_in_raw": 8241353073378291436493572,
+          "net_amount_in_raw": 8158939542644508522128636,
+          "gross_input_fraction": 0.30303030303030304,
+          "net_input_fraction": 0.3,
+          "onchain_out_raw": 363571393979756646126
+        },
+        {
+          "label": "first disallowed gross",
+          "amount_in_raw": 8241353073378291436493573,
+          "net_amount_in_raw": 8158939542644508522128637,
+          "gross_input_fraction": 0.30303030303030304,
+          "net_input_fraction": 0.3,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: BAL#304",
+            "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000742414c2333303400000000000000000000000000000000000000000000000000"
+          }
+        },
+        {
+          "label": "31% gross",
+          "amount_in_raw": 8430904194065992139532924,
+          "net_amount_in_raw": 8346595152125332218137594,
+          "gross_input_fraction": 0.31,
+          "net_input_fraction": 0.3069,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: BAL#304",
+            "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000742414c2333303400000000000000000000000000000000000000000000000000"
+          }
+        }
+      ],
+      "balances": [
+        "27196465.142148361740428789",
+        "559.450599830606408945"
+      ],
+      "max_relative_error": 6.87027939073666e-08,
+      "engine_limit_probe": {
+        "gross_limit": 8241353.073378291,
+        "below": 8241352.99096476,
+        "above": 8241353.155791821,
+        "accepts_below": true,
+        "rejects_above": true
+      }
+    }
+  }
+}

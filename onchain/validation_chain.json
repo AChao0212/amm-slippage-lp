@@ -1,0 +1,316 @@
+{
+  "chain_id": 1,
+  "block": 26564824,
+  "block_hash": "0x3cc1bb1a9fd7dbc7190896f0fb7801a14ffdef1bfd75eb8de5ee438135c5c1c3",
+  "timestamp_utc": "2026-12-05T15:18:47Z",
+  "rpc": "https://rpc.mevblocker.io",
+  "sources": {
+    "uniswap_deployments": "https://docs.uniswap.org/docs/protocols/v2/deployments",
+    "uniswap_math": "https://github.com/Uniswap/v2-periphery/blob/master/contracts/libraries/UniswapV2Library.sol",
+    "curve_3pool": "https://etherscan.io/address/0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+    "curve_math": "https://github.com/curvefi/curve-contract/blob/master/contracts/pools/3pool/StableSwap3Pool.vy",
+    "balancer_deployment": "https://raw.githubusercontent.com/balancer/balancer-deployments/master/v2/tasks/20210418-vault/output/mainnet.json",
+    "balancer_pool_source": "https://etherscan.io/address/0x5c6ee304399dbdb9c8ef030ab642b10820db8f56#code"
+  },
+  "pools": {
+    "uniswap_v2": {
+      "factory": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "router": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+      "pair": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "tokens": [
+        {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        {
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "decimals": 6
+        }
+      ],
+      "balances_raw": [
+        1210760697609,
+        1212560699081
+      ],
+      "reserves_timestamp_unix": 1796483375,
+      "fee": 0.003,
+      "quotes": [
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99839999
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 997660686
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 92251756896
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000000,
+          "onchain_out_raw": 547578828762
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99543814
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 994702119
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 91988460552
+        }
+      ]
+    },
+    "curve_3pool": {
+      "address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+      "tokens": [
+        {
+          "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+          "symbol": "DAI",
+          "decimals": 18
+        },
+        {
+          "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "decimals": 6
+        },
+        {
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "decimals": 6
+        }
+      ],
+      "balances_raw": [
+        23909297042052693895359141,
+        24209537229428,
+        112672111632348
+      ],
+      "A": 4000,
+      "fee_raw": 1500000,
+      "admin_fee_raw": 10000000000,
+      "fee": 0.00015,
+      "admin_fee": 1.0,
+      "quotes": [
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 100087495
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 1000874910
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 100087049034
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "amount_in_raw": 1000000000000,
+          "onchain_out_raw": 1000831890678
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99882609
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 998826051
+        },
+        {
+          "i": 2,
+          "j": 1,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 99882160909
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 100000000000000000000,
+          "onchain_out_raw": 100089134
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 1000000000000000000000,
+          "onchain_out_raw": 1000891301
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "amount_in_raw": 100000000000000000000000,
+          "onchain_out_raw": 100088676256
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000,
+          "onchain_out_raw": 99983361841788457693
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000,
+          "onchain_out_raw": 999833569321931769191
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 100000000000,
+          "onchain_out_raw": 99982816814436317772452
+        }
+      ]
+    },
+    "balancer_v2": {
+      "address": "0x5c6ee304399dbdb9c8ef030ab642b10820db8f56",
+      "vault": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "pool_id": "0x5c6ee304399dbdb9c8ef030ab642b10820db8f56000200000000000000000014",
+      "vault_specialization": 2,
+      "vault_last_change_block": 26564795,
+      "paused": false,
+      "tokens": [
+        {
+          "address": "0xba100000625a3754423978a60c9317c58a424e3d",
+          "symbol": "BAL",
+          "decimals": 18
+        },
+        {
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "decimals": 18
+        }
+      ],
+      "balances_raw": [
+        27196465142148361740428789,
+        559450599830606408945
+      ],
+      "weights_raw": [
+        800000000000000000,
+        200000000000000000
+      ],
+      "weights": [
+        0.8,
+        0.2
+      ],
+      "fee_raw": 10000000000000000,
+      "fee": 0.01,
+      "quotes": [
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 1000000000000000000,
+          "onchain_out_raw": 81459998934805
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 100000000000000000000,
+          "onchain_out_raw": 8145927057143964
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "amount_in_raw": 10000000000000000000000,
+          "onchain_out_raw": 813859336253313318
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 10000000000000000,
+          "onchain_out_raw": 120315371268351877846
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 1000000000000000000,
+          "onchain_out_raw": 12018380880922965583609
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "amount_in_raw": 50000000000000000000,
+          "onchain_out_raw": 570376063211422515922272
+        }
+      ],
+      "limit_probes": [
+        {
+          "label": "30% gross",
+          "amount_in_raw": 8158939542644508522128636,
+          "net_amount_in_raw": 8077350147218063436907349,
+          "gross_input_fraction": 0.3,
+          "net_input_fraction": 0.297,
+          "onchain_out_raw": 361752798456196792962
+        },
+        {
+          "label": "30% gross + 1 wei",
+          "amount_in_raw": 8158939542644508522128637,
+          "net_amount_in_raw": 8077350147218063436907350,
+          "gross_input_fraction": 0.3,
+          "net_input_fraction": 0.297,
+          "onchain_out_raw": 361752798456196792962
+        },
+        {
+          "label": "last allowed gross",
+          "amount_in_raw": 8241353073378291436493572,
+          "net_amount_in_raw": 8158939542644508522128636,
+          "gross_input_fraction": 0.30303030303030304,
+          "net_input_fraction": 0.3,
+          "onchain_out_raw": 363571393979756646126
+        },
+        {
+          "label": "first disallowed gross",
+          "amount_in_raw": 8241353073378291436493573,
+          "net_amount_in_raw": 8158939542644508522128637,
+          "gross_input_fraction": 0.30303030303030304,
+          "net_input_fraction": 0.3,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: BAL#304",
+            "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000742414c2333303400000000000000000000000000000000000000000000000000"
+          }
+        },
+        {
+          "label": "31% gross",
+          "amount_in_raw": 8430904194065992139532924,
+          "net_amount_in_raw": 8346595152125332218137594,
+          "gross_input_fraction": 0.31,
+          "net_input_fraction": 0.3069,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: BAL#304",
+            "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000742414c2333303400000000000000000000000000000000000000000000000000"
+          }
+        }
+      ]
+    }
+  }
+}

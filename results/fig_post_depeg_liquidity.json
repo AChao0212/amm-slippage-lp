@@ -1,0 +1,245 @@
+{
+  "fee": 0.0004,
+  "rows": [
+    {
+      "pool": "uniswap_v2",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 98000.76863347949,
+      "reference_price": 1.0,
+      "avg_price": 0.9800076863347948,
+      "slippage": 0.019992313665205153,
+      "fee_free_avg_price": 0.9803921568627451,
+      "price_impact": 0.019607843137254943,
+      "spot_before": 1.0,
+      "spot_after": 0.9611763198757883,
+      "slippage_vs_pool_spot": 0.019992313665205153
+    },
+    {
+      "pool": "uniswap_v2",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 93182.95622411359,
+      "reference_price": 0.95,
+      "avg_price": 0.9318295622411359,
+      "slippage": 0.019126776588277994,
+      "fee_free_avg_price": 0.9321953120866856,
+      "price_impact": 0.019124418170842206,
+      "spot_before": 0.9503705967971063,
+      "spot_after": 0.9143746138744333,
+      "slippage_vs_pool_spot": 0.01950926787766427
+    },
+    {
+      "pool": "curve",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 99940.20209941691,
+      "reference_price": 1.0,
+      "avg_price": 0.9994020209941692,
+      "slippage": 0.0005979790058308065,
+      "fee_free_avg_price": 0.9998019417708774,
+      "price_impact": 0.00019805822912255522,
+      "spot_before": 1.0,
+      "spot_after": 0.9996038483954822,
+      "slippage_vs_pool_spot": 0.0005979790058308065
+    },
+    {
+      "pool": "curve",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 94684.66104043984,
+      "reference_price": 0.95,
+      "avg_price": 0.9468466104043983,
+      "slippage": 0.003319357469054318,
+      "fee_free_avg_price": 0.9472255006046403,
+      "price_impact": 0.0033986675838374447,
+      "spot_before": 0.9504557838671404,
+      "spot_after": 0.9438090680272744,
+      "slippage_vs_pool_spot": 0.00379730811680401
+    },
+    {
+      "pool": "balancer",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 96913.85801912424,
+      "reference_price": 1.0,
+      "avg_price": 0.9691385801912423,
+      "slippage": 0.030861419808757673,
+      "fee_free_avg_price": 0.9695144956569398,
+      "price_impact": 0.030485504343060188,
+      "spot_before": 1.0,
+      "spot_after": 0.9397956256695683,
+      "slippage_vs_pool_spot": 0.030861419808757673
+    },
+    {
+      "pool": "balancer",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 0,
+      "j": 1,
+      "dx": 100000,
+      "dy": 92133.25072710773,
+      "reference_price": 0.95,
+      "avg_price": 0.9213325072710773,
+      "slippage": 0.03017630813570804,
+      "fee_free_avg_price": 0.921689991881582,
+      "price_impact": 0.03018415845002742,
+      "spot_before": 0.9503763007299662,
+      "spot_after": 0.8937180801251037,
+      "slippage_vs_pool_spot": 0.030560309044513123
+    },
+    {
+      "pool": "uniswap_v2",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 98000.76863347949,
+      "reference_price": 1.0,
+      "avg_price": 0.9800076863347948,
+      "slippage": 0.019992313665205153,
+      "fee_free_avg_price": 0.9803921568627451,
+      "price_impact": 0.019607843137254943,
+      "spot_before": 1.0,
+      "spot_after": 0.9611763198757883,
+      "slippage_vs_pool_spot": 0.019992313665205153
+    },
+    {
+      "pool": "uniswap_v2",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 103066.41234821,
+      "reference_price": 1.0526315789473684,
+      "avg_price": 1.0306641234821,
+      "slippage": 0.020869082692005048,
+      "fee_free_avg_price": 1.031068262994639,
+      "price_impact": 0.020103039559229097,
+      "spot_before": 1.0522211055036343,
+      "spot_after": 1.0103487813480003,
+      "slippage_vs_pool_spot": 0.020487121868950187
+    },
+    {
+      "pool": "curve",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 99940.20209941691,
+      "reference_price": 1.0,
+      "avg_price": 0.9994020209941692,
+      "slippage": 0.0005979790058308065,
+      "fee_free_avg_price": 0.9998019417708774,
+      "price_impact": 0.00019805822912255522,
+      "spot_before": 1.0,
+      "spot_after": 0.9996038483954822,
+      "slippage_vs_pool_spot": 0.0005979790058308065
+    },
+    {
+      "pool": "curve",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 104837.05694999771,
+      "reference_price": 1.0526315789473684,
+      "avg_price": 1.0483705694999772,
+      "slippage": 0.004047958975021637,
+      "fee_free_avg_price": 1.0487900855341907,
+      "price_impact": 0.0031713971415155973,
+      "spot_before": 1.0521267974521424,
+      "spot_after": 1.0456576748795625,
+      "slippage_vs_pool_spot": 0.003570128582658927
+    },
+    {
+      "pool": "balancer",
+      "post_depeg": false,
+      "prices_usd": [
+        1.0,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 96949.9867751014,
+      "reference_price": 1.0,
+      "avg_price": 0.9694998677510139,
+      "slippage": 0.030500132248986067,
+      "fee_free_avg_price": 0.9698762061540719,
+      "price_impact": 0.030123793845928115,
+      "spot_before": 1.0,
+      "spot_after": 0.9408392872886784,
+      "slippage_vs_pool_spot": 0.030500132248986067
+    },
+    {
+      "pool": "balancer",
+      "post_depeg": true,
+      "prices_usd": [
+        0.95,
+        1.0
+      ],
+      "i": 1,
+      "j": 0,
+      "dx": 100000,
+      "dy": 101885.51424086084,
+      "reference_price": 1.0526315789473684,
+      "avg_price": 1.0188551424086083,
+      "slippage": 0.03208761471182209,
+      "fee_free_avg_price": 1.0192501541262526,
+      "price_impact": 0.031328809003044134,
+      "spot_before": 1.0522147903224426,
+      "spot_after": 0.9875219616903991,
+      "slippage_vs_pool_spot": 0.031704218778004
+    }
+  ]
+}

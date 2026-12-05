@@ -1,0 +1,110 @@
+{
+  "usdc_price_usd": 0.95,
+  "fee": 0.0004,
+  "fields": [
+    "initial_usdc_value_share",
+    "pre_arb_usdc_value_share",
+    "final_usdc_value_share"
+  ],
+  "rows": [
+    {
+      "pool": "uniswap_v2",
+      "fee": 0.0004,
+      "usdc_market_price_usd": 0.95,
+      "initial_balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "initial_usdc_value_share": 0.5,
+      "pre_arb_usdc_value_share": 0.48717948717948717,
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 128917.24635386695,
+        "dy": 125627.85565970476,
+        "profit": 3156.47162353115,
+        "fee_paid": 51.566898541546784
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 48.988553614469446,
+      "terminal_marginal_net_rate": 0.9500000000000001,
+      "fresh_marginal_net_rate": 0.9499904485583875,
+      "final_balances": [
+        5128917.2463538665,
+        4874372.144340295
+      ],
+      "final_usdc_value_share": 0.49990249354580346,
+      "final_spot_usdt_per_usdc": 0.9503705967971063,
+      "v_lp_usd": 9746843.528376468,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -3156.471623532474,
+      "lp_minus_hodl_fraction": -0.000323740679336664
+    },
+    {
+      "pool": "curve",
+      "fee": 0.0004,
+      "usdc_market_price_usd": 0.95,
+      "initial_balances": [
+        5000000.0,
+        5000000.0
+      ],
+      "initial_usdc_value_share": 0.5,
+      "pre_arb_usdc_value_share": 0.48717948717948717,
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 3536163.2464262014,
+        "dy": 3487839.299648762,
+        "profit": 128484.21554387081,
+        "fee_paid": 1395.6939974584882
+      },
+      "fee_token": "USDT",
+      "fee_paid_usd": 1395.6939974584882,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9500756015535935,
+      "final_balances": [
+        8536163.246426202,
+        1512160.7003512378
+      ],
+      "final_usdc_value_share": 0.8428355017829745,
+      "final_spot_usdt_per_usdc": 0.9504557838671404,
+      "v_lp_usd": 9621515.78445613,
+      "v_hodl_usd": 9750000.0,
+      "lp_minus_hodl_usd": -128484.21554386988,
+      "lp_minus_hodl_fraction": -0.013177868260909732
+    },
+    {
+      "pool": "balancer",
+      "fee": 0.0004,
+      "usdc_market_price_usd": 0.95,
+      "initial_balances": [
+        8000000.0,
+        2000000.0
+      ],
+      "initial_usdc_value_share": 0.8,
+      "pre_arb_usdc_value_share": 0.7916666666666666,
+      "arbitrage": {
+        "i": 0,
+        "j": 1,
+        "dx": 81877.72281792261,
+        "dy": 79793.73670909475,
+        "profit": 2009.9000320682826,
+        "fee_paid": 32.751089127169045
+      },
+      "fee_token": "USDC",
+      "fee_paid_usd": 31.11353467081059,
+      "terminal_marginal_net_rate": 0.95,
+      "fresh_marginal_net_rate": 0.9499961502096742,
+      "final_balances": [
+        8081877.722817923,
+        1920206.2632909052
+      ],
+      "final_usdc_value_share": 0.799936628055355,
+      "final_spot_usdt_per_usdc": 0.9503763007299662,
+      "v_lp_usd": 9597990.09996793,
+      "v_hodl_usd": 9600000.0,
+      "lp_minus_hodl_usd": -2009.900032069534,
+      "lp_minus_hodl_fraction": -0.0002093645866739098
+    }
+  ]
+}

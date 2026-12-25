@@ -75,13 +75,13 @@
 <main>
   <header>
     <h1>三種AMM的滑點與LP損益</h1>
-    <p class="muted">用同一組USDC與USDT比較定價曲線、交易成本與脫鉤後的池內資產變化。</p>
+    <p class="muted">以USDC與USDT比較三種自動造市商AMM的定價曲線、交易成本與脫鉤後的池內資產變化。</p>
   </header>
   <section aria-labelledby="parameters-title">
     <div class="section-head"><h2 id="parameters-title">模擬參數</h2><button type="reset" form="parameters">恢復預設值</button></div>
     <form id="parameters">
       <div class="settings">
-        <label for="tvl">初始池值，美元<input id="tvl" type="number" inputmode="decimal" min="10000" max="10000000000" step="any" value="10000000" required></label>
+        <label for="tvl">初始TVL，美元<input id="tvl" type="number" inputmode="decimal" min="10000" max="10000000000" step="any" value="10000000" required></label>
         <label for="fee">共同費率，%<input id="fee" type="number" inputmode="decimal" min="0" max="10" step="any" value="0.04" required></label>
         <label for="amplification">Curve放大係數A<input id="amplification" type="number" inputmode="decimal" min="1" max="10000" step="any" value="100" required></label>
         <label for="weight">Balancer USDC權重，%<input id="weight" type="number" inputmode="decimal" min="1" max="99" step="any" value="80" required></label>
@@ -97,7 +97,7 @@
   </section>
   <section aria-labelledby="trading-title">
     <h2 id="trading-title">定價曲線與成交價格</h2>
-    <p class="muted">初始參考價為每USDC 1 USDT。每筆交易從初始庫存賣出USDC，各筆互不影響。</p>
+    <p class="muted">初始參考價是1枚USDC兌1枚USDT。每筆交易都從各池的初始庫存賣出USDC，互不影響。</p>
     <ul class="keys" aria-label="圖例">
       <li style="--series:#C2185B">Uniswap v2</li><li style="--series:#1565C0">Curve</li><li style="--series:#2E7D32">Balancer</li><li style="--series:#616161">參考值</li>
     </ul>
@@ -108,9 +108,9 @@
         <figcaption id="invariant-note">圓點為初始庫存。沿曲線移動時不計手續費。</figcaption>
       </figure>
       <figure>
-        <h3 id="execution-title">平均成交價格</h3>
+        <h3 id="execution-title">平均成交價</h3>
         <svg id="execution" role="img" aria-labelledby="execution-title" aria-describedby="execution-note"></svg>
-        <figcaption id="execution-note">每賣出1 USDC收到的USDT。直線標示目前的交易量。</figcaption>
+        <figcaption id="execution-note">每賣出1枚USDC收到的USDT數量。垂直虛線標示目前的交易量。</figcaption>
       </figure>
       <figure>
         <h3 id="slippage-title">滑點</h3>
@@ -119,25 +119,25 @@
       </figure>
     </div>
     <table aria-label="目前交易量的報價比較"><thead></thead><tbody id="trade-rows"></tbody></table>
-    <p class="note" id="trade-note">價格衝擊比較不含費的平均成交價與交易前即期價格。</p>
+    <p class="note" id="trade-note">價格衝擊是不含手續費的平均成交價相對於交易前邊際價的折價比例。</p>
   </section>
   <section aria-labelledby="depeg-title">
     <h2 id="depeg-title">脫鉤套利與LP損益</h2>
-    <p class="muted">USDT外部價格維持1美元。套利從初始庫存開始，假設外部流動性無限、交易不計燃料費，且手續費全數留在池內。套利者選擇利潤最高的一筆交易，未達上限時成交至該筆交易的淨邊際價格等於外部價格。</p>
+    <p class="muted">USDT外部價格維持1美元。套利模擬從各池的初始庫存開始。套利者可使用無限外部流動性且不付燃料費，手續費全數留在池內。套利者選擇利潤最高的一筆交易。若交易量未達上限，該筆交易扣除手續費後的邊際價等於外部價格。</p>
     <div class="chart-grid depeg">
       <figure>
         <h3 id="composition-title">池內USDC市值占比</h3>
         <svg id="composition" role="img" aria-labelledby="composition-title" aria-describedby="composition-note"></svg>
-        <figcaption id="composition-note">空心為脫鉤前，按每枚USDC 1美元計價。實心為套利後，按設定的外部價格計價。</figcaption>
+        <figcaption id="composition-note">空心長條表示脫鉤前的占比，USDC按每枚1美元計價。實心長條表示套利後按設定的外部價格計算的占比。</figcaption>
       </figure>
       <figure>
-        <h3 id="divergence-title">LP與持有初始資產的價值差</h3>
+        <h3 id="divergence-title">LP與單純持有的價值差</h3>
         <svg id="divergence" role="img" aria-labelledby="divergence-title" aria-describedby="divergence-note"></svg>
-        <figcaption id="divergence-note">以外部價格折算美元。實心採用共同費率，空心以零費率重新套利。</figcaption>
+        <figcaption id="divergence-note">實心長條採用設定的費率，空心長條以零費率重新模擬套利。兩者均以外部價格折算為美元。</figcaption>
       </figure>
     </div>
     <table aria-label="套利後池內庫存與LP損益"><thead></thead><tbody id="depeg-rows"></tbody></table>
-    <p class="note">持有基準按各池初始庫存計算。百分比以各池的持有價值為分母。</p>
+    <p class="note">單純持有各池初始資產的價值是流動性提供者LP的比較基準，也是價值差百分比的分母。</p>
   </section>
   <footer>分散式金融導論期末專題 · 陳品豪</footer>
 </main>
@@ -484,9 +484,9 @@ globalThis.AMM = (() => {
     const values = select => trade.metrics.map(m => m ? select(m) : '超出上限');
     find('trade-rows').innerHTML = row('平均成交價', values(m => fixed(m.avg)))
       + row('滑點', values(m => percent(m.slippage))) + row('價格衝擊', values(m => percent(m.impact)))
-      + row('交易後即期價格', values(m => fixed(m.spot)));
-    find('trade-note').textContent = '價格衝擊比較不含費的平均成交價與交易前即期價格。'
-      + (trade.limit ? `Balancer輸入上限為${amount(market[2].pool.max_input(0))} USDC。執行圖只畫上限內的報價。` : '');
+      + row('交易後邊際價', values(m => fixed(m.spot)));
+    find('trade-note').textContent = '價格衝擊是不含手續費的平均成交價相對於交易前邊際價的折價比例。'
+      + (trade.limit ? `Balancer單筆輸入上限為${amount(market[2].pool.max_input(0))}枚USDC。成交價與滑點圖只顯示上限內的結果。` : '');
   }
 
   function renderDepeg() {
